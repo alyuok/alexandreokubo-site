@@ -3,7 +3,7 @@ title: 'Câncer de pele: como identificar os sinais e quando procurar o dermatol
 description: 'Os tipos de câncer de pele (carcinoma basocelular, espinocelular e melanoma), como identificar os sinais com a regra ABCDE, quem tem mais risco, como prevenir e o que fazer no Dezembro Laranja.'
 answer: 'O câncer de pele aparece como uma pinta que muda, uma ferida que não cicatriza ou uma lesão nova que cresce. Os tipos mais comuns são o carcinoma basocelular e o espinocelular, que crescem devagar; o melanoma é menos comum e mais grave. Descoberto cedo, na maioria das vezes pode ser tratado com uma pequena cirurgia. Na dúvida, a dermatoscopia ajuda a avaliar a lesão e a biópsia confirma o diagnóstico.'
 pubDate: 2026-11-16
-reviewedDate: 2026-11-16
+reviewedDate: 2026-11-29
 category: 'Pele'
 about: ['Câncer de pele', 'Carcinoma basocelular', 'Carcinoma espinocelular', 'Melanoma', 'Ceratose actínica', 'Dermatoscopia', 'Dezembro Laranja']
 sources:
@@ -48,15 +48,7 @@ Aparece como uma lesão áspera, com casca grossa, que cresce em semanas ou mese
 
 ### Melanoma e a regra ABCDE
 
-O melanoma costuma surgir como uma pinta nova ou como uma pinta antiga que muda. A regra ABCDE ajuda a reconhecer os sinais de alerta:
-
-- **A, assimetria:** uma metade da pinta é diferente da outra.
-- **B, bordas:** irregulares, borradas ou recortadas.
-- **C, cor:** mais de uma cor na mesma pinta (marrom, preto, vermelho, branco ou azulado).
-- **D, diâmetro:** maior que 6 mm, o tamanho de uma borracha de lápis.
-- **E, evolução:** a pinta muda de tamanho, forma ou cor, coça ou sangra.
-
-Há também o sinal do "patinho feio": a pinta diferente de todas as outras da mesma pessoa deve ser examinada, mesmo que não preencha o ABCDE.
+O melanoma costuma surgir como uma pinta nova ou como uma pinta antiga que muda de tamanho, forma ou cor. A regra ABCDE (assimetria, bordas, cor, diâmetro e evolução) e o sinal do "patinho feio", a pinta diferente das outras, ajudam a reconhecer os sinais de alerta. Explico cada sinal, o melanoma na unha e no pé e como é feito o diagnóstico no artigo sobre [melanoma: sinais, regra ABCDE e prevenção](/blog/melanoma/).
 
 ### Ceratose actínica: o aviso antes do câncer
 

@@ -17,7 +17,7 @@ sources:
     url: 'https://doi.org/10.1002/14651858.CD011902.pub2'
   - label: 'Green AC et al. Reduced melanoma after regular sunscreen use: randomized trial follow-up. J Clin Oncol, 2011'
     url: 'https://doi.org/10.1200/JCO.2010.28.7078'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, essa pinta sempre esteve aqui, mas acho que ela mudou." Quando ouço essa frase, examino a pinta com atenção, porque a mudança é o sinal que mais pesa no melanoma.
