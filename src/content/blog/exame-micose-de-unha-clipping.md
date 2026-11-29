@@ -33,7 +33,7 @@ sources:
     url: 'https://doi.org/10.1111/bjd.18155'
   - label: 'Fillus Neto J, Tchornobay AM. Como o clipping pode auxiliar o dermatologista. An Bras Dermatol, 2009'
     url: 'https://doi.org/10.1590/s0365-05962009000200010'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, já fiz dois exames de micose e os dois deram negativo. Mas a unha continua grossa e amarela." Essa situação é comum no consultório. Às vezes a micose está lá e o exame é que não a encontrou. Nesses casos mais difíceis, peço o clipping ungueal.
