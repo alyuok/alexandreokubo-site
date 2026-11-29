@@ -28,7 +28,7 @@ sources:
 status: rascunho
 ---
 
-"Doutor, li que a vacina do cobreiro protege contra o Alzheimer. É verdade?" A pergunta chegou ao consultório depois das notícias de 2025. A resposta curta: a vacina reduz bastante o risco de herpes-zóster e da dor que ele deixa, com boa evidência. Sobre a demência, estudos encontraram uma associação com menos diagnósticos, mas ainda sem prova de causa.
+"Doutor, li que a vacina do zóster protege contra o Alzheimer." Ouço essa frase no consultório desde as notícias de 2025. A resposta curta: a vacina reduz bastante o risco de herpes-zóster e da dor que ele deixa, com boa evidência. Sobre a demência, estudos encontraram uma associação com menos diagnósticos, mas ainda sem prova de causa.
 
 ## O que é o herpes-zóster (cobreiro)
 
@@ -66,7 +66,7 @@ Muitas doenças de pele são tratadas com remédios que mexem na imunidade, e al
 - **Inibidores de JAK**, comprimidos usados na dermatite atópica, na psoríase, na alopecia areata e no vitiligo. Numa revisão de 68 estudos, com 15.427 pacientes com doenças de pele, o herpes-zóster apareceu em 1% a 3% dos pacientes, mais do que com o placebo.
 - **Corticoide em comprimido** por tempo prolongado e outros imunossupressores, como o metotrexato.
 
-Por isso, antes de começar um desses tratamentos, converse sobre a vacina com o seu médico. Se o tratamento já começou, a vacina recombinante também pode ser aplicada, porque não tem vírus vivo.
+Por isso, antes de começar um desses tratamentos, recomendo a vacina. Se o tratamento já começou, a vacina recombinante também pode ser aplicada, porque não tem vírus vivo. A vacina não é aplicada nas clínicas onde atendo: oriento a dose e encaminho para uma clínica de vacinação.
 
 ## A vacina contra herpes-zóster reduz o risco de demência e Alzheimer?
 
@@ -97,6 +97,6 @@ Hoje, o motivo para se vacinar é prevenir o herpes-zóster e a dor que ele deix
 
 ## Quando procurar um dermatologista
 
-Procure atendimento logo se surgirem bolhas em faixa de um lado do corpo, principalmente no rosto ou perto do olho. O tratamento com antiviral deve começar o quanto antes. Se você vai começar um tratamento que baixa a imunidade, converse sobre a vacina antes da primeira dose.
+Procure atendimento logo se surgirem bolhas em faixa de um lado do corpo, principalmente no rosto ou perto do olho. O tratamento com antiviral deve começar o quanto antes. Trato o herpes-zóster com antiviral em comprimido e, quando ele atinge o olho, encaminho também para o oftalmologista. Se você vai começar um tratamento que baixa a imunidade, pergunte sobre a vacina antes da primeira dose.
 
 Veja as doenças de pele que trato na [dermatologia clínica](/dermatologia-clinica/).
