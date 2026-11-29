@@ -52,7 +52,7 @@ Alguns melanomas crescem para cima, como uma bolinha firme, rosada ou escura, qu
 
 O melanoma também aparece em lugares que pouca gente examina: a planta do pé, a palma da mão e a unha. Na unha, o sinal é uma faixa escura de cima a baixo (melanoníquia) que se alarga, tem cores diferentes ou mancha a pele em volta da unha. Esse tipo de melanoma pode surgir em qualquer cor de pele, inclusive na pele negra.
 
-Nem toda faixa escura na unha é melanoma: muitas vêm de pintas da unha, de traumas ou de fungos. Quando há dúvida, examino com dermatoscopia e, conforme o caso, faço o clipping da unha ou a biópsia. Explico como é [o clipping ungueal, exame da unha usado também nas faixas escuras](/blog/exame-micose-de-unha-clipping/).
+Nem toda faixa escura na unha é melanoma: muitas vêm de pintas da unha, de traumas ou de fungos. Quando há dúvida, examino com dermatoscopia e, conforme o caso, faço o clipping da unha ou a biópsia, que também faço na matriz da unha, de onde a faixa nasce. Explico como é [o clipping ungueal, exame da unha usado também nas faixas escuras](/blog/exame-micose-de-unha-clipping/).
 
 ## Quem tem mais risco de melanoma
 
@@ -85,7 +85,7 @@ Em pessoas com risco alto, como quem tem muitas pintas atípicas ou já teve mel
 
 Na maioria dos melanomas finos, a retirada com margem de segurança costuma ser o tratamento suficiente, com bom prognóstico. Pela diretriz europeia, os melanomas com até 0,8 mm de espessura não precisam de exames de imagem. A partir de 1 mm, ou de 0,8 mm com outros fatores de risco, a diretriz recomenda oferecer a biópsia do linfonodo sentinela, o primeiro gânglio que recebe a drenagem da região.
 
-Quando a biópsia confirma o melanoma, encaminho para o cirurgião oncológico ou a equipe de oncologia, que faz a ampliação das margens, em geral de 1 a 2 cm, e decide sobre o linfonodo sentinela.
+Quando a biópsia confirma o melanoma, encaminho para a equipe de oncologia, que faz a ampliação das margens, em geral de 1 a 2 cm, e decide sobre o linfonodo sentinela. Depois do tratamento, continuo acompanhando a pele de quem já teve melanoma, porque o risco de um novo melanoma é maior.
 
 ## Como prevenir o melanoma
 
@@ -95,7 +95,7 @@ Procure a sombra no meio do dia, use roupa, chapéu e óculos e não faça bronz
 
 ### Autoexame da pele
 
-De tempos em tempos, olhe a pele toda com boa luz, com ajuda de um espelho para as costas, o couro cabeludo e a planta dos pés. Fotografar as pintas que você tem ajuda a perceber mudanças. Se notar uma pinta nova, que mudou ou que destoa das outras, marque consulta.
+A cada 3 meses, olhe a pele toda com boa luz, com ajuda de um espelho para as costas, o couro cabeludo e a planta dos pés. Fotografar as pintas que você tem ajuda a perceber mudanças. Não precisa se examinar todos os dias: olhar com muita frequência gera ansiedade e dificulta perceber mudanças lentas. Se notar uma pinta nova, que mudou ou que destoa das outras, marque consulta.
 
 ## Nem toda pinta escura é melanoma
 
