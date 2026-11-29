@@ -81,8 +81,8 @@ A parte cortada é a ponta livre da unha, que não tem nervos. Por isso, o exame
 ### Como se preparar para o exame?
 
 - **Tire o esmalte** de todas as unhas que serão examinadas, inclusive base e esmalte de tratamento.
-- **Deixe a unha crescer:** não corte nem lixe a unha afetada antes da consulta. Unha muito curta dificulta a coleta.
-- **Pare o antifúngico tópico 15 dias antes** (esmalte, creme ou solução), para não atrapalhar a cultura. Se você usa remédio oral para fungo, fale comigo antes de parar.
+- **Deixe a unha crescer por 2 semanas:** não corte nem lixe a unha afetada nesse período. Unha muito curta dificulta a coleta.
+- **Pare os antifúngicos 2 semanas antes:** tanto os de passar na unha (esmalte, creme ou solução) quanto os comprimidos, para não atrapalhar a cultura. Combine a suspensão comigo antes.
 
 ### Quanto tempo demora o resultado?
 
