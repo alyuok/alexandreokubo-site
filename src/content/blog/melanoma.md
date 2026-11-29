@@ -95,7 +95,7 @@ Procure a sombra no meio do dia, use roupa, chapéu e óculos e não faça bronz
 
 ### Autoexame da pele
 
-A cada 3 meses, olhe a pele toda com boa luz, com ajuda de um espelho para as costas, o couro cabeludo e a planta dos pés. Fotografar as pintas que você tem ajuda a perceber mudanças. Não precisa se examinar todos os dias: olhar com muita frequência gera ansiedade e dificulta perceber mudanças lentas. Se notar uma pinta nova, que mudou ou que destoa das outras, marque consulta.
+A cada 3 meses, olhe a pele toda com boa luz, com ajuda de um espelho para as costas, o couro cabeludo e a planta dos pés. Fotografar as pintas que você tem ajuda a perceber mudanças. Não precisa se examinar todos os dias: isso só gera ansiedade. Se notar uma pinta nova, que mudou ou que destoa das outras, marque consulta.
 
 ## Nem toda pinta escura é melanoma
 
