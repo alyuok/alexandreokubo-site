@@ -25,7 +25,7 @@ sources:
     url: 'https://doi.org/10.1016/j.bbi.2026.107021'
   - label: 'Zhang H et al. Herpes zoster vaccination and dementia risk: a systematic review of natural experiments and cohort evidence. Vaccines, 2026'
     url: 'https://doi.org/10.3390/vaccines14110979'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, li que a vacina do zóster protege contra o Alzheimer." Ouço essa frase no consultório desde as notícias de 2025. A resposta curta: a vacina reduz bastante o risco de herpes-zóster e da dor que ele deixa, com boa evidência. Sobre a demência, estudos encontraram uma associação com menos diagnósticos, mas ainda sem prova de causa.
