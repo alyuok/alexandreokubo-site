@@ -63,9 +63,11 @@ Se a dúvida continua, retiro um pedaço pequeno da lesão no próprio consultó
 
 ## Carcinoma basocelular tem cura?
 
-Quando é descoberto cedo e retirado por inteiro, o carcinoma basocelular em geral não volta, e o prognóstico é bom. A diretriz europeia de 2023 indica a cirurgia completa como primeiro tratamento do carcinoma basocelular. Retiro o tumor com uma margem de pele sadia em volta, com anestesia local, na Prime ou na Clínica Portugal. A peça vai para o laboratório, que confere se as bordas ficaram livres.
+Quando é descoberto cedo e retirado por inteiro, o carcinoma basocelular em geral não volta, e o prognóstico é bom. A diretriz europeia de 2023 indica a cirurgia completa como primeiro tratamento do carcinoma basocelular. Retiro o tumor sempre com uma margem de segurança de pele sadia em volta, com anestesia local, na Prime ou na Clínica Portugal. A peça vai para o laboratório, que confere se as bordas ficaram livres.
 
-Em casos de risco maior, que voltaram depois de tratados ou que ficam em regiões delicadas, como o nariz e as pálpebras, a diretriz recomenda oferecer a cirurgia micrográfica, em que as margens são examinadas ao microscópio durante a cirurgia. Basocelulares superficiais de baixo risco podem ser tratados com cremes, terapia fotodinâmica ou destruição local, conforme o caso.
+Em casos de risco maior, que voltaram depois de tratados ou que ficam em regiões delicadas, como o nariz e as pálpebras, a diretriz recomenda oferecer a cirurgia micrográfica (cirurgia de Mohs), em que as margens são examinadas ao microscópio durante a cirurgia. Nesses casos, encaminho para um dermatologista que faz a cirurgia de Mohs.
+
+No basocelular superficial de baixo risco, a diretriz também cita cremes e outros tratamentos locais. Nesses casos, uso o creme de imiquimode, aplicado em casa conforme a prescrição.
 
 ## Carcinoma espinocelular tem cura?
 
@@ -88,6 +90,6 @@ Para uma visão geral dos tipos, veja [como identificar os sinais de câncer de 
 
 ## Quando procurar um dermatologista
 
-Procure avaliação se uma ferida não cicatriza em algumas semanas, se uma lesão sangra sem motivo, se surge uma bolinha brilhante ou uma lesão áspera que cresce. Quem já teve um carcinoma deve manter as consultas de revisão indicadas, mesmo sem lesão nova à vista.
+Procure avaliação se uma ferida não cicatriza em algumas semanas, se uma lesão sangra sem motivo, se surge uma bolinha brilhante ou uma lesão áspera que cresce. Depois de um carcinoma, faço revisões da pele a cada 3 meses no início e depois a cada 6 meses, mesmo sem lesão nova à vista.
 
 Veja como faço a retirada dessas lesões na [cirurgia dermatológica](/cirurgia-dermatologica/).
