@@ -10,7 +10,6 @@ Atualizado em 2026-11-27. Ao concluir um item, apague-o. Ao surgir um novo, acre
 ### Doctoralia
 - [ ] Tirar "Especialista em Medicina Estética" do perfil. Medicina estética não é especialidade reconhecida e isso é risco no CFM.
   Em 2026-10-26 ele verificou que o painel não permite a remoção. Próximo passo: pedir ao suporte da Doctoralia, por escrito, citando a Resolução CFM 2.336/2023.
-- [ ] Depois de tirar "medicina estética" do perfil, avisar o Claude. A URL do botão de agendamento contém "especialista-em-medicina-estetica" e pode mudar.
 - [ ] Pôr alexandreokubo.com.br como site do perfil. Em 2026-10-30 o perfil só linkava a Prime.
 
 ### Site da Prime
@@ -84,8 +83,7 @@ Medição no ar depois da publicação: home no celular com desempenho 91 (era 6
 
 ### Depois que ele enviar a informação
 - [ ] Atualizar o TikTok em `site.ts` (`sameAs` e `social`), quando ele confirmar a troca.
-- [ ] Conferir e atualizar a URL da Doctoralia em `site.ts` (`primaryUrl` e `sameAs`), quando ele corrigir a especialidade no perfil.
-  Em 2026-10-26 a URL passou de `.../santo-andre3` para `.../sao-paulo` (já atualizada). O trecho "especialista-em-medicina-estetica" continua nela.
+- URL da Doctoralia em `site.ts` (`primaryUrl` e `sameAs`) trocada em 30/11 para `https://www.doctoralia.com.br/perfil/alexandre-okubo`, sem "especialista-em-medicina-estetica".
 
 ### Google Ads: negativas aplicadas em 18/11 (autorizadas por ele)
 - Em 10 a 16/11, 72% do gasto visível de micose foi em busca de remédio ou tratamento caseiro, sem conversão (R$ 74,45 por conversão). Se continuar acima de R$ 50 por conversão em 2 semanas, avaliar concentrar a campanha no laser Lunula.

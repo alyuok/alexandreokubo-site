@@ -19,7 +19,7 @@ export const doctor = {
   memberships: ['Sociedade Brasileira de Dermatologia (SBD)'],
   sameAs: [
     'https://www.instagram.com/alexandreokubodermato/',
-    'https://www.doctoralia.com.br/alexandre-okubo/dermatologista-especialista-em-medicina-estetica/sao-paulo',
+    'https://www.doctoralia.com.br/perfil/alexandre-okubo',
     'https://www.linkedin.com/in/alexandre-okubo-dermato',
     'https://www.sbd.org.br/membro/?id=5500',
     'https://www.youtube.com/@alexandreokubodermato',
@@ -41,7 +41,7 @@ export const doctor = {
 
 export const booking = {
   // Agenda única: Doctoralia. Cada clínica também agenda pelo próprio telefone.
-  primaryUrl: 'https://www.doctoralia.com.br/alexandre-okubo/dermatologista-especialista-em-medicina-estetica/sao-paulo',
+  primaryUrl: 'https://www.doctoralia.com.br/perfil/alexandre-okubo',
   primaryLabel: 'Agendar pela Doctoralia',
 };
 
