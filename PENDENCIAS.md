@@ -70,7 +70,14 @@ Medição no ar depois da publicação: home no celular com desempenho 91 (era 6
 - [ ] Melanoma publicado em 29/11 (`/blog/melanoma/`, no "Leia também" da dermatologia clínica no lugar de suplemento, segue com 13 links; seção ABCDE do artigo de câncer de pele encurtada com link para ele): indexação das duas URLs pedida por ele em 29/11. Próximo da série: carcinoma basocelular e espinocelular.
 - [ ] Carcinoma basocelular e espinocelular publicado em 30/11 (`/blog/carcinoma-basocelular-e-espinocelular/`, primeiro link do "Leia também" da cirurgia dermatológica): ele pedir a indexação no Search Console.
 - [ ] Olheiras publicado em 30/11 (`/blog/olheiras/`, primeiro link do "Leia também" da dermatologia estética): ele pedir a indexação no Search Console.
-- [ ] Próximos temas: olheiras, melanoma, carcinoma basocelular (os de fios de PDO, dermatite, psoríase e urticária estão no item dos subitens).
+- [ ] Próximos temas (proposta de 01/12/2026, volumes de busca mensais no Brasil pelo OpenSEO, todos com concorrência baixa). Ordem por volume e chance de virar consulta ou procedimento; ele escolhe por onde começar (sugestão: foliculite).
+  1. Foliculite: 165.000. Recorrente; liga com depilação a laser (Prime) no pelo encravado.
+  2. Hidradenite supurativa: 110.000. Crônica, acompanhamento com especialista. Perguntar se usa biológico.
+  3. Queloide: 74.000. Procedimento no consultório (infiltração); liga com cirurgia e cicatrizes.
+  4. Alopecia areata: 40.500. Já confirmado: inibidores de JAK nos casos extensos. Liga com queda de cabelo e tricoscopia (Prime).
+  5. Hiperidrose (suor excessivo): 33.100. Já confirmado: toxina em axilas, mãos e pés. Hoje é só seção do artigo de toxina; artigo próprio disputa o termo.
+  Segunda fila: molusco contagioso 110.000 (se atende criança e faz curetagem), queratose pilar 60.500, estrias 49.500 (lasers da Prime), pano branco/pitiríase versicolor 40.500 cada, líquen plano 33.100.
+  Fora: herpes labial (201.000), escabiose e impetigo (135.000 cada) e sarna (74.000), muita visita e pouca consulta; dermatite seborreica (110.000) já está no artigo de dermatite, conferir no Search Console se ele aparece para o termo antes de escrever outro; vitiligo sem volume no OpenSEO.
 - [ ] Repetir a medição de `docs/medicao-2026-10-30.md` em janeiro de 2027, com os mesmos termos e pontos.
 - [ ] Campanhas "Micose de unha - Pesquisa" e "Unha encravada - Pesquisa" ativas desde 10/11 (R$ 20/dia cada, Maximizar cliques, CPC máx. R$ 6; relatório de 10/11).
   Força do anúncio e política conferidas em 25/11: Micose "Ruim" (R$ 130 com 1 conversão), "Laser" "Bom", Unha "Ruim"; todos aprovados. Tirar a fixação dos títulos 1 e 2 só se ele escrever "pode tirar a fixação".
