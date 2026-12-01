@@ -52,25 +52,29 @@ Tem, e o tratamento muda conforme o tipo. A mesma revisão de 2021 concluiu que 
 
 ### Creme para olheira resolve?
 
-Na olheira marrom, cremes clareadores e com retinoide podem clarear aos poucos, com uso diário e protetor solar. Na olheira funda, nenhum creme preenche o sulco. Na vascular, o efeito dos cremes é pequeno.
+Na olheira marrom, cremes clareadores podem clarear aos poucos, com uso diário e protetor solar. Os que mais prescrevo têm isobutilamido tiazolil resorcinol, 2-mercaptonicotinoil glicina, alfa-arbutina, niacinamida ou ácido kójico, escolhidos conforme a sensibilidade da pele das pálpebras. Na olheira funda, nenhum creme preenche o sulco. Na vascular, o efeito dos cremes é pequeno.
 
 ### Laser para olheira
 
 Uma revisão de 2024 sobre luz e laser nas olheiras pigmentares, com 14 estudos, encontrou os melhores resultados com a luz intensa pulsada e o laser de rubi, junto com cremes clareadores. Nessa revisão, o Nd:YAG, o alexandrita e o diodo ficaram atrás para o pigmento. Os lasers de CO2 e de érbio aparecem como opção quando há também rugas finas e pele fina nas pálpebras.
 
-Na Prime, uso o laser Nd:YAG nas olheiras quando a avaliação indica. Veja como funciona o [laser Nd:YAG na Prime](https://primedermatologia.com/tratamentos/laser-nd-yag/).
+Na Prime, uso o [laser Nd:YAG no modo toning](https://primedermatologia.com/tratamentos/laser-nd-yag/) na olheira marrom, com energia baixa e várias passadas, junto com os cremes. São sessões mensais, em geral pelo menos 3. Quando há vasinhos aparentes, uso a luz intensa pulsada.
 
 ### Preenchimento de olheira com ácido hialurônico
 
 Na olheira funda, o ácido hialurônico preenche o sulco lacrimal e diminui a sombra. Uma revisão de 28 estudos, com 1.956 pacientes, encontrou satisfação de 84,4% logo depois e de 76,7% a longo prazo. Efeitos menores, como roxos e inchaço, apareceram em 44% dos casos. A cânula, uma agulha de ponta arredondada, foi associada a menos roxos do que a agulha (7% contra 17%).
 
-O efeito dura, em geral, de 8 a 12 meses, segundo outra revisão. Veja como é o [preenchimento com ácido hialurônico na Prime](https://primedermatologia.com/tratamentos/preenchimento-acido-hialuronico/).
+O efeito dura, em geral, de 8 a 12 meses, segundo outra revisão. Faço o [preenchimento de olheira com ácido hialurônico](https://primedermatologia.com/tratamentos/preenchimento-acido-hialuronico/) com cânula, na Prime e na Clínica Portugal.
+
+### E quando a olheira vem da pálpebra flácida?
+
+Quando a sombra vem de uma pálpebra levemente flácida, o preenchimento não é a melhor opção. Nesses casos, uso o [jato de plasma](https://primedermatologia.com/tratamentos/jato-de-plasma-plasmage/), aplicado em pontos pequenos e delimitados da pele.
 
 ## Quais os riscos do preenchimento de olheira
 
 A região é delicada. Numa revisão de 52 casos de complicações tardias, a mais comum foi o inchaço que persiste (42,3%), seguido de caroços (25%). Em média, essas complicações apareceram 16,8 meses depois da aplicação. Produto colocado muito na superfície pode deixar um tom azulado sob a pele.
 
-Quando há bolsas grandes ou muita pele sobrando nas pálpebras, o preenchimento não resolve, e a opção pode ser a cirurgia das pálpebras (blefaroplastia).
+Quando há bolsas grandes ou muita pele sobrando nas pálpebras, o preenchimento não resolve, e a opção pode ser a cirurgia das pálpebras (blefaroplastia). Nesses casos, encaminho para o cirurgião plástico ou o oftalmologista.
 
 ## Como cuidar da olheira em casa
 
@@ -87,6 +91,6 @@ Quando há bolsas grandes ou muita pele sobrando nas pálpebras, o preenchimento
 
 ## Quando procurar um dermatologista
 
-Procure avaliação se a olheira incomoda você, se surgiu de repente, se vem com inchaço, coceira ou descamação, ou se você já tentou cremes sem resultado. Na consulta, avalio o que é pigmento, vaso ou sombra e indico o tratamento de cada parte.
+Procure avaliação se a olheira incomoda você, se surgiu de repente, se vem com inchaço, coceira ou descamação, ou se você já tentou cremes sem resultado. Na consulta, estico a pele embaixo dos olhos para separar o que é pigmento, vaso ou sombra e indico o tratamento de cada parte.
 
 Veja os outros procedimentos que faço na [dermatologia estética](/dermatologia-estetica/).
