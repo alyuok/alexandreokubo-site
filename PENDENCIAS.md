@@ -1,6 +1,6 @@
 # Pendências
 
-Atualizado em 2026-11-27. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
+Atualizado em 2026-12-02. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
 
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
@@ -32,6 +32,7 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 - [ ] Conferir se os artigos e páginas recentes já aparecem no relatório de páginas.
 
 ### Redes
+- [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 3 prontos (queda de cabelo, melasma, micose de unha), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
 - [ ] Usar a mesma bio em todos os canais: "Dr. Alexandre Okubo · Dermatologista · CRM-SP 90.743 · RQE 30.051 · alexandreokubo.com.br".
 - [ ] TikTok, por volta de 23/11/2026, nesta ordem:
   1. Renomear a conta antiga e vazia (@alexandreokubodermato).
