@@ -1,6 +1,6 @@
 # Pendências
 
-Atualizado em 2026-12-02. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
+Atualizado em 2026-12-03. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
 
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
@@ -21,7 +21,6 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 - Publicidade personalizada desativada no vínculo GA4 e Google Ads em 23/11 (15:05; vínculo continua ativo). Indicadores do Google desativados.
 - [ ] GA4 (opcional): testar o aviso de cookies e o botão "Aceitar" numa janela anônima (no teste de 23/11 o consentimento já estava salvo).
 - [ ] GA4: os eventos da calculadora (`proteina_calculo`, `proteina_alimento`, `proteina_rotulo`, `proteina_pdf`, `proteina_triagem_bloqueio`) aparecem sozinhos; não marcar como principais nem importar no Ads (são uso da ferramenta, não agendamento).
-- [ ] Google Ads: nada a criar nem mudar nas conversões (mesmos rótulos). Na análise de 02/12, ler a conversão Clique Doctoralia levando em conta a mudança de 21/11.
 - [ ] Google Ads (opcional): extensão de frase de destaque "Teleconsulta e segunda opinião" e, se houver sitelinks, conferir os textos: os endereços não mudaram, só os nomes do menu ("Como atendo", "Tratamentos").
 - [ ] Google Ads: não usar público de quem usou a calculadora para remarketing (política do Google para saúde em anúncios personalizados).
 
@@ -147,7 +146,15 @@ Resultado em 25/11 (período 08/11 a 24/11, lido pelo Chrome; prompt em `docs/pr
 - [ ] Nomes que converteram e não foram negativados: "clínica marina hayashida dermatologia" e "rafael rezende rocha de oliveira" (1 clique cada). Deixar como estão, salvo se ele disser que são colegas da Prime.
 - [ ] Ainda sem resposta dele: "pode tirar a fixação" (anúncios "Ruim" de Micose e Unha) e desmarcar "Download" e "Outro" como metas padrão.
 - [ ] Ideia, precisa do OK dele: perguntar à recepção quantas consultas vieram do Google Ads, já que a conversão é clique em botão.
-- [ ] Reavaliar em 02/12: Cisto, Micose, grupo "Laser" e o teste de 18/11 ("melhores dermatologistas sp": 1 clique e R$ 1,53; "melhores dermatologistas", "dermatologista particular" e "dermatologista especialista em cabelo": 0 cliques).
+### Google Ads: análise de 02/12 (período 25/11 a 02/12, 8 dias, lida pelo Chrome)
+- Conversões: 0,9 por dia, contra 3,1 de 08 a 24/11. Clique Doctoralia: de 14 (08 a 20/11) para 1 (21/11 a 02/12). Causa principal (confirmada no código): até 21/11, todo clique no "Agendar" do menu contava como Doctoralia; a base antiga estava inflada. A tag foi testada no ar em 03/12 (clique Doctoralia em /micose-de-unha/ dispara a conversão para AW-1066674224): não está quebrada. WhatsApp (1,46 para 1,00/dia) e telefone (0,77 para 0,33/dia) também caíram; 8 dias é amostra pequena.
+- Custo por conversão no período: Marcação R$ 77,79 (3), Cisto R$ 184,27 (1), Unha 0 conversões (R$ 165), Micose R$ 49,99 (3; acumulado desde 08/11 R$ 76,69). Grupo "Laser": 13 cliques, 0 conversões. Orçamento da Marcação continua R$ 30.
+- [ ] Ele conferir quem é o "Novo usuário: 1" em Adm. > Acesso e segurança (aviso na visão geral; não está no histórico de alterações).
+- [ ] Teste de 18/11: pausar as 4 palavras ("melhores dermatologistas sp", "melhores dermatologistas", "dermatologista particular", "dermatologista especialista em cabelo"); quase sem impressões.
+- [ ] Negativar na Marcação os 4 nomes de outros médicos do período (R$ 8,71), salvo os dois que ele mandou manter.
+- [ ] Decidir: "convênio" e "omint" (a Clínica Portugal aceita alguns convênios); "dermatologista santo andre" na Marcação; desmarcar "Download" e "Outro" das metas padrão; aumento para R$ 40 (adiado até haver 2 semanas de dados com a medição nova).
+- [ ] Sitelink "Dermatologia Estética" limitado por "BOTOX e OZEMPIC" na página de destino (links do "Leia também" com "botox" e "Ozempic face"): trocar o destino do sitelink ou tirar os termos dos rótulos, decisão dele.
+- [ ] Reavaliar em 09/12: Micose (manter os dois grupos), Unha ("unha encravada tratamento", R$ 74,11 sem conversão), Cisto ("remover cisto sebáceo" R$ 41,69 e "cisto no couro cabeludo" R$ 33,70 sem conversão), "medico de pele" (R$ 34,76 sem conversão).
 
 ### Revisão de linguagem por agentes (10/11)
 Itens 1 a 19 publicados em 10/11 (CFM, padrões de IA, H1 descritivos, seções "Nem todo" e "Quando procurar", botões, psoríase nas unhas reescrita).
