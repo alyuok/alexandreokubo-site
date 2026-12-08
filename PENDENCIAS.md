@@ -1,15 +1,13 @@
 # Pendências
 
-Atualizado em 2026-12-02. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
+Atualizado em 2026-12-08. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
 
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
 ## Do lado do Dr. Alexandre
-- [ ] Pedir a indexação de `https://alexandreokubo.com.br/blog/verrugas/` no Search Console (publicado em 27/11).
+- Search Console: todas as páginas publicadas estão indexadas (informado por ele em 08/12). Doctoralia: "Medicina Estética" retirada do perfil (informado por ele em 08/12).
 
 ### Doctoralia
-- [ ] Tirar "Especialista em Medicina Estética" do perfil. Medicina estética não é especialidade reconhecida e isso é risco no CFM.
-  Em 2026-10-26 ele verificou que o painel não permite a remoção. Próximo passo: pedir ao suporte da Doctoralia, por escrito, citando a Resolução CFM 2.336/2023.
 - [ ] Pôr alexandreokubo.com.br como site do perfil. Em 2026-10-30 o perfil só linkava a Prime.
 
 ### Site da Prime
@@ -27,9 +25,6 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 
 ### Google Ads: correções da auditoria de 07/11 (`Prime Dermato`, 138-068-5039)
 - [ ] Quem montou as campanhas e os rascunhos "(Clube Fiel)"? Se foi agência, conferir se ainda tem acesso à conta.
-
-### Search Console
-- [ ] Conferir se os artigos e páginas recentes já aparecem no relatório de páginas.
 
 ### Redes
 - [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 3 prontos (queda de cabelo, melasma, micose de unha), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
@@ -59,19 +54,11 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 Medição no ar depois da publicação: home no celular com desempenho 91 (era 60), CLS 0,001 (era 0,338) e acessibilidade 100 em todas as páginas medidas.
 
 ### Aguardando decisão dele
-- [ ] Siringoma publicado em 11/11 (`/blog/siringoma/`): ele pedir a indexação no Search Console. "Plasmage Siringomas" é frase de destaque (sem URL), não grupo de anúncios: não há anúncio de siringoma na conta.
-- [ ] Toxina botulínica publicada em 16/11 (`/blog/toxina-botulinica/`): ele pedir a indexação no Search Console.
 - [ ] Cisto sebáceo revisado em 18/11 (seção de pomada e cisto inflamado, subtítulos em pergunta; reindexação pedida). No fim de dezembro, conferir no Search Console a posição de `/blog/cisto-sebaceo/` e `/retirada-de-cisto-sebaceo/` (eram 46 e 34) e a busca "pomada para cisto sebáceo inflamado".
-- [ ] Câncer de pele publicado em 16/11 (`/blog/cancer-de-pele/`, Dezembro Laranja): indexação pedida; falta ele linkar o artigo no post do Instagram do início de dezembro.
-- [ ] Bioestimulador de colágeno publicado em 16/11 (`/blog/bioestimulador-de-colageno/`): ele pedir a indexação no Search Console.
-- [ ] Cabelos brancos publicado em 23/11 (`/blog/cabelos-brancos/`, link no "Leia também" da dermatologia clínica, agora com 9 links): ele pedir a indexação no Search Console.
-- [ ] Ceratose actínica publicada em 27/11 (`/blog/ceratose-actinica/`, link no "Leia também" da dermatologia clínica, agora com 11 links); indexação pedida por ele no Search Console (informado em 27/11). Termo principal "ceratose actínica" (22.200 buscas por mês no Brasil, contra 8.100 de "queratose actínica"): conferir no Search Console em janeiro. Ainda sem resposta dele: semanas de uso do imiquimode e intervalo de reavaliação depois do primeiro mês (o texto não traz número).
-- [ ] Acne na mulher adulta publicada em 27/11 (`/blog/acne-na-mulher-adulta/`, link no "Leia também" da dermatologia clínica, agora com 12 links): ele pedir a indexação no Search Console. O OpenSEO não devolveu volume de busca para os termos (só dificuldade, de 13 a 54); conferir no Search Console em janeiro. Ainda sem resposta dele: quais exames hormonais específicos pede e se pede contracepção durante a isotretinoína (o texto não cita).
-- [ ] Vacina contra herpes-zóster publicada em 29/11 (`/blog/vacina-herpes-zoster/`, no "Leia também" da dermatologia clínica no lugar de probióticos, que segue com 13 links): ele pedir a indexação no Search Console.
-- [ ] Melanoma publicado em 29/11 (`/blog/melanoma/`, no "Leia também" da dermatologia clínica no lugar de suplemento, segue com 13 links; seção ABCDE do artigo de câncer de pele encurtada com link para ele): indexação das duas URLs pedida por ele em 29/11. Próximo da série: carcinoma basocelular e espinocelular.
-- [ ] Carcinoma basocelular e espinocelular publicado em 30/11 (`/blog/carcinoma-basocelular-e-espinocelular/`, primeiro link do "Leia também" da cirurgia dermatológica): ele pedir a indexação no Search Console.
-- [ ] Olheiras publicado em 30/11 (`/blog/olheiras/`, primeiro link do "Leia também" da dermatologia estética): ele pedir a indexação no Search Console.
-- [ ] Próximos temas (proposta de 01/12/2026, volumes de busca mensais no Brasil pelo OpenSEO, todos com concorrência baixa). Ordem por volume e chance de virar consulta ou procedimento; ele escolhe por onde começar (sugestão: foliculite).
+- [ ] Câncer de pele (`/blog/cancer-de-pele/`, Dezembro Laranja): falta ele linkar o artigo no post do Instagram do início de dezembro.
+- [ ] Ceratose actínica (`/blog/ceratose-actinica/`, publicada em 27/11). Termo principal "ceratose actínica" (22.200 buscas por mês no Brasil, contra 8.100 de "queratose actínica"): conferir no Search Console em janeiro. Ainda sem resposta dele: semanas de uso do imiquimode e intervalo de reavaliação depois do primeiro mês (o texto não traz número).
+- [ ] Acne na mulher adulta (`/blog/acne-na-mulher-adulta/`, publicada em 27/11). O OpenSEO não devolveu volume de busca para os termos (só dificuldade, de 13 a 54); conferir no Search Console em janeiro. Ainda sem resposta dele: quais exames hormonais específicos pede e se pede contracepção durante a isotretinoína (o texto não cita).
+- [ ] Próximos temas (proposta de 01/12/2026, volumes de busca mensais no Brasil pelo OpenSEO, todos com concorrência baixa). Ordem por volume e chance de virar consulta ou procedimento; foliculite escolhida por ele em 08/12 (rascunho em `src/content/blog/foliculite.md`, aguardando as respostas dele).
   1. Foliculite: 165.000. Recorrente; liga com depilação a laser (Prime) no pelo encravado.
   2. Hidradenite supurativa: 110.000. Crônica, acompanhamento com especialista. Perguntar se usa biológico.
   3. Queloide: 74.000. Procedimento no consultório (infiltração); liga com cirurgia e cicatrizes.
