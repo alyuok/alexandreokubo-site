@@ -47,6 +47,11 @@ Na consulta, coloco o algodão e mostro como fazer. Depois, o paciente repete em
 - **Troca a cada 2 a 3 dias:** algodão úmido ou sujo por muito tempo favorece infecção.
 - **Até a unha crescer:** a borda precisa passar do canto da pele, o que leva semanas.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="/images/blog/algodao-unha-encravada-passo-a-passo-vertical.svg" />
+  <img src="/images/blog/algodao-unha-encravada-passo-a-passo.svg" width="960" height="440" alt="Algodão na unha encravada passo a passo: um fiapo fino de algodão enrolado; o algodão colocado sob a ponta livre da unha, no canto que encrava; o dedo visto de lado, com a borda da unha levantada pelo algodão; troca a cada 2 a 3 dias, até a unha crescer" />
+</picture>
+
 ## Microporagem: como fazer a fita na unha encravada?
 
 A microporagem, também chamada de esparadrapagem ou taping, usa uma fita adesiva, como o micropore, para puxar a pele do canto para longe da unha. Assim, a pele deixa de ser pressionada pela borda da unha, e a dor diminui.
