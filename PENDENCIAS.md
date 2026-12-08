@@ -77,7 +77,6 @@ Medição no ar depois da publicação: home no celular com desempenho 91 (era 6
   Corrigido o que importa: as campanhas de consultas e cisto passaram a usar as metas padrão da conta, e as metas padrão filtram por origem (Contato: só Site; Lead telefônico: só chamadas de anúncios).
   De 04 a 10/11, a coluna Conversões só contou WhatsApp, Doctoralia e telefone. Falta conferir, em Metas > Resumo, se só "Contato" e "Lead telefônico" estão como metas padrão da conta (Rotas, Engajamento, Página, Agendamento e Formulário fora).
   Na exportação de 21/11, segmentar por "Ação de conversão" mesmo assim.
-- [ ] Campanhas antigas pausadas ("Unhas - Inicio 18/03 (Clube Fiel)", três Inteligentes de Lunula e unha encravada): remoção autorizada por ele em 08/12. Rodar no Chrome `docs/prompt-remover-campanhas-antigas-2026-12-08.md` (também lista os usuários com acesso à conta).
 
 ### Depois que ele enviar a informação
 - [ ] Atualizar o TikTok em `site.ts` (`sameAs` e `social`), quando ele confirmar a troca.
