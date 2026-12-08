@@ -26,7 +26,7 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 - [ ] Google Ads: não usar público de quem usou a calculadora para remarketing (política do Google para saúde em anúncios personalizados).
 
 ### Google Ads: correções da auditoria de 07/11 (`Prime Dermato`, 138-068-5039)
-- [ ] Quem montou as campanhas e os rascunhos "(Clube Fiel)"? Se foi agência, conferir se ainda tem acesso à conta.
+- Acesso de terceiros à conta: a agência continua com acesso e só altera campanhas com autorização dele (informado em 08/12). Antes de cada análise, ler o Histórico de alterações para separar o que foi feito por ela.
 
 ### Redes
 - [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 3 prontos (queda de cabelo, melasma, micose de unha), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
