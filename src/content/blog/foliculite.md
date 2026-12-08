@@ -29,7 +29,7 @@ sources:
     url: 'https://doi.org/10.1016/j.jaad.2007.04.004'
   - label: 'Waśkiel-Burnat A et al. Management of folliculitis decalvans: the EADV task force on hair diseases position statement. J Eur Acad Dermatol Venereol, 2025'
     url: 'https://doi.org/10.1111/jdv.20687'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, toda vez que eu depilo a virilha aparecem umas bolinhas vermelhas com pus. Já passei pomada de farmácia e não resolve." A queixa é comum, e em geral se trata de foliculite. A pomada falha porque existem tipos diferentes de foliculite, e cada um pede um tratamento.

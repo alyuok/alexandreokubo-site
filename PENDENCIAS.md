@@ -5,6 +5,7 @@ Atualizado em 2026-12-08. Ao concluir um item, apague-o. Ao surgir um novo, acre
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
 ## Do lado do Dr. Alexandre
+- [ ] Pedir a indexação de `https://alexandreokubo.com.br/blog/foliculite/` no Search Console (publicado em 08/12). Aprovado sem responder às 10 perguntas sobre a prática dele: o texto só afirma o laser de diodo na Prime; o resto está como evidência geral. Se ele responder (exame do material, antibióticos, descolonização, Malassezia, laser por fototipo, drenagem de furúnculo, isotretinoína, foliculite decalvante, Clínica Portugal), acrescentar em primeira pessoa.
 - Search Console: todas as páginas publicadas estão indexadas (informado por ele em 08/12). Doctoralia: "Medicina Estética" retirada do perfil (informado por ele em 08/12).
 
 ### Doctoralia
@@ -59,7 +60,7 @@ Medição no ar depois da publicação: home no celular com desempenho 91 (era 6
 - [ ] Câncer de pele (`/blog/cancer-de-pele/`, Dezembro Laranja): falta ele linkar o artigo no post do Instagram do início de dezembro.
 - [ ] Ceratose actínica (`/blog/ceratose-actinica/`, publicada em 27/11). Termo principal "ceratose actínica" (22.200 buscas por mês no Brasil, contra 8.100 de "queratose actínica"): conferir no Search Console em janeiro. Ainda sem resposta dele: semanas de uso do imiquimode e intervalo de reavaliação depois do primeiro mês (o texto não traz número).
 - [ ] Acne na mulher adulta (`/blog/acne-na-mulher-adulta/`, publicada em 27/11). O OpenSEO não devolveu volume de busca para os termos (só dificuldade, de 13 a 54); conferir no Search Console em janeiro. Ainda sem resposta dele: quais exames hormonais específicos pede e se pede contracepção durante a isotretinoína (o texto não cita).
-- [ ] Próximos temas (proposta de 01/12/2026, volumes de busca mensais no Brasil pelo OpenSEO, todos com concorrência baixa). Ordem por volume e chance de virar consulta ou procedimento; foliculite escolhida por ele em 08/12 (rascunho em `src/content/blog/foliculite.md`, aguardando as respostas dele).
+- [ ] Próximos temas (proposta de 01/12/2026, volumes de busca mensais no Brasil pelo OpenSEO, todos com concorrência baixa). Ordem por volume e chance de virar consulta ou procedimento; foliculite escolhida e publicada em 08/12 (`/blog/foliculite/`, primeiro link do "Leia também" da dermatologia clínica, agora com 14 links). Próximo da fila: hidradenite supurativa.
   1. Foliculite: 165.000. Recorrente; liga com depilação a laser (Prime) no pelo encravado.
   2. Hidradenite supurativa: 110.000. Crônica, acompanhamento com especialista. Perguntar se usa biológico.
   3. Queloide: 74.000. Procedimento no consultório (infiltração); liga com cirurgia e cicatrizes.
