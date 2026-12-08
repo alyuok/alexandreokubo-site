@@ -24,6 +24,7 @@ O site novo está no ar desde 09/11/2026 e substituiu o WordPress; a Fase 0 da a
 - [ ] Google Ads: não usar público de quem usou a calculadora para remarketing (política do Google para saúde em anúncios personalizados).
 
 ### Google Ads: correções da auditoria de 07/11 (`Prime Dermato`, 138-068-5039)
+- [ ] Campanha inteligente "Microagulhamento Médico" (pausada, R$ 400/mês): reprovada, aparece como anúncio reprovado no perfil do Google da Prime (achado em 08/12). Leva para `clinica-prime-dermatologia.business.site` (404) e o texto tem "Especialista pela USP" e "Mínimo de dor" (risco no CFM). Recomendação: remover a campanha, com o OK dele. Não reativar.
 - [ ] Quem montou as campanhas e os rascunhos "(Clube Fiel)"? Se foi agência, conferir se ainda tem acesso à conta.
 
 ### Redes
