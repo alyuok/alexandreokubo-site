@@ -51,6 +51,11 @@ Na consulta, coloco o algodão e mostro como fazer. Depois, o paciente repete em
 
 A microporagem, também chamada de esparadrapagem ou taping, usa uma fita adesiva, como o micropore, para puxar a pele do canto para longe da unha. Assim, a pele deixa de ser pressionada pela borda da unha, e a dor diminui.
 
+<picture>
+  <source media="(max-width: 600px)" srcset="/images/blog/microporagem-unha-encravada-corte-vertical.svg" />
+  <img src="/images/blog/microporagem-unha-encravada-corte.svg" width="960" height="410" alt="Desenho em corte do dedão: sem a fita, a pele do canto cobre a borda da unha e fica inflamada; com a fita, a pele é puxada para baixo e para o lado e a borda da unha fica livre" />
+</picture>
+
 O passo a passo que ensino na consulta:
 
 1. **Limpe e seque o dedo.** A fita só gruda bem na pele seca.
@@ -58,6 +63,11 @@ O passo a passo que ensino na consulta:
 3. **Puxe a fita para baixo e para o lado,** em direção à sola do dedo, afastando a pele da borda da unha.
 4. **Dê a volta no dedo, sem apertar.** A fita não pode deixar o dedo roxo, frio ou dormente.
 5. **Troque quando a fita perder a tração,** isto é, quando soltar ou deixar de puxar a pele.
+
+<picture>
+  <source media="(max-width: 600px)" srcset="/images/blog/microporagem-unha-encravada-passo-a-passo-vertical.svg" />
+  <img src="/images/blog/microporagem-unha-encravada-passo-a-passo.svg" width="960" height="440" alt="Microporagem passo a passo no dedão visto de cima: pele limpa e seca; ponta da fita colada na pele ao lado da unha, sem colar na unha; fita puxada para baixo e para o lado, em direção à sola; fita dando a volta no dedo sem apertar" />
+</picture>
 
 ### A microporagem funciona?
 
