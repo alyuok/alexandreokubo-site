@@ -19,7 +19,7 @@ sources:
     url: 'https://doi.org/10.1097/DSS.0000000000004949'
   - label: 'Heidelbaugh JJ, Lee H. Management of the ingrown toenail. Am Fam Physician, 2009'
     url: 'https://pubmed.ncbi.nlm.nih.gov/19235497/'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, a unha está doendo, vermelha no canto, mas eu não queria operar." Muitas vezes não é preciso, pelo menos no começo. Na unha encravada inflamada em fase inicial, tento primeiro o tratamento sem cirurgia, que o próprio paciente continua em casa depois de aprender na consulta.
@@ -79,7 +79,7 @@ Passar só pomada de antibiótico por conta própria costuma falhar pelo mesmo m
 
 O granuloma é a "carne esponjosa" vermelha que cresce no canto da unha encravada e sangra com facilidade. Quando ele aparece, trato no consultório com cauterização ou crioterapia (congelamento com nitrogênio líquido), junto com o algodão, a fita e o creme.
 
-Se a carne esponjosa não diminui com o tratamento ou sangra sem motivo, ela precisa de biópsia. Alguns tumores de pele têm aparência parecida, e só o exame separa um do outro.
+Se a carne esponjosa não diminui com o tratamento ou sangra sem motivo, faço a biópsia no consultório. Alguns tumores de pele têm aparência parecida, e só o exame separa um do outro.
 
 ## Por que a unha encravada volta?
 

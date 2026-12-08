@@ -5,7 +5,7 @@ Atualizado em 2026-12-08. Ao concluir um item, apague-o. Ao surgir um novo, acre
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
 ## Do lado do Dr. Alexandre
-- [ ] Unha encravada inflamada (rascunho de 08/12, `/blog/unha-encravada-inflamada/`): revisar a prévia e aprovar. Na publicação: link no "Leia também" da cirurgia dermatológica e uma frase com link no artigo `/blog/unha-encravada/` (seção do caso leve).
+- [ ] Pedir a indexação de `https://alexandreokubo.com.br/blog/unha-encravada-inflamada/` no Search Console (publicado em 08/12). Em janeiro, conferir no Search Console os termos "pomada para unha encravada" (5.400/mês) e "unha encravada inflamada" (4.400/mês) e se o artigo antigo perdeu posição.
 - [ ] Pedir a indexação de `https://alexandreokubo.com.br/blog/foliculite/` no Search Console (publicado em 08/12). Aprovado sem responder às 10 perguntas sobre a prática dele: o texto só afirma o laser de diodo na Prime; o resto está como evidência geral. Se ele responder (exame do material, antibióticos, descolonização, Malassezia, laser por fototipo, drenagem de furúnculo, isotretinoína, foliculite decalvante, Clínica Portugal), acrescentar em primeira pessoa.
 - Search Console: todas as páginas publicadas estão indexadas (informado por ele em 08/12). Doctoralia: "Medicina Estética" retirada do perfil (informado por ele em 08/12).
 

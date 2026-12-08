@@ -73,7 +73,7 @@ Quem tem **diabetes, má circulação ou imunidade baixa** não deve tentar trat
 
 ### Como tratar a unha encravada leve?
 
-Há técnicas simples que afastam a borda da unha da pele e aliviam a dor rapidamente, como colocar uma pequena mecha de algodão ou um tubinho plástico sob a borda que encrava. Também trato a inflamação e, quando presentes, a micose e o suor excessivo.
+Há técnicas simples que afastam a borda da unha da pele e aliviam a dor rapidamente, como colocar uma pequena mecha de algodão ou um tubinho plástico sob a borda que encrava. Também trato a inflamação e, quando presentes, a micose e o suor excessivo. O passo a passo do algodão e da fita está no artigo sobre [unha encravada inflamada: como tratar sem cirurgia](/blog/unha-encravada-inflamada/).
 
 ### Quando a unha encravada precisa de cirurgia (cantoplastia)?
 

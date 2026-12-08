@@ -147,7 +147,7 @@ Glossário completo: `docs/glossario-cliches-ia.md`. O que denuncia texto de IA 
   As técnicas combinadas são feitas em sessões separadas.
 - **Unha encravada:** cantoplastia com matricectomia cirúrgica, com anestesia local, nas duas clínicas. Não usa fenol (proibido no Brasil).
   A recuperação varia caso a caso, então não cite prazo.
-- **Unha encravada sem cirurgia (confirmado em 08/12/2026, nas duas clínicas):** tenta sempre o tratamento conservador nos casos iniciais, com acompanhamento de perto. Mostra na consulta o algodão sob a borda livre e a microporagem, e o paciente repete em casa (micropore até perder a tração; algodão trocado a cada 2 a 3 dias). Não usa calha nem órtese. Creme com corticoide e antibiótico; antibiótico oral quando já é caso cirúrgico. Granuloma: cauterização ou crioterapia. Espera semanas ou meses antes de indicar a cantoplastia.
+- **Unha encravada sem cirurgia (confirmado em 08/12/2026, nas duas clínicas):** tenta sempre o tratamento conservador nos casos iniciais, com acompanhamento de perto. Mostra na consulta o algodão sob a borda livre e a microporagem, e o paciente repete em casa (micropore até perder a tração; algodão trocado a cada 2 a 3 dias). Não usa calha nem órtese. Creme com corticoide e antibiótico; antibiótico oral quando já é caso cirúrgico. Granuloma: cauterização ou crioterapia. Espera semanas ou meses antes de indicar a cantoplastia. Faz a biópsia do granuloma que não melhora no consultório.
 - **Canetas emagrecedoras:** começa o bioestimulador ainda durante o emagrecimento; usa fios de PDO.
   Ácido hialurônico quando o peso estiver mais estável.
 - **Rosácea:** usa sobretudo luz intensa pulsada e Nd:YAG em alguns casos; isotretinoína em dose baixa nos refratários.
