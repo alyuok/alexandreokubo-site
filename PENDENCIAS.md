@@ -135,7 +135,7 @@ Resultado em 25/11 (período 08/11 a 24/11, lido pelo Chrome; prompt em `docs/pr
 - [ ] Nomes que converteram e não foram negativados: "clínica marina hayashida dermatologia" e "rafael rezende rocha de oliveira" (1 clique cada). Deixar como estão, salvo se ele disser que são colegas da Prime.
 - [ ] Ainda sem resposta dele: "pode tirar a fixação" (anúncios "Ruim" de Micose e Unha) e desmarcar "Download" e "Outro" como metas padrão.
 - [ ] Ideia, precisa do OK dele: perguntar à recepção quantas consultas vieram do Google Ads, já que a conversão é clique em botão.
-- [ ] Reavaliar em 02/12: Cisto, Micose, grupo "Laser" e o teste de 18/11 ("melhores dermatologistas sp": 1 clique e R$ 1,53; "melhores dermatologistas", "dermatologista particular" e "dermatologista especialista em cabelo": 0 cliques).
+- [ ] Rodar no Chrome `docs/prompt-analise-google-ads-2026-12-08.md` (substitui o de 02/12, que não foi rodado). Reavaliar: Cisto, Micose, grupo "Laser" e o teste de 18/11 ("melhores dermatologistas sp": 1 clique e R$ 1,53; "melhores dermatologistas", "dermatologista particular" e "dermatologista especialista em cabelo": 0 cliques).
 
 ### Revisão de linguagem por agentes (10/11)
 Itens 1 a 19 publicados em 10/11 (CFM, padrões de IA, H1 descritivos, seções "Nem todo" e "Quando procurar", botões, psoríase nas unhas reescrita).
