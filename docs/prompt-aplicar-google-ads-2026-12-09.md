@@ -1,14 +1,15 @@
 # Prompt para o Claude no Chrome: aplicar as decisões da análise de 09/12/2026
 
 Autorizado pelo Dr. Alexandre em 09/12/2026: "1. pode pausar; 2. pode negativar; 3. pode; 4. pode". A troca de texto dos sitelinks foi aprovada por ele em 25/11/2026.
-Não autorizado (não fazer): tirar a fixação dos títulos, mudar orçamento, mudar a Micose.
+Fixação dos títulos: autorizada por ele em 09/12/2026 ("pode tirar a fixação"), só na Parte F. Não autorizado: mudar orçamento e mudar a Micose além da Parte F.
+Se as Partes A a E já foram feitas, cole o cabeçalho (ID da conta e regras) e rode só a Parte F.
 
 ---
 
 Você vai operar a conta do Google Ads "Prime Dermato" (ID 138-068-5039) do Dr. Alexandre Okubo, dermatologista (CRM-SP 90.743, RQE 30.051). Responda em português.
 Antes de tudo, confira no canto superior direito que o ID da conta é 138-068-5039. Se não for, pare e avise.
 
-Faça só o que está nas Partes A a E. Não crie, não apague e não altere mais nada: nem orçamentos, lances, palavras-chave positivas, anúncios, fixação de títulos, imagens, públicos, locais ou vínculos.
+Faça só o que está nas Partes A a F. Não crie, não apague e não altere mais nada: nem orçamentos, lances, palavras-chave positivas, textos dos anúncios, imagens, públicos, locais ou vínculos.
 Se a interface pedir uma escolha que não está aqui, pare esse passo e anote.
 
 PARTE A. PAUSAR A CAMPANHA "Unha encravada - Pesquisa"
@@ -44,10 +45,18 @@ E1 Em Metas > Resumo (ou Conversões > Resumo > Metas da conta), anote quais met
 E2 Desmarque como meta padrão só "Downloads" e "Outro". Não exclua as metas nem as ações de conversão.
 E3 Confira que "Contatos" e "Leads de chamada" continuam como metas padrão.
 
+PARTE F. TIRAR A FIXAÇÃO DOS TÍTULOS (anúncios "Ruim")
+F1 Abra os anúncios responsivos de pesquisa com força "Ruim": o do grupo principal da "Micose de unha - Pesquisa" e o da "Unha encravada - Pesquisa" (esta pausada).
+F2 Antes de editar, anote para cada um: a força do anúncio, os títulos fixados e a posição de cada um.
+F3 Tire a fixação de todos os títulos fixados (posição 1 e 2). Não mude nenhum texto, não acrescente nem apague títulos ou descrições, não mude a URL final nem o caminho exibido.
+F4 Salve. Anote a força do anúncio depois e o status (em análise, aprovado, limitado). Se vier reprovação, copie a mensagem exata e não tente corrigir.
+F5 Não mexa no anúncio do grupo "Laser" nem nos anúncios da Marcação e do Cisto.
+
 RELATÓRIO FINAL (curto)
 - Parte A: status antes e depois; as três ativas sem mudança.
 - Parte B: negativas adicionadas por campanha, contagem antes e depois, e as que já existiam.
 - Parte C: valores antes e depois, onde está ligado, status.
 - Parte D: descrições antes e depois de cada sitelink, status e mensagens completas.
 - Parte E: metas padrão antes e depois.
+- Parte F: títulos fixados antes, força do anúncio antes e depois, status.
 - O que não foi possível fazer e por quê.
