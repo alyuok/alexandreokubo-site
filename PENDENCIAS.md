@@ -146,3 +146,15 @@ Itens 1 a 19 publicados em 10/11 (CFM, padrões de IA, H1 descritivos, seções 
 - O "Leia também" da dermatologia clínica foi reduzido a 8 links em 18/11 (artigos que não estão nos cartões). Rever com dados do Search Console no fim de dezembro.
   A escolha deve seguir os dados do Search Console, que ele vai enviar.
 - [ ] Atualizar `LAST_REVIEWED` em `site.ts` sempre que ele revisar o conteúdo institucional.
+
+### Análise do Reversa (09/12)
+Relatório só no Mac dele, fora do git: `_reversa_sdd/confidence-report.md` (achados P-xx).
+- 09/12: publicado. O Analytics só mede em alexandreokubo.com.br. A prévia, os `*.pages.dev` e o `npm run dev` não carregam o gtag.js nem enviam eventos ou conversões ao Google Ads (P-01). Testado na prévia em 09/12.
+- [ ] Ele: conferir no Google Ads se há conversões antigas vindas de `pages.dev` (conversões segmentadas por URL da página) e desconsiderá-las na análise.
+- [ ] Recuperar o segundo lote de carrosséis (toxina botulínica, olheiras, rosácea), que está só na branch `claude/pendencias-md-8xddfz` (02/12), ou confirmar que foi abandonado (P-04). Conferir também `kind-galileo-q5dtdq`, `dazzling-faraday-hjcpu6`, `sharp-mendel-xfbt6n` e `youthful-tesla-ffkfic`, que têm commits fora da `main`.
+- [ ] Uma entidade só para a Prime: usar aqui o `@id` do clinicaprime (`https://primedermatologia.com/#clinica`) no lugar de `/onde-atendo/prime-dermatologia/#clinic` (P-02). O tipo do Dr. Alexandre (`Physician` no clinicaprime, `Person` aqui) é corrigido no clinicaprime (P-03).
+- [ ] `npm run check` no build da Cloudflare; ele confirma o comando no painel (P-07).
+- [ ] Encurtar os titles e as descrições mais longos, com o termo buscado no começo (P-06). É texto, então precisa do aprovado dele. Os maiores: suplemento para cabelo e unha (124), toxina botulínica (116, descrição com 288), vacina herpes-zóster (114).
+- [ ] Página 404 sem canonical e com `noindex` (P-08). Validar o modelo do artigo no `content.config.ts` (P-09).
+- [ ] Apagar as branches antigas do GitHub (25; 20 sem nada fora da `main`), só com a confirmação dele (P-05).
+- [ ] Linha na seção Medição do `CLAUDE.md` sobre a trava de domínio do Analytics (o arquivo está fora da liberação do Reversa).
