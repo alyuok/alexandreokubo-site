@@ -15,6 +15,9 @@ const config = JSON.stringify({ ga4, googleAds, adsConversions });
       window.dataLayer = window.dataLayer || [];
       function gtag() { dataLayer.push(arguments); }
       window.gtag = gtag;
+      // Só o domínio próprio mede. A prévia (rascunhos), os endereços *.pages.dev e o npm run dev
+      // não enviam nada ao GA4 nem conversões ao Google Ads (mesma trava do clinicaprime).
+      const live = location.hostname === 'alexandreokubo.com.br';
       gtag('consent', 'default', {
         ad_storage: 'denied',
         ad_user_data: 'denied',
@@ -28,16 +31,19 @@ const config = JSON.stringify({ ga4, googleAds, adsConversions });
         }
       } catch (e) {}
       gtag('js', new Date());
-      const cfg = JSON.parse(config);
+      const cfg = live ? JSON.parse(config) : {};
       if (cfg.ga4) gtag('config', cfg.ga4);
       if (cfg.googleAds) gtag('config', cfg.googleAds);
-      const s = document.createElement('script');
-      s.async = true;
-      s.src = 'https://www.googletagmanager.com/gtag/js?id=' + primaryId;
-      document.head.appendChild(s);
+      if (live) {
+        const s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=' + primaryId;
+        document.head.appendChild(s);
+      }
 
       // Cliques de contato viram eventos (e conversões no Google Ads, quando configuradas).
       document.addEventListener('click', (ev) => {
+        if (!live) return;
         const a = ev.target.closest && ev.target.closest('a[href]');
         if (!a) return;
         const href = a.getAttribute('href') || '';
