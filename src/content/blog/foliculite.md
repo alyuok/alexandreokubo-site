@@ -3,7 +3,7 @@ title: 'Foliculite: o que é, causas, tipos e como tratar'
 description: 'O que é a foliculite, a inflamação da raiz do pelo, por que aparece depois de depilar ou raspar, se é contagiosa, qual pomada usar e quando a depilação a laser ajuda na foliculite que sempre volta.'
 answer: 'A foliculite é a inflamação da raiz do pelo (folículo), que aparece como bolinhas vermelhas, às vezes com pus, no lugar de onde sai um pelo. As causas mais comuns são bactérias da própria pele, o pelo encravado depois de raspar ou depilar e um fungo chamado Malassezia. O tratamento depende da causa: antisséptico ou antibiótico na bacteriana, antifúngico na fúngica e mudança na forma de tirar os pelos, ou depilação a laser, no pelo encravado.'
 pubDate: 2026-12-08
-reviewedDate: 2026-12-08
+reviewedDate: 2026-12-09
 category: 'Pele'
 about: ['Foliculite', 'Pseudofoliculite (pelo encravado)', 'Foliculite por Malassezia', 'Foliculite bacteriana', 'Furúnculo', 'Depilação a laser']
 sources:
@@ -48,6 +48,8 @@ A foliculite surge em qualquer lugar que tenha pelo: barba, pescoço, virilha, n
 - **Foliculite de piscina ou banheira:** causada pela bactéria *Pseudomonas aeruginosa*, que cresce em banheira de hidromassagem e piscina aquecida mal tratadas. Num surto descrito em 2007, as bolinhas apareceram de 6 a 48 horas depois do banho de banheira. As bolinhas costumam se concentrar nas áreas cobertas pelo maiô ou pela sunga.
 - **Furúnculo e carbúnculo:** a infecção profunda de um folículo (furúnculo) ou de vários folículos vizinhos juntos (carbúnculo). Forma um nódulo quente, vermelho e doloroso, que pode drenar pus.
 
+No consultório, as que mais vejo são a foliculite bacteriana, o pelo encravado e o furúnculo.
+
 No couro cabeludo existe ainda a foliculite decalvante, uma forma crônica que destrói o folículo e deixa falhas definitivas no cabelo. É rara: segundo um consenso europeu de 2025, aparece em 2,8% das pessoas que procuram atendimento por queda de cabelo.
 
 ## O que causa foliculite
@@ -81,21 +83,21 @@ Bolinhas que coçam muito, todas do mesmo tamanho, nas costas, no peito e nos om
 
 ### Foliculite no couro cabeludo
 
-Bolinhas com pus no couro cabeludo podem ser foliculite bacteriana, foliculite por Malassezia, um quadro ligado à dermatite seborreica ou, mais raramente, a foliculite decalvante. Quando há falha de cabelo no local, a avaliação é mais urgente, porque a foliculite decalvante pode deixar cicatriz. A investigação da queda está no artigo sobre [queda de cabelo](/blog/queda-de-cabelo/).
+Bolinhas com pus no couro cabeludo podem ser foliculite bacteriana, foliculite por Malassezia, um quadro ligado à dermatite seborreica ou, mais raramente, a foliculite decalvante. Quando há falha de cabelo no local, a avaliação é mais urgente, porque a foliculite decalvante pode deixar cicatriz. Também atendo a foliculite decalvante. A investigação da queda está no artigo sobre [queda de cabelo](/blog/queda-de-cabelo/).
 
 ## Como tratar foliculite
 
-Na consulta, examino as lesões, vejo onde estão e pergunto como você tira os pelos, que produtos usa, se frequenta piscina ou banheira e se já usou antibiótico ou corticoide. Quando a causa não fica clara ou a foliculite não melhora com o tratamento, o exame do material da lesão no laboratório mostra se há bactéria ou fungo.
+Na consulta, examino as lesões, vejo onde estão e pergunto como você tira os pelos, que produtos usa, se frequenta piscina ou banheira e se já usou antibiótico ou corticoide. Na grande maioria dos casos, o exame da pele basta e não peço exame de laboratório. Ele fica para quando a causa não está clara ou a foliculite não melhora: o exame do material da lesão mostra se há bactéria ou fungo.
 
 ### Foliculite bacteriana
 
-A foliculite leve pode melhorar sozinha em poucos dias, com higiene e sem raspar a área. Se não melhorar, o tratamento costuma usar sabonete antisséptico e antibiótico em creme ou pomada, como a mupirocina ou o ácido fusídico. Na foliculite extensa, que volta muito ou vem com febre, o médico pode indicar antibiótico por via oral.
+A foliculite leve pode melhorar sozinha em poucos dias, com higiene e sem raspar a área. Se não melhorar, em geral trato com antibiótico em creme ou pomada: mupirocina, ácido fusídico ou clindamicina. Na foliculite extensa, que volta muito ou vem com febre, o médico pode indicar antibiótico por via oral.
 
-O furúnculo e o carbúnculo maiores, segundo a diretriz da Sociedade Americana de Doenças Infecciosas (IDSA), são tratados com a drenagem do pus, feita pelo médico. Espremer em casa pode empurrar a infecção para mais fundo.
+O furúnculo e o carbúnculo maiores, segundo a diretriz da Sociedade Americana de Doenças Infecciosas (IDSA), são tratados com a drenagem do pus, feita pelo médico. Quando é necessário, faço a drenagem no consultório. Espremer em casa pode empurrar a infecção para mais fundo.
 
 ### Foliculite por Malassezia
 
-O antibiótico não funciona nesse tipo, porque a causa é um fungo, e pode até piorar o quadro. O tratamento usa antifúngico: xampu ou loção de cetoconazol, por exemplo, aplicado na pele do tronco, e, nos casos extensos ou que não respondem, antifúngico por via oral. Como o fungo faz parte da pele, a foliculite por Malassezia tende a voltar. Uma revisão sistemática de 2020, que avaliou 21 estudos, recomenda que o tratamento inclua a prevenção de novas crises. Por isso, usar o antifúngico tópico de tempos em tempos ajuda a evitar novas crises.
+O antibiótico não funciona nesse tipo, porque a causa é um fungo, e pode até piorar o quadro. Uso o antifúngico tópico, como o cetoconazol, aplicado na pele do tronco, e o antifúngico por via oral, como o itraconazol ou o fluconazol. Como o fungo faz parte da pele, a foliculite por Malassezia tende a voltar. Uma revisão sistemática de 2020, que avaliou 21 estudos, recomenda que o tratamento inclua a prevenção de novas crises. Por isso, depois do tratamento, deixo um xampu antifúngico de manutenção, usado de tempos em tempos no tronco.
 
 ### Pseudofoliculite (pelo encravado)
 
@@ -106,13 +108,13 @@ O tratamento começa pela forma de tirar o pelo:
 - **Se usar lâmina:** lâmina nova, de uma só lâmina, a favor do pelo, sem esticar a pele e com espuma ou gel.
 - **Pelo encravado:** soltar a ponta com uma agulha estéril, sem arrancar o pelo pela raiz. Pinça e cera tendem a piorar.
 
-Nas lesões mais inflamadas, o dermatologista pode indicar creme com corticoide por pouco tempo, antibiótico ou produtos que afinam a camada de queratina da pele. As manchas escuras que ficam depois também têm tratamento.
+Nas lesões mais inflamadas, faço infiltração de corticoide no consultório. Nos casos muito recorrentes, prescrevo isotretinoína oral, que exige acompanhamento médico e não pode ser usada na gravidez. As manchas escuras que ficam depois também têm tratamento.
 
 ## Foliculite tem cura? Por que ela volta?
 
 A maioria das crises melhora com o tratamento. A foliculite costuma voltar quando o gatilho continua presente: a mesma forma de depilar, a roupa abafada, a pele oleosa ou a bactéria que mora no nariz.
 
-Na foliculite e no furúnculo de repetição pelo estafilococo, uma opção é a descolonização: pomada antibiótica dentro do nariz e banho com sabonete antisséptico por alguns dias. Um ensaio randomizado com 183 crianças que tiveram abscesso de pele por estafilococo comparou tratar só a criança ou toda a família. Em 12 meses, a infecção de pele voltou em 72% das crianças tratadas sozinhas e em 52% quando toda a casa foi tratada. O estudo foi feito com crianças e com abscessos, mas sugere que a bactéria circula entre as pessoas da casa.
+Na foliculite e no furúnculo de repetição pelo estafilococo, uso a descolonização: pomada antibiótica dentro do nariz e banho com sabonete antisséptico por alguns dias. Um ensaio randomizado com 183 crianças que tiveram abscesso de pele por estafilococo comparou tratar só a criança ou toda a família. Em 12 meses, a infecção de pele voltou em 72% das crianças tratadas sozinhas e em 52% quando toda a casa foi tratada. O estudo foi feito com crianças e com abscessos, mas sugere que a bactéria circula entre as pessoas da casa.
 
 ## Depilação a laser para foliculite e pelo encravado
 
@@ -120,9 +122,9 @@ Quando a causa é o pelo encravado e a foliculite volta toda vez que a pessoa de
 
 Os estudos sobre laser no pelo encravado são pequenos. Num deles, 13 homens de pele negra (fototipos V e VI) com pseudofoliculite no pescoço foram tratados com laser de diodo de 810 nm em um lado, e o outro lado ficou sem laser. No lado tratado, o número médio de lesões caiu de 22,5 para 5. No lado sem laser, a queda não foi significativa.
 
-Na pele morena e negra, o laser pede mais cuidado, porque a pele também absorve parte da luz. Segundo uma revisão sobre o tema, o laser de diodo e o Nd:YAG de pulso longo são os mais adequados para essas peles, com energia mais baixa e pulsos mais longos. A Prime usa o laser de diodo.
+Na pele morena e negra, o laser pede mais cuidado, porque a pele também absorve parte da luz. Segundo uma revisão sobre o tema, o laser de diodo e o Nd:YAG de pulso longo são os mais adequados para essas peles, com energia mais baixa e pulsos mais longos.
 
-Na Prime, a depilação é feita com laser de diodo, em todas as áreas do corpo. As sessões, os cuidados e o uso na pele morena estão na página de [depilação a laser na Vila Clementino](https://primedermatologia.com/estetica/depilacao-a-laser/). O laser age no pigmento do pelo, por isso não funciona em pelos brancos ou muito claros. Antes de começar, a foliculite ativa precisa estar controlada.
+Indico a depilação a laser da Prime no pelo encravado da barba, da virilha e das axilas. Ela é feita com laser de diodo, em todas as áreas do corpo. Indico até o fototipo IV a V (pele morena), com parâmetros mais conservadores. As sessões, os cuidados e o uso na pele morena estão na página de [depilação a laser na Vila Clementino](https://primedermatologia.com/estetica/depilacao-a-laser/). O laser age no pigmento do pelo, por isso não funciona em pelos brancos ou muito claros. Antes de começar, a foliculite ativa precisa estar controlada. Na Clínica Portugal, em Santo André, que não tem laser, o tratamento é com remédio, e oriento o laser quando é necessário.
 
 ## Como evitar foliculite
 
