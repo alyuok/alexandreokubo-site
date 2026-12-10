@@ -2,8 +2,8 @@
 title: 'Hidradenite supurativa: o que é, causas, sintomas e tratamento'
 description: 'O que é a hidradenite supurativa, a doença que forma caroços e "furúnculos" de repetição nas axilas, virilha e embaixo das mamas. Por que aparece, se tem cura, se é contagiosa e quais tratamentos existem: antibiótico, imunobiológico, laser e cirurgia.'
 answer: 'A hidradenite supurativa é uma doença inflamatória crônica da pele que forma nódulos dolorosos, abscessos e túneis que drenam pus nas axilas, virilha, nádegas e embaixo das mamas. Ela não é contagiosa nem vem de falta de higiene. Não tem cura definitiva, mas pode ser controlada com antibióticos, imunobiológicos, laser e cirurgia, conforme a gravidade.'
-pubDate: 2026-12-09
-reviewedDate: 2026-12-09
+pubDate: 2026-12-10
+reviewedDate: 2026-12-10
 category: 'Pele'
 about: ['Hidradenite supurativa', 'Acne inversa', 'Furúnculo de repetição', 'Estadiamento de Hurley', 'Imunobiológicos', 'Depilação a laser']
 sources:
@@ -37,7 +37,7 @@ sources:
     url: 'https://doi.org/10.1159/000526537'
   - label: 'Tzellos T et al. Conventional treatment of hidradenitis suppurativa: serving the window of opportunity concept. Clin Dermatol, 2025'
     url: 'https://doi.org/10.1016/j.clindermatol.2025.05.015'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, eu já drenei esse caroço da axila três vezes no pronto-socorro, e ele sempre volta no mesmo lugar." Quando ouço isso, penso logo em hidradenite supurativa. Muita gente trata cada crise como um furúnculo isolado.
@@ -103,7 +103,7 @@ O exame da pele mostra o que está na superfície, mas a hidradenite costuma ir 
 
 Num estudo espanhol, com 143 pacientes, o ultrassom mudou a classificação da doença. Entre os que o exame clínico tinha classificado como grau I de Hurley, o mais leve, 44,7% passaram para um grau mais grave depois do ultrassom. Com essa informação, a decisão de aumentar o tratamento subiu de 54,5% para 67,1% dos pacientes.
 
-Por isso, na suspeita de hidradenite e quando é preciso saber a real extensão da doença, indico o ultrassom de alta frequência. Ele ajuda a confirmar o diagnóstico mais cedo, a separar a hidradenite de outros caroços, a escolher o tratamento e a acompanhar a resposta.
+Por isso, na suspeita de hidradenite e quando é preciso saber a real extensão da doença, indico o ultrassom de alta frequência, feito em serviços de imagem que fazem esse exame. Ele ajuda a confirmar o diagnóstico mais cedo, a separar a hidradenite de outros caroços, a escolher o tratamento e a acompanhar a resposta.
 
 ### Hidradenite supurativa é contagiosa?
 
