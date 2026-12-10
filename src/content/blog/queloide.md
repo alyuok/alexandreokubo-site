@@ -25,6 +25,8 @@ sources:
     url: 'https://doi.org/10.1007/s00266-024-04092-0'
   - label: "O'Brien L, Jones DJ. Silicone gel sheeting for preventing and treating hypertrophic and keloid scars. Cochrane Database Syst Rev, 2013"
     url: 'https://doi.org/10.1002/14651858.CD003826.pub3'
+  - label: 'Deng K et al. Strontium-90 brachytherapy following intralesional triamcinolone and 5-fluorouracil injections for keloid treatment: a randomized controlled trial. PLoS One, 2021'
+    url: 'https://doi.org/10.1371/journal.pone.0248799'
 status: rascunho
 ---
 
@@ -43,7 +45,7 @@ As duas são cicatrizes altas, e muita gente chama as duas de queloide. A difere
 - **Cicatriz hipertrófica:** fica dentro dos limites do corte, aparece nas primeiras semanas e tende a achatar sozinha com os meses.
 - **Queloide:** ultrapassa a borda do machucado, pode surgir meses depois, não regride sozinho e volta com mais facilidade depois de retirado.
 
-O dermatologista separa uma da outra pela forma, pela borda e pela história da cicatriz.
+Na consulta, separo uma da outra pela forma, pela borda e pela história da cicatriz.
 
 ## Por que o queloide aparece?
 
@@ -73,33 +75,41 @@ A escolha depende do tamanho, do local, do tempo de existência e da resposta a 
 
 ### Infiltração de corticoide no queloide
 
-A infiltração é a injeção de corticoide (triancinolona) dentro da cicatriz. Os consensos a consideram o tratamento de primeira linha. O corticoide diminui a inflamação e a produção de colágeno, e a cicatriz tende a amolecer e baixar ao longo das sessões, em geral repetidas a cada poucas semanas. Os efeitos colaterais possíveis são afinamento da pele, vasinhos e manchas mais claras no local.
+A infiltração é a injeção de corticoide (triancinolona) dentro da cicatriz. Os consensos a consideram o tratamento de primeira linha, e é a que faço no consultório, nas duas clínicas. O corticoide diminui a inflamação e a produção de colágeno, e a cicatriz tende a amolecer e baixar ao longo das sessões, em geral repetidas a cada poucas semanas. Os efeitos colaterais possíveis são afinamento da pele, vasinhos e manchas mais claras no local.
 
-Uma meta-análise de 2024, com 13 estudos (12 ensaios randomizados), comparou a infiltração de corticoide com a combinação de corticoide e 5-fluorouracila, um medicamento que freia a multiplicação das células da cicatriz. A combinação teve mais chance de boa resposta do que o corticoide sozinho e causou menos vasinhos.
+Outra opção descrita nos estudos é associar a 5-fluorouracila. Uma meta-análise de 2024, com 13 estudos (12 ensaios randomizados), comparou a infiltração de corticoide com a combinação de corticoide e 5-fluorouracila, um medicamento que freia a multiplicação das células da cicatriz. A combinação teve mais chance de boa resposta do que o corticoide sozinho e causou menos vasinhos.
 
 ### Crioterapia
 
-A crioterapia congela a cicatriz com nitrogênio líquido. Uma meta-análise de 2026, com 13 estudos e 1.012 casos, mostrou que a crioterapia associada à infiltração de corticoide teve taxa de resposta maior do que os tratamentos comparados. Os autores recomendam cautela, porque faltam estudos grandes. Na pele morena e negra, a crioterapia pode deixar manchas claras.
+A crioterapia congela a cicatriz com nitrogênio líquido, e também a uso no queloide. Uma meta-análise de 2026, com 13 estudos e 1.012 casos, mostrou que a crioterapia associada à infiltração de corticoide teve taxa de resposta maior do que os tratamentos comparados. Os autores recomendam cautela, porque faltam estudos grandes. Na pele morena e negra, a crioterapia pode deixar manchas claras.
 
 ### Toxina botulínica no queloide
 
-A toxina botulínica, aplicada dentro da cicatriz, parece agir diminuindo a tensão da pele no local. Comparada ao placebo, ela melhorou a cicatriz numa meta-análise de 2019. É uma opção mais recente, usada em geral junto com outros tratamentos.
+A toxina botulínica, aplicada dentro da cicatriz, parece agir diminuindo a tensão da pele no local. Comparada ao placebo, ela melhorou a cicatriz numa meta-análise de 2019. É uma opção mais recente, que uso conforme o caso, em geral junto com outros tratamentos.
 
 ### Laser
 
-Os lasers vasculares e fracionados ajudam na vermelhidão e na textura e entram como complemento, segundo o consenso internacional. Eles não substituem a infiltração.
+Os lasers vasculares e fracionados ajudam na vermelhidão e na textura e entram como complemento, segundo o consenso internacional. Eles não substituem a infiltração, e a indicação do laser depende da avaliação de cada cicatriz.
 
 ### Cirurgia para retirar o queloide
 
 Tirar o queloide só com cirurgia costuma dar errado: o corte novo pode formar um queloide igual ou maior. Por isso, os consensos recomendam combinar a retirada com outro tratamento logo depois.
 
+No queloide muito grande, faço a redução de volume (debulking): retiro parte do tecido de dentro do queloide para diminuir o tamanho e, depois, sigo com as infiltrações de corticoide.
+
 Uma meta-análise de 2019, com 14 estudos e 996 pacientes, mostrou que retirar o queloide e fazer radioterapia depois teve resultado melhor do que a cirurgia sozinha. Outra revisão, de 2026, com 106 estudos e 10.745 queloides, encontrou volta do queloide em 14% a 18% dos casos tratados com cirurgia e radioterapia, conforme o tipo de radiação.
 
-No queloide da orelha, a volta foi menor quando a cirurgia era seguida de infiltração de corticoide ou de radioterapia do que com a cirurgia sozinha (meta-análise de 2024). Brincos de pressão no lóbulo, depois da cirurgia, também são usados para diminuir a chance de voltar.
+No queloide da orelha, a volta foi menor quando a cirurgia era seguida de infiltração de corticoide ou de radioterapia do que com a cirurgia sozinha (meta-análise de 2024). Depois da cirurgia na orelha, indico o brinco de pressão no lóbulo, que comprime a cicatriz e ajuda a diminuir a chance de voltar.
+
+### Betaterapia depois da cirurgia
+
+A betaterapia é um tipo de radioterapia superficial, feita com uma placa que emite radiação beta (estrôncio-90) encostada sobre a cicatriz, em poucas sessões curtas, logo depois da retirada do queloide. A radiação beta penetra só alguns milímetros na pele e age sobre as células que produziriam o colágeno em excesso. Ela é aplicada por equipe de radioterapia.
+
+Num ensaio randomizado chinês, com 31 pacientes e 42 queloides pequenos tratados com infiltração, a betaterapia com estrôncio-90 diminuiu a volta do queloide em 1 ano de 85,7% para 44,4%. É um estudo pequeno. Com quem já teve queloide e vai operar, converso sobre a betaterapia como opção para diminuir a chance de voltar.
 
 ## Pomada para queloide funciona?
 
-Pomada sozinha não tira um queloide formado. O que tem algum estudo são as placas e os géis de silicone. Uma revisão da Cochrane, com 20 ensaios e 873 pessoas, encontrou diminuição da espessura e melhora da cor das cicatrizes com a placa de silicone, mas a qualidade dos estudos é baixa. Para prevenir, a evidência também é fraca, embora o silicone seja usado em quem tem tendência a queloide.
+Pomada sozinha não tira um queloide formado. O que tem algum estudo são as placas e os géis de silicone, que indico. Uma revisão da Cochrane, com 20 ensaios e 873 pessoas, encontrou diminuição da espessura e melhora da cor das cicatrizes com a placa de silicone, mas a qualidade dos estudos é baixa. Para prevenir, a evidência também é fraca, embora o silicone seja usado em quem tem tendência a queloide.
 
 Pomadas com extrato de cebola e outras fórmulas vendidas na farmácia têm menos estudos e resultados variáveis. Corticoide em pomada costuma ter pouco efeito em um queloide espesso, porque penetra pouco.
 
