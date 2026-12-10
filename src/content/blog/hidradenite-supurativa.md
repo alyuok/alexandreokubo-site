@@ -29,6 +29,14 @@ sources:
     url: 'https://doi.org/10.1002/lsm.23796'
   - label: 'Krajewski PK et al. The therapeutic potential of GLP-1 receptor agonists in the management of hidradenitis suppurativa: a systematic review of anti-inflammatory and metabolic effects. J Clin Med, 2024'
     url: 'https://doi.org/10.3390/jcm13216292'
+  - label: 'Marzano AV et al. Evidence for a window of opportunity in hidradenitis suppurativa treated with adalimumab: a retrospective, real-life multicentre cohort study. Br J Dermatol, 2021'
+    url: 'https://doi.org/10.1111/bjd.18983'
+  - label: 'Martorell A et al. Ultrasound as a diagnostic and management tool in hidradenitis suppurativa patients: a multicentre study. J Eur Acad Dermatol Venereol, 2019'
+    url: 'https://doi.org/10.1111/jdv.15710'
+  - label: 'Wortsman X et al. Can ultrasound examinations generate pain in hidradenitis suppurativa patients? Results from a multicentric cross-sectional study. Dermatology, 2023'
+    url: 'https://doi.org/10.1159/000526537'
+  - label: 'Tzellos T et al. Conventional treatment of hidradenitis suppurativa: serving the window of opportunity concept. Clin Dermatol, 2025'
+    url: 'https://doi.org/10.1016/j.clindermatol.2025.05.015'
 status: rascunho
 ---
 
@@ -46,7 +54,7 @@ Sim. Uma meta-análise de 2025, com 25 estudos em 23 países e 22.743 pessoas ex
 
 ### Por que demora tanto para ser diagnosticada?
 
-Não existe exame de sangue que confirme a hidradenite. O diagnóstico é clínico: o médico junta o tipo de lesão, os locais e a história de crises que voltam. Como cada crise parece um furúnculo comum, o paciente costuma passar por vários atendimentos antes de alguém ligar os pontos. Uma revisão de 2021 descreve um atraso de até vários anos entre os primeiros sintomas e o diagnóstico.
+Não existe exame de sangue que confirme a hidradenite. O diagnóstico é clínico: o médico junta o tipo de lesão, os locais e a história de crises que voltam. Como cada crise parece um furúnculo comum, o paciente costuma passar por vários atendimentos antes de alguém ligar os pontos. Uma revisão de 2025 sobre o tratamento da hidradenite cita um atraso de até sete anos entre os primeiros sintomas e o diagnóstico.
 
 ## Quais são os sintomas da hidradenite supurativa?
 
@@ -83,13 +91,27 @@ Alguns fatores aparecem associados à doença. Uma meta-análise de 2024, com 23
 
 São estudos observacionais, que mostram associação, e não provam que um fator causa o outro. Mesmo assim, as diretrizes recomendam parar de fumar e perder peso como parte do tratamento.
 
+### Por que o diagnóstico precoce muda o curso da doença?
+
+A hidradenite começa com inflamação e, com o tempo, forma túneis e cicatrizes que não voltam atrás. Especialistas chamam de janela de oportunidade o período inicial, em que o tratamento tem mais chance de controlar a inflamação antes que esse dano se instale.
+
+Os dados vêm de estudos observacionais. Num estudo italiano, com 389 pacientes tratados com adalimumabe em 21 centros, quem começou o remédio mais de 10 anos depois dos primeiros sintomas teve uma chance cerca de duas vezes maior de não responder ao tratamento. Isso mostra associação, e não prova que esperar cause a falha, mas é o motivo pelo qual não vale tratar crise por crise durante anos.
+
+### Para que serve o ultrassom na hidradenite?
+
+O exame da pele mostra o que está na superfície, mas a hidradenite costuma ir mais fundo. O ultrassom de alta frequência, também chamado de ultrassom dermatológico, mostra embaixo da pele os abscessos, os túneis e os folículos dilatados que ainda não aparecem por fora. Ele não usa radiação e, num estudo com 317 pacientes, 77,3% não sentiram dor durante o exame.
+
+Num estudo espanhol, com 143 pacientes, o ultrassom mudou a classificação da doença. Entre os que o exame clínico tinha classificado como grau I de Hurley, o mais leve, 44,7% passaram para um grau mais grave depois do ultrassom. Com essa informação, a decisão de aumentar o tratamento subiu de 54,5% para 67,1% dos pacientes.
+
+Por isso, na suspeita de hidradenite e quando é preciso saber a real extensão da doença, indico o ultrassom de alta frequência. Ele ajuda a confirmar o diagnóstico mais cedo, a separar a hidradenite de outros caroços, a escolher o tratamento e a acompanhar a resposta.
+
 ### Hidradenite supurativa é contagiosa?
 
 Não. O pus da hidradenite não transmite a doença para outra pessoa, e ela não é causada por falta de banho. Usar sabonete antisséptico ajuda a controlar o cheiro e as bactérias da superfície, mas não impede as crises.
 
 ## Hidradenite supurativa tem cura?
 
-Não tem cura definitiva, mas é controlável. O objetivo do tratamento é diminuir o número de crises, a dor e a drenagem e evitar que se formem novos túneis e cicatrizes. Quanto antes o tratamento começa, menos tecido a doença destrói.
+Não tem cura definitiva, mas é controlável. O objetivo do tratamento é diminuir o número de crises, a dor e a drenagem e evitar que se formem novos túneis e cicatrizes. Quanto antes o tratamento começa, menor tende a ser o dano à pele, como explico na parte sobre a janela de oportunidade.
 
 ## Como é o tratamento da hidradenite supurativa?
 
