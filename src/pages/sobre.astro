@@ -89,7 +89,7 @@ const url = `${SITE_URL}/sobre/`;
       <dl class="facts">
         <dt>Registro no CREMESP</dt><dd>{doctor.crm}</dd>
         <dt>Especialidade</dt><dd>Dermatologia · {doctor.rqe}</dd>
-        <dt>Sociedade</dt><dd>{doctor.memberships.join(', ')}</dd>
+        <dt>Sociedade</dt><dd>Membro titular da {doctor.memberships.join(', ')}</dd>
         <dt>Locais de atendimento</dt><dd>{locations.map((l) => `${l.shortName} (${l.city})`).join(' · ')}</dd>
       </dl>
     </div>
