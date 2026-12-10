@@ -73,14 +73,14 @@ const guias = DESTAQUES.map((id) => cards.find((c) => c.id === id)).filter(Boole
   {guias.length > 0 && (
     <section class="section section--white guias-sec" id="guias">
       <div class="wrap">
-        <h2 class="h-sec">Guias completos por tema</h2>
+        <h2 class="h-sec">Guias por tema</h2>
         <div class="guias">
           {guias.map((g) => (
             <a class="guia" href={`/blog/${g.id}/`}>
               <span class="cat">{g.temaNome}</span>
               <strong>{g.title}</strong>
               <span class="resumo">{g.description}</span>
-              <span class="ler">Ler guia completo →</span>
+              <span class="ler">Ler o guia →</span>
             </a>
           ))}
         </div>
@@ -104,7 +104,7 @@ const guias = DESTAQUES.map((id) => cards.find((c) => c.id === id)).filter(Boole
           </li>
         ))}
       </ul>
-      <p class="vazio" id="vazio" hidden>Nenhum artigo encontrado. Tente outra palavra ou <a href="/onde-atendo/" data-agendar>agende uma consulta</a>.</p>
+      <p class="vazio" id="vazio" hidden>Nenhum artigo encontrado. Tente outra palavra ou escolha um tema acima. Se a dúvida for sobre a sua pele, <a href="/onde-atendo/" data-agendar>agende uma consulta</a>.</p>
       <p class="tema-link">Veja também: <a href={LIFESTYLE.href}>{LIFESTYLE.name}</a>.</p>
     </div>
   </section>
@@ -113,7 +113,7 @@ const guias = DESTAQUES.map((id) => cards.find((c) => c.id === id)).filter(Boole
     <div class="wrap faixa-in">
       <div>
         <h2>Dúvida sobre uma mancha, uma queda de cabelo ou uma lesão na pele?</h2>
-        <p>Os artigos orientam, mas o diagnóstico depende do exame. Atendo em São Paulo (Vila Clementino) e em Santo André, e também por teleconsulta.</p>
+        <p>Os artigos orientam, mas o diagnóstico depende do exame. Atendo em São Paulo (Vila Clementino), em Santo André e por teleconsulta.</p>
       </div>
       <div class="faixa-acao">
         <a class="btn" href="/onde-atendo/" data-agendar>Agendar consulta</a>
