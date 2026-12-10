@@ -27,6 +27,8 @@ sources:
     url: 'https://doi.org/10.1016/S0140-6736(24)00101-6'
   - label: 'Shipman WD et al. Efficacy of laser hair removal in hidradenitis suppurativa: a systematic review and meta-analysis. Lasers Surg Med, 2024'
     url: 'https://doi.org/10.1002/lsm.23796'
+  - label: 'Krajewski PK et al. The therapeutic potential of GLP-1 receptor agonists in the management of hidradenitis suppurativa: a systematic review of anti-inflammatory and metabolic effects. J Clin Med, 2024'
+    url: 'https://doi.org/10.3390/jcm13216292'
 status: rascunho
 ---
 
@@ -91,7 +93,7 @@ Não tem cura definitiva, mas é controlável. O objetivo do tratamento é dimin
 
 ## Como é o tratamento da hidradenite supurativa?
 
-O tratamento depende do grau e da quantidade de inflamação. As diretrizes europeias de 2025 recomendam juntar duas coisas: remédio para controlar a inflamação e procedimento para retirar o tecido já danificado, como túneis e cicatrizes.
+O tratamento depende do grau e da quantidade de inflamação. No consultório, a maior parte dos casos que acompanho é leve a moderada. As diretrizes europeias de 2025 recomendam juntar duas coisas: remédio para controlar a inflamação e procedimento para retirar o tecido já danificado, como túneis e cicatrizes.
 
 ### Cuidados que ajudam em todos os graus
 
@@ -104,15 +106,15 @@ O tratamento depende do grau e da quantidade de inflamação. As diretrizes euro
 
 ### Pomada e remédios para hidradenite leve
 
-Nos casos leves, o tratamento costuma usar antibiótico em loção ou gel, como a clindamicina, e antisséptico na pele. Nas lesões inflamadas isoladas, a infiltração de corticoide dentro do nódulo, prevista nas diretrizes norte-americanas, pode diminuir a dor e o inchaço.
+Nos casos leves, o tratamento costuma usar antibiótico em loção ou gel, como a clindamicina, e antisséptico na pele. Nas lesões inflamadas isoladas, faço no consultório a infiltração de corticoide dentro do nódulo, prevista nas diretrizes norte-americanas, que pode diminuir a dor e o inchaço.
 
 ### Antibiótico por via oral
 
-Quando há mais lesões, as diretrizes indicam antibióticos da família das tetraciclinas, como a doxiciclina, por algumas semanas, ou a combinação de clindamicina com rifampicina. Para as diretrizes europeias de 2025, as tetraciclinas são uma alternativa eficaz à combinação. O antibiótico aqui age mais contra a inflamação do que contra uma infecção comum.
+Quando há mais lesões, uso antibióticos da família das tetraciclinas, como a doxiciclina, por algumas semanas, ou a combinação de clindamicina com rifampicina, as duas opções das diretrizes. Para as diretrizes europeias de 2025, as tetraciclinas são uma alternativa eficaz à combinação. O antibiótico aqui age mais contra a inflamação do que contra uma infecção comum.
 
 ### Imunobiológicos para hidradenite moderada a grave
 
-Os imunobiológicos são remédios injetáveis que bloqueiam uma peça específica da inflamação. Três deles foram aprovados na Europa para a hidradenite moderada a grave: o adalimumabe, o secuquinumabe e o bimequizumabe.
+Os imunobiológicos são remédios injetáveis que bloqueiam uma peça específica da inflamação. Três deles foram aprovados na Europa para a hidradenite moderada a grave: o adalimumabe, o secuquinumabe e o bimequizumabe. Prescrevo os três, conforme o caso.
 
 - **Adalimumabe:** nos dois ensaios PIONEER, com 633 pacientes, a resposta clínica em 12 semanas foi de 41,8% contra 26% com placebo em um estudo e de 58,9% contra 27,6% no outro.
 - **Secuquinumabe:** nos ensaios SUNSHINE e SUNRISE, com 1.084 pacientes, a resposta em 16 semanas ficou entre 42% e 46% com o remédio, contra 31% a 34% com placebo.
@@ -122,15 +124,23 @@ Nesses estudos, "resposta" quer dizer cair pela metade o número de nódulos e a
 
 ### Depilação a laser na hidradenite
 
-Como a doença começa no folículo do pelo, o laser que destrói o folículo pode diminuir as crises. Uma revisão sistemática de 2024 reuniu 10 estudos, com 227 pacientes e 6 ensaios randomizados, e todos mostraram melhora da gravidade com a depilação a laser, com efeitos colaterais leves, como dor e vermelhidão passageiras. A maior parte dos dados é com o laser Nd:YAG de pulso longo e com o laser de alexandrite. O laser funciona melhor nas fases iniciais e quando a inflamação está controlada.
+Como a doença começa no folículo do pelo, o laser que destrói o folículo pode diminuir as crises. Uma revisão sistemática de 2024 reuniu 10 estudos, com 227 pacientes e 6 ensaios randomizados, e todos mostraram melhora da gravidade com a depilação a laser, com efeitos colaterais leves, como dor e vermelhidão passageiras. A maior parte dos dados é com o laser Nd:YAG de pulso longo e com o laser de alexandrite; com o laser de diodo, há menos estudos.
+
+Indico a depilação a laser de diodo da Prime para quem tem hidradenite nas axilas, na virilha e em outras dobras. Como funciona, as sessões e os cuidados estão na página de [depilação a laser na Vila Clementino](https://primedermatologia.com/estetica/depilacao-a-laser/).
 
 ### Cirurgia para hidradenite supurativa
 
-Os túneis e as cicatrizes não somem com remédio. Para eles, as diretrizes indicam procedimentos que vão da abertura do túnel (destelhamento, em que se retira o "teto" do túnel e a ferida cicatriza aberta) até a retirada de toda a pele doente da região nos casos mais extensos. A escolha depende do estágio de Hurley daquela área.
+Os túneis e as cicatrizes não somem com remédio. Para eles, as diretrizes indicam procedimentos que vão da abertura do túnel (destelhamento, em que se retira o "teto" do túnel e a ferida cicatriza aberta) até a retirada de toda a pele doente da região nos casos mais extensos. A escolha depende do estágio de Hurley daquela área. Quando há indicação de cirurgia, encaminho ao cirurgião.
+
+### Outros remédios em casos selecionados
+
+Em casos selecionados, uso isotretinoína, metformina ou espironolactona, conforme o perfil do paciente. A isotretinoína e a espironolactona não podem ser usadas na gravidez.
+
+Quando há obesidade ou diabetes, posso indicar os agonistas de GLP-1, os remédios das chamadas [canetas emagrecedoras](/blog/canetas-emagrecedoras-pele-unhas-ozempic-face/). Uma revisão sistemática de 2024, que reuniu 25 estudos, encontrou relatos de perda de peso, menos inflamação no corpo e melhora das lesões com a liraglutida e a semaglutida. A maior parte desses dados ainda é inicial, e o uso na hidradenite precisa de estudos maiores.
 
 ## Como a hidradenite afeta o dia a dia
 
-A dor, o cheiro da secreção e as cicatrizes em áreas íntimas pesam no dia a dia. Muitos pacientes evitam academia, praia e relações íntimas. Segundo a revisão de 2021, a hidradenite também aparece associada a outras doenças, como diabetes tipo 2, síndrome metabólica, síndrome dos ovários policísticos, depressão e doença inflamatória do intestino. Por isso, conte na consulta se você tem algum desses problemas ou sintomas.
+A dor, o cheiro da secreção e as cicatrizes em áreas íntimas pesam no dia a dia. Muitos pacientes evitam academia, praia e relações íntimas. Segundo a revisão de 2021, a hidradenite também aparece associada a outras doenças, como diabetes tipo 2, síndrome metabólica, síndrome dos ovários policísticos, depressão e doença inflamatória do intestino. Por isso, na consulta, peço glicemia e outros exames metabólicos e encaminho ao endocrinologista quando há obesidade ou diabetes. Conte também se você tem algum dos outros problemas ou sintomas.
 
 ## Nem todo caroço na axila é hidradenite
 
