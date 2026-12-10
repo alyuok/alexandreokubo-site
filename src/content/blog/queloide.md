@@ -11,8 +11,6 @@ sources:
     url: 'https://doi.org/10.1111/jdv.17484'
   - label: 'Gold MH et al. Updated international clinical recommendations on scar management: part 2, algorithms for scar prevention and treatment. Dermatol Surg, 2014'
     url: 'https://doi.org/10.1111/dsu.0000000000000050'
-  - label: 'Mavilakandy AK et al. Comparing combination triamcinolone acetonide and 5-fluorouracil with monotherapy in the treatment of hypertrophic scars: a systematic review and meta-analysis. Plast Reconstr Surg, 2024'
-    url: 'https://doi.org/10.1097/PRS.0000000000010867'
   - label: 'Feng X et al. Efficacy and safety of cryotherapy combined with intralesional steroid for keloid and hypertrophic scar: a systematic review and meta-analysis. J Cosmet Dermatol, 2026'
     url: 'https://doi.org/10.1111/jocd.70924'
   - label: 'Bi M et al. Intralesional injection of botulinum toxin type A compared with intralesional injection of corticosteroid for the treatment of hypertrophic scar and keloid: a systematic review and meta-analysis. Med Sci Monit, 2019'
@@ -27,7 +25,7 @@ sources:
     url: 'https://doi.org/10.1002/14651858.CD003826.pub3'
   - label: 'Deng K et al. Strontium-90 brachytherapy following intralesional triamcinolone and 5-fluorouracil injections for keloid treatment: a randomized controlled trial. PLoS One, 2021'
     url: 'https://doi.org/10.1371/journal.pone.0248799'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, fiz o furo da orelha há um ano e nasceu uma bolinha dura que não para de crescer." Essa é uma das histórias mais comuns de queloide. Ele assusta porque cresce, mas é benigno, e tratar cedo facilita o controle.
@@ -77,7 +75,6 @@ A escolha depende do tamanho, do local, do tempo de existência e da resposta a 
 
 A infiltração é a injeção de corticoide (triancinolona) dentro da cicatriz. Os consensos a consideram o tratamento de primeira linha, e é a que faço no consultório, nas duas clínicas. O corticoide diminui a inflamação e a produção de colágeno, e a cicatriz tende a amolecer e baixar ao longo das sessões, em geral repetidas a cada poucas semanas. Os efeitos colaterais possíveis são afinamento da pele, vasinhos e manchas mais claras no local.
 
-Outra opção descrita nos estudos é associar a 5-fluorouracila. Uma meta-análise de 2024, com 13 estudos (12 ensaios randomizados), comparou a infiltração de corticoide com a combinação de corticoide e 5-fluorouracila, um medicamento que freia a multiplicação das células da cicatriz. A combinação teve mais chance de boa resposta do que o corticoide sozinho e causou menos vasinhos.
 
 ### Crioterapia
 
@@ -103,9 +100,9 @@ No queloide da orelha, a volta foi menor quando a cirurgia era seguida de infilt
 
 ### Betaterapia depois da cirurgia
 
-A betaterapia é um tipo de radioterapia superficial, feita com uma placa que emite radiação beta (estrôncio-90) encostada sobre a cicatriz, em poucas sessões curtas, logo depois da retirada do queloide. A radiação beta penetra só alguns milímetros na pele e age sobre as células que produziriam o colágeno em excesso. Ela é aplicada por equipe de radioterapia.
+A betaterapia é um tipo de radioterapia superficial, feita com uma placa que emite radiação beta (estrôncio-90) encostada sobre a cicatriz, em poucas sessões curtas, logo depois da retirada do queloide. A radiação beta penetra só alguns milímetros na pele e age sobre as células que produziriam o colágeno em excesso. Ela é feita em serviço especializado, e encaminho quem precisa.
 
-Num ensaio randomizado chinês, com 31 pacientes e 42 queloides pequenos tratados com infiltração, a betaterapia com estrôncio-90 diminuiu a volta do queloide em 1 ano de 85,7% para 44,4%. É um estudo pequeno. Com quem já teve queloide e vai operar, converso sobre a betaterapia como opção para diminuir a chance de voltar.
+Num ensaio randomizado chinês, com 31 pacientes e 42 queloides pequenos tratados com infiltração, a betaterapia com estrôncio-90 diminuiu a volta do queloide em 1 ano de 85,7% para 44,4%. É um estudo pequeno. Com quem já teve queloide e vai operar, converso sobre a betaterapia como opção para diminuir a chance de voltar e encaminho quando ela é indicada.
 
 ## Pomada para queloide funciona?
 
