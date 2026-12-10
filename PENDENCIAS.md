@@ -1,11 +1,12 @@
 # Pendências
 
-Atualizado em 2026-12-08. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
+Atualizado em 2026-12-10. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
 
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
 
 ## Do lado do Dr. Alexandre
-- [ ] Pedir a indexação de `https://alexandreokubo.com.br/blog/queloide/` no Search Console (publicado em 10/12).
+- Indexação pedida por ele até 10/12: foliculite (republicada com a prática dele em 09/12), unha encravada inflamada, hidradenite supurativa, queloide, `/blog/` (página nova) e `/politica-editorial/`.
+- [ ] Em janeiro, no Search Console: posição e cliques dos artigos de dezembro (foliculite, unha encravada inflamada, hidradenite supurativa, queloide) e se a nova `/blog/` passou a receber cliques de busca.
 - [ ] Unha encravada inflamada (`/blog/unha-encravada-inflamada/`, publicada em 08/12 com ilustrações da microporagem e do algodão; indexação pedida por ele em 08/12). Em janeiro, conferir no Search Console os termos "pomada para unha encravada" (5.400/mês) e "unha encravada inflamada" (4.400/mês) e se o artigo antigo perdeu posição.
 - Search Console: todas as páginas publicadas estão indexadas (informado por ele em 08/12). Doctoralia: "Medicina Estética" retirada do perfil (informado por ele em 08/12).
 
@@ -144,8 +145,14 @@ Itens 1 a 19 publicados em 10/11 (CFM, padrões de IA, H1 descritivos, seções 
 - [ ] Ele validar o conteúdo médico novo das seções "Nem todo" (unha encravada, acne, alimentação, canetas, queda de cabelo) e a frase da Clínica Portugal na página de micose ("consulta e tratamento com remédio").
 - [ ] Apagar no GitHub o branch `claude/zealous-cannon-zhcrnu-revisao`, criado por engano em 10/11 (a sessão não tem permissão para apagar).
 
+### Blog e política editorial (publicados em 10/12)
+- `/blog/` refeita: H1 "Blog de dermatologia: pele, cabelos e unhas", busca no navegador (sem acento), filtros por tema (Doenças da pele, Câncer de pele e pintas, Lesões e pequenas cirurgias, Estética e procedimentos, Cabelos, Unhas, Estilo de vida; mapa por slug em `src/pages/blog/index.astro`, o campo `category` dos artigos não mudou), 4 guias em destaque (câncer de pele, melasma, queda de cabelo, micose de unha; escolha dele), cartões em grade com data de revisão e tempo de leitura, faixa de agendamento e bloco do autor. Wireframe externo avaliado em 10/12: ficaram de fora capas, paginação, "mais lidos" e as cores verde e laranja (não são as do site).
+- Artigo novo entra no tema certo: se for de Pele e não for "doença", acrescentar o slug em `POR_SLUG` de `src/pages/blog/index.astro`.
+- `/politica-editorial/` nova: quem escreve, fontes (PubMed, DOI, números conferidos, preprints só como exceção, INCA), evidência x prática, revisão, regras do CFM e uso de ferramentas de IA (frase aprovada por ele em 10/12).
+- "Membro titular da SBD" (confirmado em 10/12) no rodapé, na página Sobre e no bloco do autor.
+
 ### Manutenção
-- O "Leia também" da dermatologia clínica foi reduzido a 8 links em 18/11 (artigos que não estão nos cartões). Rever com dados do Search Console no fim de dezembro.
+- O "Leia também" da dermatologia clínica voltou a crescer: 15 links em 10/12 (foliculite e hidradenite entraram sem sair nenhum). A cirurgia dermatológica ganhou queloide e unha encravada inflamada. Rever as duas listas com dados do Search Console no fim de dezembro e cortar o que não traz visita.
   A escolha deve seguir os dados do Search Console, que ele vai enviar.
 - [ ] Atualizar `LAST_REVIEWED` em `site.ts` sempre que ele revisar o conteúdo institucional.
 
