@@ -166,6 +166,7 @@ Glossário completo: `docs/glossario-cliches-ia.md`. O que denuncia texto de IA 
 - **Suplementos:** biotina tem papel nas unhas frágeis. Oriente suspender 3 dias antes de exames de sangue.
   Não diga que a biotina "não tem benefício".
 - **Proteína:** cite a meta de ingestão e as fontes alimentares. Não há nutricionista parceiro, então não cite um.
+- **Uso de IA:** a página `/politica-editorial/` diz que ele usa ferramentas digitais, inclusive de inteligência artificial, para pesquisar e organizar os textos, e que escolhe as fontes, confere os números e aprova cada texto (aprovado por ele em 10/12/2026).
 - **SBD:** membro titular da Sociedade Brasileira de Dermatologia (confirmado em 10/12/2026).
 - **Cargo:** diretor técnico da Prime. "Diretor técnico" e "responsável técnico" são sinônimos (confirmado por ele em 31/10/2026).
   No texto sobre a Prime, use "diretor técnico". O "Responsável técnico" do rodapé pode ficar. Nunca "diretor clínico".
