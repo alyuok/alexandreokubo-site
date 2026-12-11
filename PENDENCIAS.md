@@ -43,10 +43,6 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 ### Redes
 - [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 3 prontos (queda de cabelo, melasma, micose de unha), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
 - [ ] Usar a mesma bio em todos os canais: "Dr. Alexandre Okubo · Dermatologista · CRM-SP 90.743 · RQE 30.051 · alexandreokubo.com.br".
-- [ ] TikTok, previsto para 23/11/2026, nesta ordem:
-  1. Renomear a conta antiga e vazia (@alexandreokubodermato).
-  2. Na mesma sessão, renomear a principal para @alexandreokubodermato.
-  3. Avisar o Claude, para atualizar `site.ts`.
 
 ### Cadastros
 - [ ] Avaliações no Google do perfil pessoal dele no endereço da Clínica Portugal ("Dr. Alexandre Okubo Dermatologista", Santo André): 40 em 14/11 e 59 em 30/11, nota 4,9 (19 em 16 dias, cerca de 1,2 por dia). Perfil: https://maps.app.goo.gl/eBLbLwwCppLfJYAk8 (o mesmo cid já em site.ts), link de avaliação https://g.page/r/CcPGJf_S_L3wEAI/review. Nova medição em 18/12 (lembrete agendado). As avaliações da Prime estão no `PENDENCIAS.md` do clinicaprime.
@@ -76,7 +72,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - [ ] Repetir a medição de `docs/medicao-2026-10-30.md` em janeiro de 2027, com os mesmos termos e pontos.
 
 ### Depois que ele enviar a informação
-- [ ] Atualizar o TikTok em `site.ts` (`sameAs` e `social`), quando ele confirmar a troca.
+- [ ] TikTok: ele trocou o usuário da conta principal para @alexandreokubodermato (informado em 11/12). Falta trocar `https://www.tiktok.com/@alexandreokubo.dermato` por `https://www.tiktok.com/@alexandreokubodermato` em `src/data/site.ts` (`sameAs` e `social`) e a linha "Redes" do `CLAUDE.md`. Vai para o site: precisa do "pode" dele.
 
 ### Manutenção
 - O "Leia também" da dermatologia clínica voltou a crescer: 15 links em 10/12 (foliculite e hidradenite entraram sem sair nenhum). A cirurgia dermatológica ganhou queloide e unha encravada inflamada. Rever as duas listas com dados do Search Console no fim de dezembro e cortar o que não traz visita.
