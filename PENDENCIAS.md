@@ -71,9 +71,6 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
   Fora: herpes labial (201.000), escabiose e impetigo (135.000 cada) e sarna (74.000), muita visita e pouca consulta; dermatite seborreica (110.000) já está no artigo de dermatite, conferir no Search Console se ele aparece para o termo antes de escrever outro; vitiligo sem volume no OpenSEO.
 - [ ] Repetir a medição de `docs/medicao-2026-10-30.md` em janeiro de 2027, com os mesmos termos e pontos.
 
-### Depois que ele enviar a informação
-- [ ] TikTok: ele trocou o usuário da conta principal para @alexandreokubodermato (informado em 11/12). Falta trocar `https://www.tiktok.com/@alexandreokubo.dermato` por `https://www.tiktok.com/@alexandreokubodermato` em `src/data/site.ts` (`sameAs` e `social`) e a linha "Redes" do `CLAUDE.md`. Vai para o site: precisa do "pode" dele.
-
 ### Manutenção
 - O "Leia também" da dermatologia clínica voltou a crescer: 15 links em 10/12 (foliculite e hidradenite entraram sem sair nenhum). A cirurgia dermatológica ganhou queloide e unha encravada inflamada. Rever as duas listas com dados do Search Console no fim de dezembro e cortar o que não traz visita.
   A escolha deve seguir os dados do Search Console, que ele vai enviar.

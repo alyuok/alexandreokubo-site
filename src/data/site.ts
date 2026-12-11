@@ -23,7 +23,7 @@ export const doctor = {
     'https://www.linkedin.com/in/alexandre-okubo-dermato',
     'https://www.sbd.org.br/membro/?id=5500',
     'https://www.youtube.com/@alexandreokubodermato',
-    'https://www.tiktok.com/@alexandreokubo.dermato',
+    'https://www.tiktok.com/@alexandreokubodermato',
     'https://www.facebook.com/alexandreokubodermato',
     // Perfil pessoal do Google (endereço da Clínica Portugal, Santo André).
     'https://www.google.com/maps?cid=17347299322855016131',
@@ -33,7 +33,7 @@ export const doctor = {
   social: [
     { label: 'Instagram', url: 'https://www.instagram.com/alexandreokubodermato/' },
     { label: 'YouTube', url: 'https://www.youtube.com/@alexandreokubodermato' },
-    { label: 'TikTok', url: 'https://www.tiktok.com/@alexandreokubo.dermato' },
+    { label: 'TikTok', url: 'https://www.tiktok.com/@alexandreokubodermato' },
     { label: 'Facebook', url: 'https://www.facebook.com/alexandreokubodermato' },
     { label: 'LinkedIn', url: 'https://www.linkedin.com/in/alexandre-okubo-dermato' },
   ],

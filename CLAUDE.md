@@ -170,7 +170,7 @@ Glossário completo: `docs/glossario-cliches-ia.md`. O que denuncia texto de IA 
 - **SBD:** membro titular da Sociedade Brasileira de Dermatologia (confirmado em 10/12/2026).
 - **Cargo:** diretor técnico da Prime. "Diretor técnico" e "responsável técnico" são sinônimos (confirmado por ele em 31/10/2026).
   No texto sobre a Prime, use "diretor técnico". O "Responsável técnico" do rodapé pode ficar. Nunca "diretor clínico".
-- **Redes:** o handle é alexandreokubodermato. O TikTok é @alexandreokubo.dermato até a troca (ver PENDENCIAS.md).
+- **Redes:** o handle é alexandreokubodermato em todas as redes, inclusive o TikTok (trocado por ele em 11/12/2026).
 
 ## Medição
 GA4 `G-PYB8EG1D9J`, Google Ads `AW-1066674224`, conversões em `analytics.adsConversions` (`site.ts`). Conta do Google Ads "Prime Dermato": `analytics.adsAccount` (138-068-5039, confirmado em 18/11/2026).
