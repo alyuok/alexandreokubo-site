@@ -81,7 +81,7 @@ Entre as causas de suor secundário estão o hipertireoidismo, o diabetes, as in
 
 ## Como é feito o diagnóstico da hiperidrose?
 
-O diagnóstico é feito na consulta. Pergunto quando o suor começou, em que regiões aparece, se para durante o sono, se há casos na família, quais remédios a pessoa usa e quanto o suor atrapalha o trabalho, os estudos e a vida social. Quando a história sugere uma causa secundária, os exames de sangue ajudam a investigar.
+O diagnóstico é feito na consulta. Pergunto quando o suor começou, em que regiões aparece, se para durante o sono, se há casos na família, quais remédios a pessoa usa e quanto o suor atrapalha o trabalho, os estudos e a vida social. Quando a história sugere uma causa secundária, peço exames de sangue: glicemia de jejum e hemoglobina glicada, para o diabetes; TSH e T4 livre, para a tireoide; e a dosagem de vitamina D (25-OH vitamina D).
 
 Para medir o quanto o suor atrapalha, existe uma escala de gravidade (HDSS, na sigla em inglês), em que a pessoa diz se o suor é tolerável ou se interfere sempre nas atividades. Ela ajuda a escolher o tratamento e a ver a resposta depois.
 
