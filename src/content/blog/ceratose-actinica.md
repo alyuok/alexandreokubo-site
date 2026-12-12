@@ -1,7 +1,7 @@
 ---
 title: 'Ceratose actínica (queratose actínica): o que é, se vira câncer de pele e como tratar'
 seoTitle: 'Ceratose ou queratose actínica: vira câncer? Como tratar'
-description: 'O que é a ceratose actínica (ou queratose actínica, ceratose solar), como reconhecer as manchas ásperas do sol, quanto elas aumentam o risco de câncer de pele, quando tratar e como é o tratamento.'
+description: 'Ceratose actínica (queratose actínica): as manchas ásperas do sol, quanto aumentam o risco de câncer de pele, quando tratar e como é o tratamento.'
 answer: 'A ceratose actínica (também escrita queratose actínica, ou chamada de ceratose solar) é uma mancha áspera, como uma lixa, avermelhada ou da cor da pele, que surge em áreas expostas ao sol por dano acumulado ao longo dos anos. Não é câncer, mas é uma lesão pré-cancerosa: o risco de cada lesão virar câncer é baixo, mas não dá para saber qual vai virar. Por isso o dermatologista examina e, em geral, trata com crioterapia, creme de imiquimode ou outras opções.'
 pubDate: 2026-11-27
 reviewedDate: 2026-11-27

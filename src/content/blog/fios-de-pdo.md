@@ -1,6 +1,6 @@
 ---
 title: 'Fios de PDO: o que são, quanto tempo dura e como é a recuperação'
-description: 'Fios de PDO (polidioxanona) para flacidez leve no rosto e no pescoço: diferença entre fios lisos e espiculados, como é a aplicação, recuperação, quanto tempo dura o efeito e quais os riscos.'
+description: 'Fios de PDO (polidioxanona) para flacidez leve no rosto e no pescoço: fios lisos e espiculados, aplicação, recuperação, quanto tempo dura e riscos.'
 answer: 'Fios de PDO são fios absorvíveis de polidioxanona, colocados sob a pele com agulha ou cânula. Os fios lisos podem estimular colágeno e melhorar a qualidade da pele; os espiculados, com pequenas garras, ajudam a dar sustentação e a reposicionar tecidos com flacidez leve a moderada. O efeito dura em média 6 meses, e o corpo absorve o fio com o tempo.'
 pubDate: 2026-11-17
 reviewedDate: 2026-11-17

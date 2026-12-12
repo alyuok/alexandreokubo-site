@@ -1,6 +1,6 @@
 ---
 title: 'Urticária: o que causa, alimentos que pioram e tratamento'
-description: 'Urticária aguda e crônica: o que causa as placas que coçam e somem em horas, quais alimentos podem piorar, quando é alergia de verdade e como é o tratamento, de anti-histamínicos ao omalizumabe.'
+description: 'Urticária aguda e crônica: o que causa as placas que coçam e somem, alimentos que podem piorar, quando é alergia e o tratamento, inclusive com omalizumabe.'
 answer: 'Urticária são placas vermelhas e elevadas, que coçam muito e somem em menos de 24 horas, às vezes com inchaço nos lábios ou nas pálpebras (angioedema). A aguda dura menos de 6 semanas e costuma vir de infecções, remédios ou alimentos. A crônica dura mais de 6 semanas e, na maioria das vezes, não tem uma causa externa; não tem cura definitiva, mas é controlável com anti-histamínicos e, quando eles não bastam, com omalizumabe.'
 pubDate: 2026-11-17
 reviewedDate: 2026-11-17

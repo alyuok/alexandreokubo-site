@@ -1,7 +1,7 @@
 ---
 title: 'Suplemento para cabelo e unha funciona? O que a alimentação, e principalmente a proteína, faz por eles'
 seoTitle: 'Suplemento para cabelo e unha funciona? Proteína e biotina'
-description: 'Por que cabelos e unhas sofrem quando falta proteína, por que o polivitamínico sozinho não resolve, quando a biotina ajuda, como ela interfere nos exames e quais exames fazem sentido.'
+description: 'Suplemento para cabelo e unha: o que a falta de proteína causa, quando a biotina ajuda, como ela altera exames de sangue e quais exames fazem sentido.'
 answer: 'Cabelos e unhas são feitos principalmente de proteína, e o organismo deixa de priorizá-los quando a alimentação não cobre as necessidades. Suplementos podem complementar o tratamento, mas não compensam uma alimentação com pouca proteína, e alguns, em excesso, podem piorar a queda. O primeiro passo é avaliar a alimentação, principalmente a quantidade de proteína, e investigar deficiências quando a história indicar.'
 pubDate: 2026-10-23
 reviewedDate: 2026-10-23

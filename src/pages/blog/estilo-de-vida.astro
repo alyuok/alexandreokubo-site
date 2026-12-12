@@ -12,6 +12,7 @@ const url = `${SITE_URL}${LIFESTYLE.href}`;
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Blog', href: '/blog/' }, { name: LIFESTYLE.name, href: LIFESTYLE.href }]}
   schema={[{ '@type': 'CollectionPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'pt-BR' }]}

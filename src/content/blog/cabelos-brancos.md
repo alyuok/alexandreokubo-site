@@ -1,6 +1,6 @@
 ---
 title: 'Cabelos brancos: por que aparecem, o que acelera e quando investigar'
-description: 'Por que os cabelos brancos aparecem, o que o estresse, o cigarro e a falta de vitaminas têm a ver com isso, quando o cabelo branco precoce merece exames e o que existe de tratamento.'
+description: 'Cabelos brancos: por que aparecem, o papel do estresse, do cigarro e da falta de vitaminas, quando o branco precoce pede exames e os tratamentos.'
 answer: 'Os cabelos brancos aparecem quando as células que fabricam o pigmento do fio (melanócitos) diminuem ou param de trabalhar. A genética e a idade são as causas principais. Cigarro, falta de vitamina B12, ferro baixo e alterações da tireoide estão associados ao branqueamento precoce. Não há tratamento comprovado que devolva a cor de forma duradoura.'
 pubDate: 2026-11-23
 reviewedDate: 2026-11-23

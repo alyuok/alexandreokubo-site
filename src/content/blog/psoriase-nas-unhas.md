@@ -1,6 +1,6 @@
 ---
 title: 'Psoríase nas unhas: como identificar, diferenciar da micose e tratar'
-description: 'Como reconhecer a psoríase nas unhas, diferenciá-la da micose, entender a relação com a artrite psoriásica e quais são as opções de tratamento, do tópico aos biológicos.'
+description: 'Psoríase nas unhas: como reconhecer, diferenciar da micose, a relação com a artrite psoriásica e os tratamentos, do tópico aos biológicos.'
 answer: 'A psoríase nas unhas é a psoríase atingindo a raiz e o leito da unha. Não tem cura definitiva, mas é controlável com tratamentos locais, infiltração, medicamentos orais ou biológicos, escolhidos de acordo com o número de unhas afetadas e com o comprometimento da pele e das articulações. Como a aparência lembra a da micose e as duas podem coexistir, o diagnóstico deve ser confirmado antes do tratamento.'
 pubDate: 2026-10-25
 reviewedDate: 2026-10-25

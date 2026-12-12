@@ -1,6 +1,6 @@
 ---
 title: 'Verruga: o que é, por que aparece e como tirar'
-description: 'O que é a verruga, como o vírus HPV passa de uma pessoa para outra, se ela some sozinha e como tirar a verruga das mãos, da planta do pé, da unha e da região genital.'
+description: 'Verruga: como o HPV passa de uma pessoa para outra, se some sozinha e como tirar a verruga das mãos, da planta do pé, da unha e da região genital.'
 answer: 'A verruga é um crescimento benigno da pele causado pelo papilomavírus humano (HPV). Ela pega por contato e, muitas vezes, some sozinha, mas pode levar meses ou anos. Para tirar, o dermatologista usa crioterapia (congelamento com nitrogênio), eletrocoagulação, plasma ou ácidos, e a escolha depende do local, do tamanho e da idade.'
 pubDate: 2026-11-27
 reviewedDate: 2026-11-27

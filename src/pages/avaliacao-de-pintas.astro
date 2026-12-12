@@ -9,9 +9,9 @@ import { medicalPageSchema, faqSchema, clinicId } from '../data/schema';
 // Avaliação de pintas com dermatoscopia na consulta. Não oferecer mapeamento corporal total (decisão dele).
 const prime = locations.find((l) => l.slug === 'prime-dermatologia')!;
 const url = `${SITE_URL}/avaliacao-de-pintas/`;
-const title = 'Avaliação de pintas com dermatoscopia em São Paulo e Santo André';
+const title = 'Avaliação de pintas com dermatoscopia: São Paulo e Santo André';
 const description =
-  'Avaliação de pintas com dermatologista: exame da pele com dermatoscopia na consulta, sinais de alerta do melanoma, quando retirar e quando acompanhar. Vila Clementino (SP) e Santo André.';
+  'Avaliação de pintas com dermatoscopia na consulta: sinais de alerta do melanoma, quando retirar e quando acompanhar. Vila Clementino (SP) e Santo André.';
 
 const steps = [
   { t: 'Conversa', d: 'Pergunto há quanto tempo a pinta existe, se mudou, se coça ou sangra, e se há casos de melanoma na família ou história de queimaduras de sol.' },
@@ -57,6 +57,7 @@ const faq = [
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Avaliação de pintas', href: '/avaliacao-de-pintas/' }]}
   schema={[

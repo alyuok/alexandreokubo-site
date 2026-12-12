@@ -1,6 +1,6 @@
 ---
 title: 'Olheiras: tipos, causas e tratamento (creme, laser e preenchimento)'
-description: 'Olheiras escuras, roxas ou fundas: como saber o tipo, o que causa cada uma, se creme resolve, quando laser e preenchimento com ácido hialurônico ajudam e quais os riscos.'
+description: 'Olheiras escuras, roxas ou fundas: como saber o tipo, o que causa cada uma, se creme resolve e quando laser e preenchimento com ácido hialurônico ajudam.'
 answer: 'Existem três tipos de olheira: a marrom, por excesso de pigmento; a arroxeada, por vasinhos aparentes sob a pele fina; e a funda, por uma depressão abaixo dos olhos que faz sombra. Muitas pessoas têm mais de um tipo. O tratamento depende do tipo: cremes e laser para o pigmento, laser para os vasos e preenchimento com ácido hialurônico para a depressão.'
 pubDate: 2026-11-30
 reviewedDate: 2026-11-30

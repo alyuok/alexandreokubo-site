@@ -34,11 +34,12 @@ const [widePhoto, ...photos] = photosBySlug[loc.slug] ?? [];
 const place = `${loc.district ? loc.district + ', ' : ''}${loc.city}`;
 const titlePlace = loc.district && loc.district !== 'Centro' ? `na ${loc.district}, ${loc.city}` : `em ${loc.city}`;
 const title = `Dermatologista ${titlePlace} | ${loc.shortName}`;
-const description = `${doctor.name}, dermatologista, atende na ${loc.name}: ${loc.street}, ${place}, ${loc.region}. ${loc.payment}.`;
+const description = `Dermatologista ${titlePlace}: ${doctor.name} atende na ${loc.shortName}, ${loc.street}. ${loc.payment}.`;
 const url = `${SITE_URL}/onde-atendo/${loc.slug}/`;
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Onde atendo', href: '/onde-atendo/' }, { name: loc.shortName, href: `/onde-atendo/${loc.slug}/` }]}
   schema={[{ '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'pt-BR', about: { '@id': clinicId(loc.slug) }, mentions: { '@id': PERSON_ID } }]}

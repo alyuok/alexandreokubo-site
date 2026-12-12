@@ -1,7 +1,7 @@
 ---
 title: 'Canetas emagrecedoras e a pele: cabelo, unhas e o chamado "Ozempic face"'
 seoTitle: 'Canetas emagrecedoras e a pele: o chamado "Ozempic face"'
-description: 'O que os estudos mostram sobre semaglutida, tirzepatida e a pele: queda de cabelo, alterações nas unhas, reações na pele e a perda de volume do rosto, o chamado "Ozempic face", e o que pode ser feito.'
+description: 'Canetas emagrecedoras (semaglutida, tirzepatida) e a pele: queda de cabelo, unhas, reações na pele e a perda de volume no rosto, o chamado "Ozempic face".'
 answer: 'As canetas emagrecedoras, como semaglutida e tirzepatida, podem estar associadas a queda de cabelo, alterações nas unhas e reações na pele. O chamado "Ozempic face" é a perda de volume do rosto causada principalmente pelo emagrecimento rápido, e não por um efeito exclusivo do medicamento. Perder peso de forma gradual e comer proteína suficiente ajudam a prevenir; os tratamentos dermatológicos ajudam quando a alteração já apareceu.'
 pubDate: 2026-10-24
 reviewedDate: 2026-10-24

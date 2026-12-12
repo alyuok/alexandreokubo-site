@@ -1,6 +1,6 @@
 ---
 title: 'Alopecia cicatricial: tipos, sintomas e tratamento'
-description: 'A alopecia cicatricial destrói a raiz do fio. Tipos (alopecia frontal fibrosante, líquen plano pilar, foliculite decalvante), sintomas, se tem cura e tratamento.'
+description: 'Alopecia cicatricial destrói a raiz do fio. Tipos (alopecia frontal fibrosante, líquen plano pilar, foliculite decalvante), sintomas e tratamento.'
 answer: 'A alopecia cicatricial é um grupo de doenças em que a inflamação destrói a raiz do fio e deixa uma cicatriz no lugar, por isso o cabelo que caiu não volta. As formas mais conhecidas são a alopecia frontal fibrosante, a foliculite decalvante e o líquen plano pilar. Não tem cura definitiva, mas o tratamento precoce pode controlar a inflamação e frear a queda.'
 pubDate: 2026-12-12
 reviewedDate: 2026-12-12

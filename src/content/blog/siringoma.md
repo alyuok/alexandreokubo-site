@@ -1,6 +1,6 @@
 ---
 title: 'Siringoma: as bolinhas embaixo dos olhos, o que são e como tratar'
-description: 'O que é o siringoma, por que aparece nas pálpebras, como diferenciar de milium e xantelasma, como é o tratamento com plasma, quantas sessões e por que pode voltar.'
+description: 'Siringoma, as bolinhas nas pálpebras: como diferenciar de milium e xantelasma, tratamento com plasma, quantas sessões e por que pode voltar.'
 answer: 'Siringomas são pequenas bolinhas da cor da pele ou amareladas, em geral nas pálpebras inferiores, formadas pelo crescimento benigno dos ductos das glândulas de suor. Não viram câncer e não fazem mal à saúde. O tratamento é estético: o plasma pode remover as lesões, em geral em 2 a 3 sessões mensais, com crostas por 3 a 6 dias, e elas podem voltar com o tempo.'
 pubDate: 2026-11-11
 reviewedDate: 2026-11-11

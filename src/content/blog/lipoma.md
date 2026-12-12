@@ -1,6 +1,6 @@
 ---
 title: 'Lipoma: o que é, quando retirar e quando investigar'
-description: 'O que é o lipoma, como diferenciá-lo de um cisto, quando ele precisa de exame de imagem, quando vale retirar e como é a cirurgia com anestesia local no consultório.'
+description: 'Lipoma: como diferenciar de um cisto, quando pedir exame de imagem, quando retirar e como é a cirurgia com anestesia local no consultório.'
 answer: 'O lipoma é um acúmulo benigno de células de gordura sob a pele, macio e móvel, que cresce devagar. Na maioria dos casos ele pode ficar onde está. A retirada é indicada quando incomoda, cresce ou deixa dúvida no diagnóstico, e o lipoma pequeno e superficial é retirado no consultório, com anestesia local.'
 pubDate: 2026-11-05
 reviewedDate: 2026-11-05

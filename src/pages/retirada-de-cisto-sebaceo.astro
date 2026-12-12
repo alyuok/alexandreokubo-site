@@ -12,7 +12,7 @@ const prime = locations.find((l) => l.slug === 'prime-dermatologia')!;
 const url = `${SITE_URL}/retirada-de-cisto-sebaceo/`;
 const title = 'Retirada de cisto sebáceo em São Paulo e Santo André';
 const description =
-  'Retirada de cisto sebáceo com dermatologista: avaliação, conduta no cisto inflamado e cirurgia com anestesia local no consultório, na Vila Clementino (SP) e em Santo André.';
+  'Retirada de cisto sebáceo com dermatologista: avaliação, cisto inflamado e cirurgia com anestesia local, na Vila Clementino (SP) e em Santo André.';
 
 const steps = [
   { t: 'Avaliação', d: 'Exame da bolinha para confirmar que é um cisto e diferenciá-lo de lipoma, furúnculo, hidradenite e outras lesões.' },
@@ -58,6 +58,7 @@ const faq = [
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Retirada de cisto sebáceo', href: '/retirada-de-cisto-sebaceo/' }]}
   schema={[

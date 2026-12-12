@@ -1,7 +1,7 @@
 ---
 title: 'Menopausa e pele: o que muda na pele e nos cabelos, e o que pode ajudar'
 seoTitle: 'Menopausa e pele: o que muda e o que pode ajudar'
-description: 'Por que a pele fica mais fina, seca e flácida na menopausa, o que acontece com os cabelos e os pelos, o papel da reposição hormonal e quais cuidados e tratamentos o dermatologista pode indicar.'
+description: 'Menopausa e pele: por que a pele fica fina, seca e flácida, o que muda nos cabelos e pelos, o papel da reposição hormonal e os tratamentos.'
 answer: 'Com a queda do estrogênio na menopausa, a pele perde colágeno, elasticidade e hidratação, e muitas mulheres notam afinamento dos cabelos e pelos no rosto. Protetor solar, hidratação, retinoides e procedimentos dermatológicos ajudam. A reposição hormonal pode melhorar a pele, mas não é indicada só por esse motivo e é decidida com o ginecologista.'
 pubDate: 2026-10-23
 reviewedDate: 2026-10-23

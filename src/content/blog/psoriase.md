@@ -1,6 +1,6 @@
 ---
 title: 'Psoríase: o que é, sintomas, causas e tratamento'
-description: 'Psoríase: como reconhecer as placas com escamas, o que piora as crises, a relação com a artrite psoriásica e as opções de tratamento, de cremes a imunobiológicos.'
+description: 'Psoríase: como reconhecer as placas com escamas, o que piora as crises, a relação com a artrite psoriásica e os tratamentos, de cremes a imunobiológicos.'
 answer: 'A psoríase é uma doença inflamatória da pele, de origem imunológica, que causa placas avermelhadas e grossas, cobertas por escamas esbranquiçadas, principalmente nos cotovelos, joelhos, couro cabeludo e região lombar. Não é contagiosa. Não tem cura definitiva, mas é controlável com cremes, fototerapia, remédios orais ou imunobiológicos, conforme a extensão e a gravidade.'
 pubDate: 2026-11-17
 reviewedDate: 2026-11-17

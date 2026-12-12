@@ -9,7 +9,7 @@ import { medicalPageSchema, faqSchema } from '../data/schema';
 const url = `${SITE_URL}/calculadora-de-proteina/`;
 const title = 'Calculadora de proteína: quanta proteína você precisa por dia';
 const description =
-  'Calcule quanta proteína você precisa por dia pelo peso, idade, atividade física e objetivo, e some a proteína das suas refeições com medidas caseiras e valores da tabela brasileira TBCA.';
+  'Calculadora de proteína: quanta proteína você precisa por dia pelo peso, idade, atividade e objetivo, e quanto há em cada refeição, pela tabela TBCA.';
 
 const faq = [
   {
@@ -40,6 +40,7 @@ const faq = [
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Calculadora de proteína', href: '/calculadora-de-proteina/' }]}
   schema={[

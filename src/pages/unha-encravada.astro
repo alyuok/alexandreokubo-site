@@ -11,7 +11,7 @@ const prime = locations.find((l) => l.slug === 'prime-dermatologia')!;
 const url = `${SITE_URL}/unha-encravada/`;
 const title = 'Unha encravada: cantoplastia em São Paulo e Santo André';
 const description =
-  'Tratamento de unha encravada com dermatologista: avaliação, cuidados para casos leves e cantoplastia com anestesia local no consultório, na Vila Clementino (SP) e em Santo André.';
+  'Tratamento de unha encravada com dermatologista: cuidados nos casos leves e cantoplastia com anestesia local, na Vila Clementino (SP) e em Santo André.';
 
 const steps = [
   { t: 'Avaliação', d: 'Exame da unha e do dedo para definir o grau e ver se há infecção, granuloma ou micose. Também pergunto sobre diabetes e circulação.' },
@@ -57,6 +57,7 @@ const faq = [
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Unha encravada', href: '/unha-encravada/' }]}
   schema={[

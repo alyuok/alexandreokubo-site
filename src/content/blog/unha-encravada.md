@@ -1,7 +1,7 @@
 ---
 title: 'Unha encravada: o que fazer, o que evitar e quando a cantoplastia é indicada'
 seoTitle: 'Unha encravada: o que fazer e quando operar (cantoplastia)'
-description: 'Por que a unha encrava, como reconhecer a gravidade, o que fazer e o que evitar em casa, como é a cantoplastia (cirurgia da unha encravada) e como evitar que o problema volte.'
+description: 'Unha encravada: por que acontece, como reconhecer a gravidade, o que fazer e evitar em casa, como é a cantoplastia e como evitar que volte.'
 answer: 'A unha encravada acontece quando a borda da unha penetra a pele ao lado dela, causando dor, inflamação e, às vezes, infecção. Casos leves podem melhorar com cuidados e técnicas simples. Quando há pus, carne esponjosa ou episódios repetidos, o tratamento considerado de referência é a cirurgia conhecida como cantoplastia, feita com anestesia local, que retira só a borda que encrava e trata a raiz dessa borda para que ela não volte a crescer.'
 pubDate: 2026-10-23
 reviewedDate: 2026-10-23

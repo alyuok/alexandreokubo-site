@@ -3,9 +3,9 @@ import Base from '../layouts/Base.astro';
 import { doctor } from '../data/site';
 
 const title = 'Política editorial: como os artigos são escritos e revisados';
-const description = `Como o ${doctor.name}, dermatologista (${doctor.crm}, ${doctor.rqe}), escreve, confere e revisa os artigos do blog: fontes científicas, prática do consultório, atualização e regras da publicidade médica.`;
+const description = `Como o ${doctor.name} (${doctor.crm}, ${doctor.rqe}) escreve, confere e revisa os artigos: fontes científicas, prática do consultório e atualização.`;
 ---
-<Base title={title} description={description} breadcrumbs={[{ name: 'Política editorial', href: '/politica-editorial/' }]}>
+<Base bareTitle title={title} description={description} breadcrumbs={[{ name: 'Política editorial', href: '/politica-editorial/' }]}>
   <div class="wrap page-head prose">
     <p class="eyebrow">Blog</p>
     <h1>Política editorial: como os artigos são escritos e revisados</h1>

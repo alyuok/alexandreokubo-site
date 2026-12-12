@@ -11,7 +11,7 @@ const prime = locations.find((l) => l.slug === 'prime-dermatologia')!;
 const url = `${SITE_URL}/micose-de-unha/`;
 const title = 'Tratamento de micose de unha em São Paulo, na Vila Clementino';
 const description =
-  'Avaliação e tratamento de micose de unha (onicomicose) com dermatologista na Vila Clementino, São Paulo: confirmação do diagnóstico, tratamento individualizado e laser Lunula.';
+  'Tratamento de micose de unha (onicomicose) com dermatologista na Vila Clementino, São Paulo: confirmação do diagnóstico, tratamento e laser Lunula.';
 
 const steps = [
   { t: 'Avaliação', d: 'Exame das unhas e da pele dos pés, revisão dos tratamentos já feitos, das doenças e dos medicamentos em uso.' },
@@ -53,6 +53,7 @@ const faq = [
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Micose de unha', href: '/micose-de-unha/' }]}
   schema={[

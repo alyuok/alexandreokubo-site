@@ -1,6 +1,6 @@
 ---
 title: 'Foliculite: o que é, causas, tipos e como tratar'
-description: 'O que é a foliculite, a inflamação da raiz do pelo, por que aparece depois de depilar ou raspar, se é contagiosa, qual pomada usar e quando a depilação a laser ajuda na foliculite que sempre volta.'
+description: 'Foliculite, a inflamação da raiz do pelo: por que aparece depois de depilar, se é contagiosa, qual pomada usar e quando a depilação a laser ajuda.'
 answer: 'A foliculite é a inflamação da raiz do pelo (folículo), que aparece como bolinhas vermelhas, às vezes com pus, no lugar de onde sai um pelo. As causas mais comuns são bactérias da própria pele, o pelo encravado depois de raspar ou depilar e um fungo chamado Malassezia. O tratamento depende da causa: antisséptico ou antibiótico na bacteriana, antifúngico na fúngica e mudança na forma de tirar os pelos, ou depilação a laser, no pelo encravado.'
 pubDate: 2026-12-08
 reviewedDate: 2026-12-09

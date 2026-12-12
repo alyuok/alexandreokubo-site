@@ -1,6 +1,6 @@
 ---
 title: 'Queda de cabelo: causas, exames e tratamento'
-description: 'Por que o cabelo cai, como diferenciar queda temporária de calvície e alopecia areata, quais exames pedir e quais tratamentos o dermatologista usa, de minoxidil a procedimentos no couro cabeludo.'
+description: 'Queda de cabelo: por que o cabelo cai, como diferenciar queda temporária de calvície e alopecia areata, quais exames pedir e os tratamentos.'
 answer: 'A queda de cabelo tem três causas principais: o eflúvio telógeno, uma queda temporária depois de estresse, doença ou dieta; a alopecia androgenética, a calvície, que afina os fios aos poucos; e a alopecia areata, que abre falhas redondas. O diagnóstico vem do exame do couro cabeludo, da tricoscopia e de exames de sangue, e o tratamento depende da causa.'
 pubDate: 2026-11-16
 reviewedDate: 2026-11-16

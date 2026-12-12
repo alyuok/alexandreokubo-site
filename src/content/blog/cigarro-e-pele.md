@@ -1,7 +1,7 @@
 ---
 title: 'Cigarro faz mal para a pele? O que os estudos mostram e o que pode melhorar ao parar'
 seoTitle: 'Cigarro faz mal para a pele? O que melhora ao parar'
-description: 'Como o cigarro se associa a rugas, psoríase, hidradenite, câncer de pele, queda de cabelo e pior cicatrização, o que os estudos permitem afirmar e o que pode melhorar ao parar de fumar.'
+description: 'Cigarro e pele: a associação com rugas, psoríase, hidradenite, câncer de pele e queda de cabelo, e o que pode melhorar ao parar de fumar.'
 answer: 'Sim. Fumar está associado a envelhecimento precoce da pele, sobretudo no meio e na parte de baixo do rosto, a mais risco de psoríase, hidradenite (nódulos dolorosos nas axilas e na virilha) e carcinoma espinocelular (um tipo de câncer de pele), e a mais complicações na cicatrização depois de cirurgias. Parar de fumar se associa a menos complicações cirúrgicas e a menor risco de hidradenite com o passar dos anos.'
 pubDate: 2026-10-26
 reviewedDate: 2026-10-26

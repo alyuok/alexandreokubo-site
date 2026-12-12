@@ -1,6 +1,6 @@
 ---
 title: 'Dermatite: atópica, seborreica e de contato, sintomas e tratamento'
-description: 'Dermatite atópica, seborreica e de contato: como diferenciar, o que causa as crises, como é o tratamento (hidratação, cremes, biológicos e inibidores de JAK) e quando fazer o teste de contato.'
+description: 'Dermatite atópica, seborreica e de contato: como diferenciar, o que causa as crises, tratamento (cremes, biológicos, inibidores de JAK) e teste de contato.'
 answer: 'Dermatite é a inflamação da pele, com vermelhidão, coceira e descamação. As três formas mais comuns são a atópica (eczema), que começa em geral na infância e vem em crises; a seborreica, que descama o couro cabeludo, as sobrancelhas e as laterais do nariz; e a de contato, causada por algo que encosta na pele. Atópica e seborreica não têm cura definitiva, mas são controláveis.'
 pubDate: 2026-11-17
 reviewedDate: 2026-11-17

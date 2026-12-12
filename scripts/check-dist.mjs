@@ -25,7 +25,7 @@ const walk = (dir) =>
 
 const htmlFiles = walk(DIST).filter((f) => f.endsWith('.html'));
 const pageUrl = (file) => '/' + relative(DIST, file).replace(/index\.html$/, '').replace(/\.html$/, '/').replace(/\\/g, '/');
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;|&#34;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 
 // Um caminho interno existe se houver o arquivo ou o index.html da pasta.
 const exists = (path) => {

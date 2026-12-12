@@ -6,13 +6,14 @@ import Cta from '../components/Cta.astro';
 import { doctor, locations, reviews, SITE_URL } from '../data/site';
 import { PERSON_ID } from '../data/schema';
 
-const title = 'Sobre o Dr. Alexandre Okubo';
+const title = 'Sobre o Dr. Alexandre Okubo, dermatologista';
 const description =
-  'Formação, registros e trajetória do Dr. Alexandre Okubo, dermatologista formado pela FMUSP, com residência no HC-FMUSP e estágio na University of Michigan. CRM-SP 90.743 · RQE 30.051.';
+  'Formação e trajetória do Dr. Alexandre Okubo, dermatologista: FMUSP, residência no HC-FMUSP e estágio na University of Michigan. CRM-SP 90.743, RQE 30.051.';
 const url = `${SITE_URL}/sobre/`;
 ---
 <Base
   title={title}
+  bareTitle
   description={description}
   breadcrumbs={[{ name: 'Sobre', href: '/sobre/' }]}
   schema={[{ '@type': 'ProfilePage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'pt-BR', mainEntity: { '@id': PERSON_ID } }]}

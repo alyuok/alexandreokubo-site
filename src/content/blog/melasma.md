@@ -1,7 +1,7 @@
 ---
 title: 'Melasma: por que as manchas voltam e como controlar com tratamento e proteção certa'
 seoTitle: 'Melasma: por que as manchas voltam e como controlar'
-description: 'O que é o melasma, por que ele é crônico e volta, a importância do protetor solar com cor, e as opções de tratamento: cremes clareadores, ácido tranexâmico, peelings, microagulhamento e lasers.'
+description: 'Melasma: por que é crônico e volta, o protetor solar com cor e os tratamentos: cremes clareadores, ácido tranexâmico, peelings, microagulhamento e lasers.'
 answer: 'O melasma é uma condição crônica que causa manchas escuras no rosto, principalmente em mulheres, e piora com sol, luz visível, calor e hormônios. Não tem cura definitiva, mas pode ser controlado. O tratamento combina protetor solar com cor, cremes clareadores e, em muitos casos, ácido tranexâmico e procedimentos, sempre com manutenção para reduzir o risco de as manchas voltarem.'
 pubDate: 2026-10-24
 reviewedDate: 2026-10-24

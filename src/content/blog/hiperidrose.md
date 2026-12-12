@@ -1,6 +1,6 @@
 ---
 title: 'Hiperidrose: o que é, causas e tratamento do suor excessivo'
-description: 'Hiperidrose é o suor excessivo nas axilas, mãos, pés ou rosto. Causas, quando investigar e tratamento: antitranspirante, oxibutinina, toxina botulínica e cirurgia.'
+description: 'Hiperidrose, o suor excessivo nas axilas, mãos, pés ou rosto: causas, quando investigar e tratamento com antitranspirante, oxibutinina e toxina botulínica.'
 answer: 'Hiperidrose é o suor em excesso, além do que o corpo precisa para controlar a temperatura, em geral nas axilas, nas mãos, nos pés ou no rosto. Na forma mais comum, a primária, não há outra doença por trás, e o suor costuma começar na adolescência. Não tem cura definitiva, mas pode ser controlada com antitranspirante, oxibutinina por via oral, toxina botulínica e, nos casos que não respondem, cirurgia.'
 pubDate: 2026-12-12
 reviewedDate: 2026-12-12

@@ -1,7 +1,7 @@
 ---
 title: 'Queda de cabelo depois de um período de estresse: o que é o eflúvio telógeno'
 seoTitle: 'Queda de cabelo após estresse: o eflúvio telógeno'
-description: 'Por que o cabelo pode cair semanas ou meses depois de estresse, febre, cirurgia, parto ou do uso de canetas emagrecedoras, quanto tempo isso dura e quando procurar um dermatologista.'
+description: 'Queda de cabelo depois de estresse, febre, cirurgia, parto ou caneta emagrecedora (eflúvio telógeno): quanto dura e quando procurar o dermatologista.'
 answer: 'O eflúvio telógeno é uma queda de cabelo difusa que costuma começar de 2 a 3 meses depois de um gatilho, como estresse intenso, febre alta, cirurgia ou parto. Na maioria das vezes é temporário, mas só a avaliação dermatológica separa esse quadro de outras causas de queda.'
 pubDate: 2026-10-22
 reviewedDate: 2026-10-22

@@ -1,6 +1,6 @@
 ---
 title: 'Alopecia areata: o que é, causas e tratamento'
-description: 'A alopecia areata abre falhas redondas no cabelo, na barba ou na sobrancelha. Veja as causas, se tem cura e os tratamentos: infiltração, crioterapia e inibidores de JAK.'
+description: 'Alopecia areata: falhas redondas no cabelo, na barba ou na sobrancelha. Causas, se tem cura e tratamentos: infiltração, crioterapia e inibidores de JAK.'
 answer: 'A alopecia areata é uma doença autoimune em que o sistema de defesa ataca a raiz do fio e abre falhas redondas e lisas no couro cabeludo, na barba ou nas sobrancelhas. Ela não é contagiosa, e a raiz continua viva, por isso o cabelo pode voltar a crescer. Não tem cura definitiva, mas pode ser controlada: nas falhas pequenas, com infiltração de corticoide; nos casos extensos, com comprimidos como os inibidores de JAK.'
 pubDate: 2026-12-12
 reviewedDate: 2026-12-12
