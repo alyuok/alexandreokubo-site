@@ -99,7 +99,9 @@ Não. Ela não passa de uma pessoa para outra, nem por pente, boné ou travessei
 
 Na maior parte das vezes, o diagnóstico é feito na consulta. Pergunto quando a falha apareceu, se já houve outras, se há casos na família e se existe alguma doença autoimune. Depois examino o couro cabeludo, a barba, as sobrancelhas e as unhas.
 
-A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. O diagnóstico se apoia no conjunto desses sinais. A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Faço a tricoscopia na consulta, nas duas clínicas. Como é o exame está explicado na página de [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/), da Prime.
+A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. O diagnóstico se apoia no conjunto desses sinais.
+
+A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Faço a tricoscopia na consulta, nas duas clínicas. A página da Prime sobre [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/) explica como ele é feito.
 
 Quando há dúvida com uma alopecia que deixa cicatriz, a biópsia do couro cabeludo pode ser necessária.
 
@@ -123,21 +125,21 @@ Os estudos sobre os tratamentos locais são poucos e pequenos. Uma revisão Coch
 
 ### Tratamento das falhas pequenas
 
-- **Infiltração de corticoide:** aplico o corticoide com uma agulha fina, dentro da falha, a cada 4 semanas. Faço também na barba e nas sobrancelhas. É o tratamento mais usado nas falhas pequenas: num consenso internacional de especialistas em cabelo, de 2020, a infiltração foi o grupo de tratamentos com mais acordo entre eles.
-- **Corticoide em loção:** uso associado ou não ao minoxidil tópico. Segundo a diretriz alemã de 2026, o corticoide é o único tratamento aplicado na pele com recomendação forte. O minoxidil estimula o crescimento do fio, mas não age sobre o ataque autoimune, por isso entra como auxiliar.
+- **Infiltração de corticoide:** aplico o corticoide com uma agulha fina, dentro da falha, a cada 4 semanas. Faço também na barba e nas sobrancelhas. Num consenso internacional de especialistas em cabelo, de 2020, a infiltração foi o grupo de tratamentos com mais acordo entre eles.
+- **Corticoide em loção:** uso associado ou não ao minoxidil tópico. Segundo a diretriz alemã de 2026, o corticoide é o único tratamento aplicado na pele com recomendação forte. O minoxidil entra como auxiliar, para estimular o crescimento do fio.
 - **Crioterapia com nitrogênio líquido:** uso nas falhas em placas; na forma universal, não. Na crioterapia superficial, o nitrogênio líquido é borrifado sobre a falha por poucos segundos. O frio contrai os vasos e, logo depois, provoca uma dilatação reativa, que pode melhorar a circulação e a nutrição em volta da raiz do fio.
 
-Faço a infiltração e a crioterapia nas duas clínicas. Na infiltração, uso o corticoide diluído, em concentração baixa. Num ensaio randomizado de 2021, que comparou três concentrações, o afundamento da pele e os vasinhos no ponto da aplicação foram mais frequentes com a mais alta.
+Faço a infiltração e a crioterapia nas duas clínicas. Na infiltração, uso o corticoide diluído, em concentração baixa. Num ensaio randomizado de 2021, que comparou três concentrações, o afundamento da pele e os vasinhos no ponto da aplicação foram mais frequentes com a concentração mais alta.
 
 ### Tratamento dos casos extensos
 
 Quando a queda é extensa, avança rápido ou não responde ao tratamento local, o tratamento passa a ser por via oral. A diretriz alemã de 2026 dá recomendação forte, em adultos, a dois grupos de remédios: os corticoides por via oral e os inibidores de JAK.
 
-Nos casos mais agressivos e extensos, uso o pulso de corticoide por via oral, com doses mais altas tomadas em dias espaçados. Uso também a sulfassalazina e o metotrexato, comprimidos que diminuem a resposta do sistema de defesa e que fazem parte das opções citadas pelo consenso australiano.
+Nos casos mais agressivos e extensos, uso o pulso de corticoide por via oral, com doses mais altas tomadas em dias espaçados. Uso também a sulfassalazina e o metotrexato, comprimidos que diminuem a resposta do sistema de defesa. Os dois estão entre as opções citadas pelo consenso australiano.
 
 #### Inibidores de JAK
 
-Os inibidores de JAK são comprimidos que bloqueiam os sinais da inflamação que ataca a raiz do fio. Nos casos extensos, prescrevo o baricitinibe e o ritlecitinibe. Os dois foram testados em ensaios randomizados grandes, com placebo, em pessoas com alopecia areata grave, com pelo menos metade do couro cabeludo sem cabelo:
+Os inibidores de JAK são comprimidos que bloqueiam os sinais da inflamação que ataca a raiz do fio. Prescrevo o baricitinibe e o ritlecitinibe. Os dois foram comparados com placebo em ensaios randomizados grandes. Os participantes tinham alopecia areata grave, com pelo menos metade do couro cabeludo sem cabelo:
 
 - **Baricitinibe:** nos ensaios BRAVE-AA, com 1.200 adultos, depois de 36 semanas 38,8% e 35,9% dos pacientes com a dose de 4 mg ficaram com no máximo 20% do couro cabeludo sem cabelo, contra 6,2% e 3,3% com placebo. Com 52 semanas de tratamento contínuo, esses números subiram para 40,9% e 36,8%.
 - **Ritlecitinibe:** no ensaio ALLEGRO, com 718 pacientes a partir de 12 anos, depois de 24 semanas 23% dos pacientes com a dose de 50 mg chegaram ao mesmo resultado, contra 2% com placebo.
@@ -150,13 +152,13 @@ Na maior parte das vezes, sim. No BRAVE-AA1, pacientes que tinham recuperado o c
 
 #### Cuidados antes e durante o inibidor de JAK
 
-Os inibidores de JAK diminuem a defesa do corpo, e um dos riscos conhecidos é o herpes-zóster (cobreiro). No acompanhamento de até 4 anos do baricitinibe, com 1.303 pacientes, houve cerca de 2 casos de herpes-zóster a cada 100 pacientes por ano. Antes de começar, peço exames gerais e sorologias (exames de sangue que procuram infecções) e oriento as vacinas, entre elas a vacina recombinante contra o herpes-zóster, como explico no artigo sobre a [vacina contra herpes-zóster](/blog/vacina-herpes-zoster/).
+Os inibidores de JAK diminuem a defesa do corpo, e um dos riscos conhecidos é o herpes-zóster (cobreiro). No acompanhamento de até 4 anos do baricitinibe, com 1.303 pacientes, houve cerca de 2 casos de herpes-zóster a cada 100 pacientes por ano. Antes de começar, peço exames gerais e sorologias (exames de sangue que procuram infecções) e oriento as vacinas. Entre elas está a [vacina recombinante contra o herpes-zóster](/blog/vacina-herpes-zoster/).
 
 Nos ensaios do baricitinibe, também foram mais comuns acne, aumento do colesterol e aumento de uma enzima do músculo (CPK) no exame de sangue. Esses efeitos são acompanhados com exames de sangue durante o tratamento.
 
 ### Outros tratamentos
 
-Em casos selecionados, uso também microagulhamento, MMP e intradermoterapia, técnicas que levam medicamentos ao couro cabeludo por pequenas perfurações. As diretrizes citam ainda a imunoterapia de contato, uma substância aplicada no couro cabeludo que provoca uma alergia leve e controlada.
+Em casos selecionados, uso microagulhamento, MMP e intradermoterapia, técnicas que levam medicamentos ao couro cabeludo por pequenas perfurações. As diretrizes citam ainda a imunoterapia de contato, em que se aplica no couro cabeludo uma substância que provoca uma alergia leve e controlada.
 
 ## Falha na barba pode ser alopecia areata?
 
