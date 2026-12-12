@@ -97,7 +97,14 @@ Alguns cuidados ajudam em todas as fases: roupas de tecido leve e cores que disf
 
 ### Antitranspirante para hiperidrose
 
-Prescrevo o antitranspirante, que as revisões consideram a primeira opção na hiperidrose focal (restrita a algumas regiões, como axilas, mãos, pés ou rosto). O mais estudado é o cloreto de alumínio. O desodorante comum só disfarça o cheiro; o antitranspirante diminui a saída do suor.
+Prescrevo o antitranspirante, que as revisões consideram a primeira opção na hiperidrose focal (restrita a algumas regiões, como axilas, mãos, pés ou rosto). O mais estudado é o cloreto de alumínio, e é ele que oriento na maior parte dos casos, numa solução à base de álcool vendida em farmácia. O desodorante comum só disfarça o cheiro; o antitranspirante diminui a saída do suor, porque o sal de alumínio forma um tampão temporário no canal da glândula.
+
+Para funcionar melhor e irritar menos a pele, oriento:
+
+- **À noite:** aplicar antes de dormir, quando as glândulas de suor trabalham menos, e deixar secar.
+- **Pele seca e sem feridas:** assim o produto irrita menos.
+- **Lavar de manhã:** lavar a região com água e sabonete. Depois, você pode usar o desodorante de costume.
+- **Aplicações mais espaçadas:** no começo, todas as noites até o suor diminuir; depois, só quando ele voltar.
 
 ### Oxibutinina: o remédio por via oral
 
@@ -105,13 +112,13 @@ Prescrevo a oxibutinina, um comprimido que bloqueia o sinal do nervo para a glâ
 
 Numa meta-análise de 2023, com 6 ensaios randomizados e 293 pacientes, a oxibutinina melhorou a escala de gravidade do suor e a qualidade de vida em comparação com o placebo. Num ensaio randomizado feito em São Paulo, com 50 pacientes, a dose baixa melhorou o suor das mãos e das axilas em mais de 70% dos pacientes e o dos pés em mais de 90%. O efeito colateral mais comum nesse estudo foi a boca seca, relatada por 47,8% dos pacientes, com a dose começando baixa e subindo aos poucos.
 
-Estudos em idosos associaram o uso prolongado de remédios dessa família (anticolinérgicos) à demência. Uma revisão de 2025 não encontrou nenhum estudo que ligue o uso da oxibutinina na hiperidrose à demência, mas o tema é conversado na consulta, principalmente com pessoas mais velhas.
+Em idosos, evito a oxibutinina, porque os efeitos colaterais costumam ser mais fortes. Estudos em idosos também associaram o uso prolongado de remédios dessa família (anticolinérgicos) à demência. Uma revisão de 2025 não encontrou nenhum estudo que ligue o uso da oxibutinina na hiperidrose à demência.
 
 ### Toxina botulínica ("botox") para suor excessivo
 
 A toxina botulínica bloqueia o sinal do nervo para as glândulas de suor da região aplicada. Aplico nas axilas, nas mãos e nos pés, na Prime, na Vila Clementino (SP), e na Clínica Portugal, em Santo André. Uma meta-análise de 8 ensaios randomizados, com 937 pessoas, mostrou que a toxina reduziu o suor e melhorou a qualidade de vida em comparação com o placebo.
 
-- **Axilas:** é onde a evidência é mais forte, segundo uma revisão sistemática de 2026.
+- **Axilas:** é onde a evidência é mais forte, segundo uma revisão sistemática de 2026. Uso anestésico em creme antes, e em alguns pacientes o efeito passa de 6 meses.
 - **Mãos e pés:** a aplicação incomoda mais. Uso anestésico em creme e gelo antes de aplicar. Nos meus pacientes, o efeito costuma durar de 4 a 6 meses. Numa revisão de 2026, com 19 estudos nas mãos, a duração média variou de 4,9 a 9,5 meses com a toxina do tipo A, e a satisfação dos pacientes ficou entre 65% e 100%.
 - **Fraqueza nas mãos:** pode haver uma fraqueza leve e passageira para pegar objetos.
 
@@ -124,6 +131,14 @@ Depois da aplicação, não massageie a região e evite exercício intenso no me
 A simpatectomia é uma cirurgia por vídeo, feita pelo tórax, que interrompe o nervo que comanda o suor das mãos e das axilas. É feita pelo cirurgião torácico, e encaminho os pacientes quando os outros tratamentos não funcionam ou não são tolerados.
 
 O resultado nas mãos e nas axilas costuma ser bom. Numa meta-análise de 2021, com 1.463 pacientes operados por suor nas axilas, 92% ficaram satisfeitos. Depois da cirurgia, o corpo pode passar a suar mais em outras regiões, como as costas e a barriga: é o suor compensatório. Numa meta-análise de 2025, com 3.117 pacientes, 62% tiveram suor compensatório, e 23% de forma grave. Ele foi mais comum em pessoas mais velhas, com peso mais alto e fumantes. Por isso, a decisão de operar precisa considerar esse risco, que é permanente.
+
+### Suor no rosto e no couro cabeludo
+
+Conforme a região, aplico a toxina botulínica e posso associar a oxibutinina por via oral.
+
+### Hiperidrose em crianças e adolescentes
+
+Em crianças, uso só a oxibutinina. Em adolescentes, conforme o caso, aplico também a toxina botulínica. Num estudo brasileiro de vida real, com 30 pacientes de 12 a 70 anos acompanhados por pelo menos 1 ano, a oxibutinina melhorou a escala de gravidade do suor, com efeitos colaterais leves, em crianças e adultos.
 
 ### Outros tratamentos
 
@@ -140,7 +155,7 @@ Na pesquisa de Botucatu, 48% das pessoas com hiperidrose primária disseram ter 
 - **Suor noturno:** suar à noite, com febre ou perda de peso, precisa ser investigado por um médico.
 - **Hipertireoidismo e diabetes:** podem causar suor, junto com outros sintomas.
 - **Remédios:** alguns antidepressivos e outros remédios aumentam o suor.
-- **Cheiro forte no suor (bromidrose):** a queixa principal é o odor, e o tratamento é outro.
+- **Cheiro forte no suor (bromidrose):** a queixa principal é o odor. Trato com orientações e produtos de uso na pele com ação contra fungos e bactérias.
 
 ## Quando procurar um dermatologista
 
