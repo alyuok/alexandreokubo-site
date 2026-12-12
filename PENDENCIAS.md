@@ -85,11 +85,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 
 ### Análise do Reversa (09/12)
 Relatório só no Mac dele, fora do git: `_reversa_sdd/confidence-report.md` (achados P-xx).
-- [ ] **Aguardando o aprovado dele: correções técnicas na prévia** (12/12, branch `claude/upbeat-mccarthy-21mjnl`, publicada em `rascunhos`; não estão na `main`). Feito junto com o clinicaprime.
-  1. Schema (P-02 e P-03): tipo `Person` escolhido aqui (`Physician` e `IndividualPhysician` são tipos de organização no schema.org) e repetido no clinicaprime. A Prime usa aqui o `@id` `https://primedermatologia.com/#clinica` (campo `schemaId` em `locations`), com `hasMap` no perfil do Google.
-  2. Página 404 sem canonical e com `noindex` (P-08).
-  3. Conferência dentro do `npm run build` (P-07), sem mudar o painel da Cloudflare: para em links quebrados, sitemap e 404 indexável; avisa title acima de 70, descrição acima de 160, `answer` fora de 2 a 3 frases e fonte sem DOI nem PubMed (INCA liberado). Categoria fora da lista quebra o build (P-09). Nova dependência: `js-yaml`.
-  4. Linha da trava de domínio do Analytics na seção Medição do `CLAUDE.md` (P-01).
+Publicados em 12/12, com o aprovado dele: P-01 (linha da trava no `CLAUDE.md`), P-02 e P-03 (schema `Person` e `@id` da Prime), P-07 (conferência dentro do `npm run build`), P-08 (404) e P-09 (categoria validada; avisos de answer e fontes).
 - [ ] Fontes sem DOI nem PubMed, apontadas pelo build: hcplive.com (canetas emagrecedoras), tbca.net.br (proteína), PMC e NCBI Bookshelf (micose de unha, queda de cabelo depois de estresse). Trocar pelo DOI ou PMID quando houver; precisa do "pode" dele. Sete `answer` com 4 frases (bioestimulador, cabelos brancos, câncer de pele, ceratose seborreica, cisto sebáceo, melanoma, tratamento da acne).
 - [ ] Recuperar o segundo lote de carrosséis (toxina botulínica, olheiras, rosácea), que está só na branch `claude/pendencias-md-8xddfz` (02/12), ou confirmar que foi abandonado (P-04). Conferir também `kind-galileo-q5dtdq`, `dazzling-faraday-hjcpu6`, `sharp-mendel-xfbt6n` e `youthful-tesla-ffkfic`, que têm commits fora da `main`.
 - [ ] Encurtar os titles e as descrições mais longos, com o termo buscado no começo (P-06). É texto, então precisa do aprovado dele. O build lista 51 titles acima de 70 e 57 descrições acima de 160. Os maiores: suplemento para cabelo e unha (124), vacina herpes-zóster (114); descrições de toxina botulínica (288) e queloide (272).
