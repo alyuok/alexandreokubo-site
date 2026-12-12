@@ -42,13 +42,13 @@ sources:
 status: rascunho
 ---
 
-"Doutor, eu seco a mão na calça antes de cumprimentar alguém, e mesmo assim ela continua molhada." Quem tem hiperidrose costuma passar anos achando que suar assim é normal, ou que não existe tratamento. Existe, e ele depende de onde o suor aparece e de quanto ele atrapalha o dia a dia.
+"Doutor, eu seco a mão na calça antes de cumprimentar alguém, e mesmo assim ela continua molhada." Quem tem hiperidrose costuma passar anos achando que suar assim é normal, ou que não existe tratamento. A escolha do tratamento depende de onde o suor aparece e de quanto ele atrapalha o dia a dia.
 
 ## O que é hiperidrose?
 
-Hiperidrose é o suor em excesso, além do que o corpo precisa para controlar a temperatura. A pessoa sua no frio, parada, sentada no ar-condicionado. O suor molha a roupa, pinga das mãos, escorrega no celular, deixa marca no papel.
+Hiperidrose é o suor em excesso, além do que o corpo precisa para controlar a temperatura. A pessoa sua mesmo parada, no frio ou no ar-condicionado. O suor molha a roupa, pinga das mãos e deixa marca no papel.
 
-Ela é mais comum do que parece, mas pouca gente procura tratamento. Numa pesquisa de casa em casa em Botucatu (SP), com 4.133 moradores, 2,07% disseram suar demais; depois da avaliação médica, a hiperidrose primária foi confirmada em 0,93%. Em revisões dos Estados Unidos, a estimativa chega a pelo menos 4,8% da população.
+Numa pesquisa de casa em casa em Botucatu (SP), com 4.133 moradores, 2,07% disseram suar demais; depois da avaliação médica, a hiperidrose primária foi confirmada em 0,93%. Em revisões dos Estados Unidos, a estimativa chega a pelo menos 4,8% da população.
 
 ## Quais são os tipos de hiperidrose?
 
@@ -66,7 +66,7 @@ Na maior parte das vezes, mais de uma região é atingida. Num levantamento de u
 
 ## O que causa a hiperidrose?
 
-Na hiperidrose primária, as glândulas de suor são normais. O que muda é o comando: o sistema nervoso que controla o suor fica hiperativo e manda sinal demais para as glândulas. O calor e as emoções, como nervosismo, uma reunião ou uma apresentação, aumentam o suor, mas não são a causa. Muitas vezes há outros casos na família: num estudo brasileiro com 30 pacientes, 56,7% tinham parentes com hiperidrose.
+Na hiperidrose primária, as glândulas de suor são normais. O sistema nervoso que controla o suor fica hiperativo e manda sinal demais para elas. Calor e nervosismo, como antes de uma reunião ou de uma apresentação, são gatilhos que aumentam esse suor. Muitas vezes há outros casos na família: num estudo brasileiro com 30 pacientes, 56,7% tinham parentes com hiperidrose.
 
 ### Quando o suor excessivo pode ser sinal de outra doença?
 
@@ -83,11 +83,11 @@ Entre as causas de suor secundário estão o hipertireoidismo, o diabetes, as in
 
 O diagnóstico é feito na consulta. Pergunto quando o suor começou, em que regiões aparece, se para durante o sono, se há casos na família, quais remédios a pessoa usa e quanto o suor atrapalha o trabalho, os estudos e a vida social. Quando a história sugere uma causa secundária, os exames de sangue ajudam a investigar.
 
-Para medir o quanto o suor atrapalha, existe uma escala de gravidade (HDSS), em que a pessoa diz se o suor é tolerável ou se interfere sempre nas atividades. Ela ajuda a escolher o tratamento e a ver a resposta depois.
+Para medir o quanto o suor atrapalha, existe uma escala de gravidade (HDSS, na sigla em inglês), em que a pessoa diz se o suor é tolerável ou se interfere sempre nas atividades. Ela ajuda a escolher o tratamento e a ver a resposta depois.
 
 ## Hiperidrose tem cura?
 
-A hiperidrose primária não tem cura definitiva, mas é controlável. Os tratamentos diminuem o suor enquanto são usados, e o suor volta quando o efeito passa. A cirurgia é a exceção: o efeito é permanente, mas tem um preço, o suor compensatório, que explico mais abaixo.
+A hiperidrose primária não tem cura definitiva, mas é controlável. Os tratamentos diminuem o suor enquanto são usados, e o suor volta quando o efeito passa. A exceção é a cirurgia: o efeito é permanente, e ela pode trazer o suor compensatório (explico mais abaixo).
 
 ## Como é o tratamento da hiperidrose?
 
@@ -97,15 +97,13 @@ Alguns cuidados ajudam em todas as fases: roupas de tecido leve e cores que disf
 
 ### Antitranspirante para hiperidrose
 
-Prescrevo antitranspirante. As revisões o consideram a primeira opção na hiperidrose focal, e o mais estudado é o cloreto de alumínio. O desodorante comum só disfarça o cheiro; o antitranspirante diminui a saída do suor.
+Prescrevo o antitranspirante, que as revisões consideram a primeira opção na hiperidrose focal (restrita a algumas regiões, como axilas, mãos, pés ou rosto). O mais estudado é o cloreto de alumínio. O desodorante comum só disfarça o cheiro; o antitranspirante diminui a saída do suor.
 
 ### Oxibutinina: o remédio por via oral
 
-A oxibutinina é um comprimido que bloqueia o sinal do nervo para a glândula de suor no corpo todo. Prescrevo esse remédio. As revisões reservam os remédios por via oral para quem não responde a outros tratamentos ou tem suor espalhado por várias regiões.
+Prescrevo a oxibutinina, um comprimido que bloqueia o sinal do nervo para a glândula de suor no corpo todo. As revisões reservam os remédios por via oral para quem não responde a outros tratamentos ou tem suor espalhado por várias regiões.
 
-- **O que os estudos mostram:** numa meta-análise de 2023, com 6 ensaios randomizados e 293 pacientes, a oxibutinina melhorou a escala de gravidade do suor e a qualidade de vida em comparação com o placebo.
-- **Um estudo brasileiro:** num ensaio randomizado feito em São Paulo, com 50 pacientes, a dose baixa de oxibutinina melhorou o suor das mãos e das axilas em mais de 70% dos pacientes e o dos pés em mais de 90%.
-- **Efeito colateral mais comum:** a boca seca, relatada por 47,8% dos pacientes nesse mesmo estudo, em que a dose começou baixa e subiu aos poucos.
+Numa meta-análise de 2023, com 6 ensaios randomizados e 293 pacientes, a oxibutinina melhorou a escala de gravidade do suor e a qualidade de vida em comparação com o placebo. Num ensaio randomizado feito em São Paulo, com 50 pacientes, a dose baixa melhorou o suor das mãos e das axilas em mais de 70% dos pacientes e o dos pés em mais de 90%. O efeito colateral mais comum nesse estudo foi a boca seca, relatada por 47,8% dos pacientes, com a dose começando baixa e subindo aos poucos.
 
 Estudos em idosos associaram o uso prolongado de remédios dessa família (anticolinérgicos) à demência. Uma revisão de 2025 não encontrou nenhum estudo que ligue o uso da oxibutinina na hiperidrose à demência, mas o tema é conversado na consulta, principalmente com pessoas mais velhas.
 
@@ -114,26 +112,26 @@ Estudos em idosos associaram o uso prolongado de remédios dessa família (antic
 A toxina botulínica bloqueia o sinal do nervo para as glândulas de suor da região aplicada. Aplico nas axilas, nas mãos e nos pés, na Prime, na Vila Clementino (SP), e na Clínica Portugal, em Santo André. Uma meta-análise de 8 ensaios randomizados, com 937 pessoas, mostrou que a toxina reduziu o suor e melhorou a qualidade de vida em comparação com o placebo.
 
 - **Axilas:** é onde a evidência é mais forte, segundo uma revisão sistemática de 2026.
-- **Mãos e pés:** a aplicação incomoda mais. Uso anestésico em creme e gelo antes de aplicar. Nas mãos e nos pés, o efeito costuma durar de 4 a 6 meses. Numa revisão de 2026, com 19 estudos nas mãos, a duração média variou de 4,9 a 9,5 meses com a toxina do tipo A, e a satisfação dos pacientes ficou entre 65% e 100%.
-- **Fraqueza passageira:** nas mãos, pode haver uma fraqueza leve e passageira para pegar objetos.
+- **Mãos e pés:** a aplicação incomoda mais. Uso anestésico em creme e gelo antes de aplicar. Nos meus pacientes, o efeito costuma durar de 4 a 6 meses. Numa revisão de 2026, com 19 estudos nas mãos, a duração média variou de 4,9 a 9,5 meses com a toxina do tipo A, e a satisfação dos pacientes ficou entre 65% e 100%.
+- **Fraqueza nas mãos:** pode haver uma fraqueza leve e passageira para pegar objetos.
 
-Num ensaio randomizado de 2025, com 66 pacientes, que comparou cloreto de alumínio, oxibutinina e toxina botulínica, a toxina teve a melhor resposta (81,8% de resposta excelente) e o efeito durou mais.
+Num ensaio randomizado de 2025, com 66 pacientes, que comparou cloreto de alumínio, oxibutinina e toxina botulínica, a toxina teve a melhor resposta entre os três (81,8% de resposta excelente) e o efeito durou mais.
 
 Depois da aplicação, não massageie a região e evite exercício intenso no mesmo dia. O retorno é de 15 a 20 dias depois, sem custo, para avaliar o resultado. Não aplico na gravidez nem na amamentação. Como a toxina age, quanto tempo dura no rosto e os efeitos colaterais estão no artigo sobre [toxina botulínica](/blog/toxina-botulinica/).
 
 ### Cirurgia para hiperidrose (simpatectomia)
 
-A simpatectomia é uma cirurgia por vídeo, feita pelo tórax, que interrompe o nervo que comanda o suor das mãos e das axilas. É feita pelo cirurgião torácico, e encaminho os pacientes quando os outros tratamentos não funcionam ou não são tolerados. As revisões a colocam como último recurso.
+A simpatectomia é uma cirurgia por vídeo, feita pelo tórax, que interrompe o nervo que comanda o suor das mãos e das axilas. É feita pelo cirurgião torácico, e encaminho os pacientes quando os outros tratamentos não funcionam ou não são tolerados.
 
-O resultado nas mãos e nas axilas costuma ser bom. Numa meta-análise de 2021, com 1.463 pacientes operados por suor nas axilas, 92% ficaram satisfeitos. O problema é o suor compensatório: depois da cirurgia, o corpo passa a suar mais em outras regiões, como as costas e a barriga. Numa meta-análise de 2025, com 3.117 pacientes, 62% tiveram suor compensatório, e 23% de forma grave. Ele foi mais comum em pessoas mais velhas, com peso mais alto e fumantes. Por isso, a decisão de operar precisa considerar esse risco, que é permanente.
+O resultado nas mãos e nas axilas costuma ser bom. Numa meta-análise de 2021, com 1.463 pacientes operados por suor nas axilas, 92% ficaram satisfeitos. Depois da cirurgia, o corpo pode passar a suar mais em outras regiões, como as costas e a barriga: é o suor compensatório. Numa meta-análise de 2025, com 3.117 pacientes, 62% tiveram suor compensatório, e 23% de forma grave. Ele foi mais comum em pessoas mais velhas, com peso mais alto e fumantes. Por isso, a decisão de operar precisa considerar esse risco, que é permanente.
 
 ### Outros tratamentos
 
-As revisões citam também a iontoforese, um aparelho em que as mãos ou os pés ficam numa bandeja com água atravessada por uma corrente elétrica fraca, em sessões repetidas. É uma opção para mãos e pés, mas não faço esse tratamento no consultório.
+As revisões citam também a iontoforese, um tratamento em que as mãos ou os pés ficam numa bandeja com água atravessada por uma corrente elétrica fraca, em sessões repetidas. É uma opção para mãos e pés, mas não faço esse tratamento no consultório.
 
 ## Como a hiperidrose afeta o dia a dia?
 
-Muito mais do que parece para quem não tem. A pessoa evita cumprimentar, levantar o braço, usar roupa clara, segurar a mão do parceiro. Na pesquisa de Botucatu, 48% das pessoas com hiperidrose primária disseram ter qualidade de vida ruim ou muito ruim. Num estudo brasileiro com 197 pacientes com hiperidrose grave, 49,6% tinham ansiedade.
+Na pesquisa de Botucatu, 48% das pessoas com hiperidrose primária disseram ter qualidade de vida ruim ou muito ruim. A pessoa evita cumprimentar, levantar o braço, usar roupa clara ou segurar a mão do parceiro. Num estudo brasileiro com 197 pacientes com hiperidrose grave, 49,6% tinham ansiedade.
 
 ## Nem todo suor excessivo é hiperidrose
 
@@ -142,10 +140,10 @@ Muito mais do que parece para quem não tem. A pessoa evita cumprimentar, levant
 - **Suor noturno:** suar à noite, com febre ou perda de peso, precisa ser investigado por um médico.
 - **Hipertireoidismo e diabetes:** podem causar suor, junto com outros sintomas.
 - **Remédios:** alguns antidepressivos e outros remédios aumentam o suor.
-- **Cheiro forte no suor (bromidrose):** o problema principal é o odor, não a quantidade de suor, e o tratamento é outro.
+- **Cheiro forte no suor (bromidrose):** a queixa principal é o odor, e o tratamento é outro.
 
 ## Quando procurar um dermatologista
 
-Marque uma consulta se o suor molha a roupa ou pinga das mãos mesmo sem calor ou esforço, se ele atrapalha o trabalho, os estudos ou a vida social, ou se o antitranspirante comum não resolve. Procure um médico logo se o suor começou de repente, é espalhado pelo corpo, aparece à noite ou vem com febre ou perda de peso.
+Marque uma consulta se o suor molha a roupa ou pinga das mãos mesmo sem calor ou esforço, se ele atrapalha sua rotina ou se o antitranspirante comum não resolve. Procure um médico logo se o suor começou de repente, é espalhado pelo corpo, aparece à noite ou vem com febre ou perda de peso.
 
 Veja como trato as doenças da pele na [dermatologia clínica](/dermatologia-clinica/).
