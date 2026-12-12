@@ -29,7 +29,8 @@ Nada vai para produção sem o "aprovado" explícito dele. Para pequenas trocas 
 1. Pesquise no PubMed (ver "Fontes") e escreva `src/content/blog/<slug>.md` com `status: rascunho`.
 2. Frontmatter: `title`, `description`, `answer` (resposta direta de 2 a 3 frases, AEO), `pubDate`, `reviewedDate`,
    `category` (`'Pele'`, `'Unhas'`, `'Cabelos'` ou `'Estilo de vida e pele'`; as duas do meio foram incluídas em 10/11), `about` (termos médicos), `sources` (`label` + `url`), `status`.
-3. Rode `PREVIEW_DRAFTS=1 npm run build && npm run check`. O `check` aponta links internos quebrados e páginas fora do sitemap.
+3. Rode `PREVIEW_DRAFTS=1 npm run build`. A conferência (`scripts/check-dist.mjs`) roda no fim e para em links internos quebrados, páginas fora do sitemap e 404 indexável.
+   Também avisa, sem parar, title acima de 70 e descrição acima de 160 caracteres, `answer` fora de 2 a 3 frases e fonte sem DOI nem PubMed (INCA liberado). Categoria fora da lista quebra o build.
 4. Faça o commit e o push para `main` e `rascunhos`. O rascunho fica escondido em produção.
 5. Confirme a prévia: `https://rascunhos.alexandreokubo-site.pages.dev/blog/<slug>/`. A produção deve dar 404.
 6. Mande a ele: link da prévia, resumo das seções, o que ficou de fora e por quê.
@@ -49,8 +50,8 @@ Em seguida faça o push para os dois destinos.
 ## Comandos
 ```sh
 PREVIEW_DRAFTS=1 npm run build   # build com rascunhos (conferência local)
-npm run build                    # build de produção
-npm run check                    # links internos e sitemap (depois do build)
+npm run build                    # build de produção; roda a conferência no fim e para se houver erro
+npm run check                    # só a conferência, sobre o dist já gerado
 git -c user.email=alyuok@gmail.com -c user.name="Alexandre Okubo" commit -m "..."
 git push origin main             # produção (alexandreokubo.com.br)
 git push origin main:rascunhos   # prévia (rascunhos.alexandreokubo-site.pages.dev)
@@ -179,3 +180,4 @@ Glossário completo: `docs/glossario-cliches-ia.md`. O que denuncia texto de IA 
 GA4 `G-PYB8EG1D9J`, Google Ads `AW-1066674224`, conversões em `analytics.adsConversions` (`site.ts`). Conta do Google Ads "Prime Dermato": `analytics.adsAccount` (138-068-5039, confirmado em 18/11/2026).
 Os cliques em links `tel:` disparam a conversão `telefone` ("Clique telefone"), via `src/components/Analytics.astro`.
 O Analytics carrega antes do aceite, com Consent Mode (sinais sem cookie até o "Aceitar"). Decisão dele em 29/10/2026: manter assim.
+Só o domínio próprio mede (trava publicada em 09/12/2026, em `Analytics.astro`): a prévia (rascunhos), os `*.pages.dev` e o `npm run dev` não carregam o gtag.js nem enviam eventos ao GA4 ou conversões ao Google Ads. Para testar a medição, use alexandreokubo.com.br.

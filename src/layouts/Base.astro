@@ -19,9 +19,11 @@ interface Props {
   schema?: object[];
   breadcrumbs?: { name: string; href: string }[];
   ogType?: string;
+  // Páginas que não devem ser indexadas (404): sem canonical e com noindex.
+  noindex?: boolean;
 }
 
-const { title, description, schema = [], breadcrumbs, ogType = 'website' } = Astro.props;
+const { title, description, schema = [], breadcrumbs, ogType = 'website', noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE_URL).href;
 const fullTitle = Astro.url.pathname === '/' ? title : `${title} | ${doctor.name}`;
 
@@ -49,7 +51,8 @@ const hasAnalytics = Boolean(analytics.ga4 || analytics.googleAds);
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {!noindex && <link rel="canonical" href={canonical} />}
+    {noindex && <meta name="robots" content="noindex" />}
     {[frauncesUrl, dmSansUrl].map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
     <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -61,7 +64,7 @@ const hasAnalytics = Boolean(analytics.ga4 || analytics.googleAds);
     <meta property="og:site_name" content={doctor.name} />
     <meta property="og:title" content={fullTitle} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
+    {!noindex && <meta property="og:url" content={canonical} />}
     <meta property="og:image" content={`${SITE_URL}/images/dr-alexandre-okubo-medico-dermatologista.jpg`} />
     <meta name="twitter:card" content="summary_large_image" />
     <script type="application/ld+json" set:html={JSON.stringify(graph)} />

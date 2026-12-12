@@ -6,11 +6,12 @@ const blog = defineCollection({
   schema: z.object({
     title: z.string(),
     description: z.string(),
-    // Resposta direta de 1 a 2 frases, exibida no topo (formato AEO).
+    // Resposta direta de 2 a 3 frases, exibida no topo (formato AEO). Fora disso, aviso no fim do build.
     answer: z.string(),
     pubDate: z.coerce.date(),
     reviewedDate: z.coerce.date(),
-    category: z.string(),
+    // Temas do /blog/ (CLAUDE.md). Outro valor quebra o build.
+    category: z.enum(['Pele', 'Unhas', 'Cabelos', 'Estilo de vida e pele']),
     about: z.array(z.string()).default([]),
     sources: z.array(z.object({ label: z.string(), url: z.string().url() })).default([]),
     // Só posts aprovados pelo médico vão para o build de produção.

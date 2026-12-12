@@ -2,14 +2,19 @@ import { SITE_URL, doctor, locations, LAST_REVIEWED, telIntl, mapLink } from './
 
 export const PERSON_ID = `${SITE_URL}/#person`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
-export const clinicId = (slug: string) => `${SITE_URL}/onde-atendo/${slug}/#clinic`;
+// A Prime usa o @id do site dela (https://primedermatologia.com/#clinica), para os dois sites descreverem a mesma clínica.
+// As demais unidades usam o @id da página delas neste site.
+export const clinicId = (slug: string) => {
+  const loc = locations.find((l) => l.slug === slug);
+  return loc && 'schemaId' in loc && loc.schemaId ? loc.schemaId : `${SITE_URL}/onde-atendo/${slug}/#clinic`;
+};
 
 export function clinicSchema(loc: (typeof locations)[number]) {
   return {
     '@type': 'MedicalClinic',
     '@id': clinicId(loc.slug),
     name: loc.name,
-    url: loc.url,
+    url: loc.url.endsWith('/') ? loc.url : `${loc.url}/`,
     medicalSpecialty: 'Dermatology',
     address: {
       '@type': 'PostalAddress',
@@ -20,12 +25,15 @@ export function clinicSchema(loc: (typeof locations)[number]) {
       ...(loc.postalCode && { postalCode: loc.postalCode }),
     },
     geo: { '@type': 'GeoCoordinates', latitude: loc.geo.lat, longitude: loc.geo.lng },
-    hasMap: mapLink(loc),
+    // Perfil no Google (com o cid) quando existe, como no site da Prime; senão, busca pelo endereço.
+    hasMap: 'maps' in loc && loc.maps ? loc.maps : mapLink(loc),
     ...('maps' in loc && loc.maps && { sameAs: [loc.maps] }),
     ...(loc.phone && { telephone: telIntl(loc.phone) }),
   };
 }
 
+// Tipo Person, decidido aqui em 12/12/2026 (dono do @id): Physician no schema.org é um tipo de organização
+// (MedicalOrganization), não de pessoa. O site da Prime repete o mesmo tipo no nó resumido dele.
 export function personSchema() {
   return {
     '@type': 'Person',

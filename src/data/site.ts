@@ -84,6 +84,8 @@ export const locations = [
     name: 'Prime Dermatologia e Saúde Emocional',
     shortName: 'Prime Dermatologia',
     url: 'https://primedermatologia.com',
+    // @id do schema definido pelo site da Prime (um tema, um dono; decisão de 11/12/2026).
+    schemaId: 'https://primedermatologia.com/#clinica',
     // Perfil da clínica no Google (cid conferido em 2026-10-30).
     maps: 'https://www.google.com/maps?cid=5301636228855317904',
     street: 'Rua Borges Lagoa, 1065, conj. 144',
