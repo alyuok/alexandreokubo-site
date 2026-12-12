@@ -51,7 +51,7 @@ sources:
     url: 'https://doi.org/10.1111/jdv.19381'
   - label: 'Kelati A, Jafferany M. Quality-of-life assessment and the impact of early diagnosis and treatment in lichen planopilaris: a systematic review. Clin Exp Dermatol, 2024'
     url: 'https://doi.org/10.1093/ced/llae339'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, minha testa está ficando maior, e a minha sobrancelha foi sumindo." Quando uma mulher depois dos 50 anos chega com essa queixa, penso logo em alopecia frontal fibrosante, uma das formas de alopecia cicatricial.

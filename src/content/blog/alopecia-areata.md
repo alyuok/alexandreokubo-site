@@ -187,7 +187,7 @@ Quando a queda abala muito, vale conversar com um psicólogo ou psiquiatra, junt
 - **Micose do couro cabeludo (tinha):** mais comum em crianças, com descamação, coceira e fios quebrados. É contagiosa.
 - **Tricotilomania:** o hábito de puxar o próprio cabelo, muitas vezes sem perceber. A falha tem bordas irregulares e fios de tamanhos diferentes.
 - **Alopecia de tração:** falhas na linha da frente e nas laterais em quem prende o cabelo muito apertado por anos.
-- **Alopecia cicatricial:** a inflamação destrói a raiz e a pele fica lisa e brilhante, sem os orifícios dos fios. Aqui o fio não volta, e a avaliação precisa ser rápida.
+- **Alopecia cicatricial:** a inflamação destrói a raiz e a pele fica lisa e brilhante, sem os orifícios dos fios. Aqui o fio não volta, e a avaliação precisa ser rápida. Explico os tipos no artigo sobre [alopecia cicatricial](/blog/alopecia-cicatricial/).
 - **Eflúvio telógeno e calvície:** a queda é espalhada, sem falhas redondas. As diferenças estão no artigo sobre [queda de cabelo](/blog/queda-de-cabelo/).
 - **Sífilis:** a sífilis secundária pode abrir várias falhas pequenas, irregulares, no couro cabeludo, e é investigada com exame de sangue.
 

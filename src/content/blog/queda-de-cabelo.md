@@ -38,7 +38,7 @@ Surgem áreas sem cabelo, em forma de moeda e com a pele lisa, às vezes de uma 
 
 ### Outras causas
 
-Doenças da tireoide, falta de ferro, remédios, micose do couro cabeludo e o hábito de prender o cabelo muito apertado também causam queda. Há ainda as alopecias cicatriciais, mais raras, em que a raiz é destruída e o fio não volta. Nelas, o diagnóstico precoce importa ainda mais.
+Doenças da tireoide, falta de ferro, remédios, micose do couro cabeludo e o hábito de prender o cabelo muito apertado também causam queda. Há ainda as alopecias cicatriciais, mais raras, em que a raiz é destruída e o fio não volta. Nelas, o diagnóstico precoce importa ainda mais. Os tipos e o tratamento estão no artigo sobre [alopecia cicatricial](/blog/alopecia-cicatricial/).
 
 ## Como é feito o diagnóstico
 

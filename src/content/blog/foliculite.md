@@ -50,7 +50,7 @@ A foliculite surge em qualquer lugar que tenha pelo: barba, pescoço, virilha, n
 
 No consultório, as que mais vejo são a foliculite bacteriana, o pelo encravado e o furúnculo.
 
-No couro cabeludo existe ainda a foliculite decalvante, uma forma crônica que destrói o folículo e deixa falhas definitivas no cabelo. É rara: segundo um consenso europeu de 2025, aparece em 2,8% das pessoas que procuram atendimento por queda de cabelo.
+No couro cabeludo existe ainda a foliculite decalvante, uma forma crônica que destrói o folículo e deixa falhas definitivas no cabelo. É rara: segundo um consenso europeu de 2025, aparece em 2,8% das pessoas que procuram atendimento por queda de cabelo. Os sintomas e o tratamento estão no artigo sobre [foliculite decalvante e outras alopecias cicatriciais](/blog/alopecia-cicatricial/).
 
 ## O que causa foliculite
 
