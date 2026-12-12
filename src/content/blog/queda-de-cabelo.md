@@ -34,7 +34,7 @@ Os fios crescem por alguns anos, descansam e caem, e um fio novo nasce no lugar.
 
 ### Alopecia areata: as falhas redondas
 
-Surgem áreas sem cabelo, em forma de moeda e com a pele lisa, às vezes de uma semana para outra, no couro cabeludo, na barba ou nas sobrancelhas. É uma doença autoimune: o sistema de defesa ataca a raiz do fio. A raiz continua viva, por isso o cabelo pode voltar a crescer.
+Surgem áreas sem cabelo, em forma de moeda e com a pele lisa, às vezes de uma semana para outra, no couro cabeludo, na barba ou nas sobrancelhas. É uma doença autoimune: o sistema de defesa ataca a raiz do fio. A raiz continua viva, por isso o cabelo pode voltar a crescer. Os tipos, as causas e cada tratamento estão no artigo sobre [alopecia areata](/blog/alopecia-areata/).
 
 ### Outras causas
 

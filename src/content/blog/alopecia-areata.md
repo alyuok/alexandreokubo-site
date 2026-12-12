@@ -31,6 +31,10 @@ sources:
     url: 'https://doi.org/10.4103/ijt.ijt_130_20'
   - label: 'Rajan MB et al. Identification of novel step-up regimen of intralesional triamcinolone acetonide in scalp alopecia areata based on a double-blind randomized controlled trial. Dermatol Ther, 2021'
     url: 'https://doi.org/10.1111/dth.14555'
+  - label: 'Albarari SSA et al. Treatment outcomes of triamcinolone acetonide compared with cryotherapy in alopecia areata: evidence from a systematic review and meta-analysis. Dermatol Pract Concept, 2026'
+    url: 'https://doi.org/10.5826/dpc.1601a6092'
+  - label: 'Heidari S et al. Efficacy of intralesional triamcinolone acetonide combined with cryotherapy compared to intralesional triamcinolone acetonide alone in treating limited patchy alopecia areata of the scalp and face: a randomized, within-subject controlled trial. J Cosmet Dermatol, 2026'
+    url: 'https://doi.org/10.1111/jocd.70667'
   - label: 'Al-Dhubaibi MS et al. Trichoscopy pattern in alopecia areata: a systematic review and meta-analysis. Skin Res Technol, 2023'
     url: 'https://doi.org/10.1111/srt.13378'
   - label: 'Ly S et al. Comorbid conditions associated with alopecia areata: a systematic review and meta-analysis. Am J Clin Dermatol, 2023'
@@ -45,7 +49,7 @@ sources:
     url: 'https://doi.org/10.1016/j.jaad.2021.04.077'
   - label: 'Moussa A et al. The Alopecia Areata Severity and Morbidity Index (ASAMI) study: results from a global expert consensus exercise on determinants of alopecia areata severity. JAMA Dermatol, 2024'
     url: 'https://doi.org/10.1001/jamadermatol.2023.5869'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, a cabeleireira achou uma falha redonda na minha nuca. Eu nem tinha percebido." É assim que muitos casos de alopecia areata chegam ao consultório. A falha aparece de uma semana para outra, sem dor e sem coceira, e quem nota primeiro costuma ser outra pessoa.
@@ -127,9 +131,9 @@ Os estudos sobre os tratamentos locais são poucos e pequenos. Uma revisão Coch
 
 - **Infiltração de corticoide:** aplico o corticoide com uma agulha fina, dentro da falha, a cada 4 semanas. Faço também na barba e nas sobrancelhas. Num consenso internacional de especialistas em cabelo, de 2020, a infiltração foi o grupo de tratamentos com mais acordo entre eles.
 - **Corticoide em loção:** uso associado ou não ao minoxidil tópico. Segundo a diretriz alemã de 2026, o corticoide é o único tratamento aplicado na pele com recomendação forte. O minoxidil entra como auxiliar, para estimular o crescimento do fio.
-- **Crioterapia com nitrogênio líquido:** uso nas falhas em placas; na forma universal, não. Na crioterapia superficial, o nitrogênio líquido é borrifado sobre a falha por poucos segundos. O frio contrai os vasos e, logo depois, provoca uma dilatação reativa, que pode melhorar a circulação e a nutrição em volta da raiz do fio.
+- **Crioterapia com nitrogênio líquido:** uso nas falhas em placas; na forma universal, não. Na crioterapia superficial, o nitrogênio líquido é borrifado sobre a falha por poucos segundos. O frio contrai os vasos e, logo depois, provoca uma dilatação reativa, que pode melhorar a circulação e a nutrição em volta da raiz do fio. Outro mecanismo proposto, ainda não comprovado, é uma ação do frio sobre os antígenos das células da pele (queratinócitos), as proteínas que o sistema de defesa reconhece.
 
-Faço a infiltração e a crioterapia nas duas clínicas. Na infiltração, uso o corticoide diluído, em concentração baixa. Num ensaio randomizado de 2021, que comparou três concentrações, o afundamento da pele e os vasinhos no ponto da aplicação foram mais frequentes com a concentração mais alta.
+Faço a infiltração e a crioterapia nas duas clínicas. Numa meta-análise de 2026, com 640 pacientes, a infiltração de corticoide teve chance cerca de 1,6 vez maior que a crioterapia de fazer voltar pelo menos metade do cabelo. Na infiltração, uso o corticoide diluído, em concentração baixa. Num ensaio randomizado de 2021, que comparou três concentrações, o afundamento da pele e os vasinhos no ponto da aplicação foram mais frequentes com a concentração mais alta.
 
 ### Tratamento dos casos extensos
 
