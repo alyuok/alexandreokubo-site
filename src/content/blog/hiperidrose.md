@@ -39,7 +39,7 @@ sources:
     url: 'https://doi.org/10.7717/peerj.19097'
   - label: 'Felisberto G et al. Thoracic sympathectomy for the treatment of primary axillary hyperhidrosis: systematic review and proportional meta-analysis. Ann Med, 2021'
     url: 'https://doi.org/10.1080/07853890.2021.1953126'
-status: rascunho
+status: aprovado
 ---
 
 "Doutor, eu seco a mão na calça antes de cumprimentar alguém, e mesmo assim ela continua molhada." Quem tem hiperidrose costuma passar anos achando que suar assim é normal, ou que não existe tratamento. A escolha do tratamento depende de onde o suor aparece e de quanto ele atrapalha o dia a dia.

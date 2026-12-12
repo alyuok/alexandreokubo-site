@@ -71,7 +71,7 @@ No bruxismo, o hábito de ranger ou apertar os dentes, e no aumento do músculo 
 
 Na hiperidrose, a pessoa sua muito mais do que o calor ou o esforço explicam, em geral nas axilas, nas mãos ou nos pés, as três regiões em que aplico. A toxina bloqueia o sinal do nervo para a glândula de suor, e a produção de suor tende a diminuir na área aplicada.
 
-Uma meta-análise de 8 ensaios randomizados, com 937 pessoas, mostrou que a toxina reduziu o suor e melhorou a qualidade de vida em comparação com o placebo. Os estudos acompanharam os pacientes por só 8 semanas, por isso não dizem quanto tempo o efeito dura a longo prazo.
+Uma meta-análise de 8 ensaios randomizados, com 937 pessoas, mostrou que a toxina reduziu o suor e melhorou a qualidade de vida em comparação com o placebo. Os estudos acompanharam os pacientes por só 8 semanas, por isso não dizem quanto tempo o efeito dura a longo prazo. As causas, os sinais de alerta e os outros tratamentos, como antitranspirante, oxibutinina e cirurgia, estão no artigo sobre [hiperidrose, o suor excessivo](/blog/hiperidrose/).
 
 ## Quanto tempo dura a toxina botulínica
 
