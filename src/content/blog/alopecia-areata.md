@@ -48,7 +48,7 @@ status: rascunho
 
 ## O que é alopecia areata?
 
-A alopecia areata, chamada popularmente de pelada, é uma doença autoimune: o sistema de defesa do corpo ataca a raiz do fio por engano, e o fio cai. A raiz não é destruída. Ela fica "adormecida", e por isso o cabelo pode voltar a crescer, sozinho ou com tratamento.
+A alopecia areata, chamada popularmente de pelada, é uma doença autoimune: o sistema de defesa do corpo ataca a raiz do fio por engano, e o fio cai. A raiz continua viva, só fica "adormecida", e por isso o cabelo pode voltar a crescer, sozinho ou com tratamento.
 
 É uma doença comum. Uma meta-análise de 2020, com 94 estudos, estimou que cerca de 2% das pessoas (2,11%) têm ou já tiveram alopecia areata. Ela foi um pouco mais frequente em crianças (1,92%) do que em adultos (1,47%).
 
@@ -56,7 +56,7 @@ A alopecia areata, chamada popularmente de pelada, é uma doença autoimune: o s
 
 - **Falha redonda ou oval:** uma área sem cabelo, do tamanho de uma moeda ou maior, com a pele lisa, sem descamação e sem cicatriz.
 - **Fios em ponto de exclamação:** na borda da falha, fios curtos que ficam mais finos perto da raiz.
-- **Barba, sobrancelhas e cílios:** a doença pode atingir qualquer região com pelos, não só o couro cabeludo.
+- **Barba, sobrancelhas e cílios:** a doença pode atingir qualquer região com pelos.
 - **Unhas:** furinhos na superfície (pitting) ou unhas ásperas. Num questionário com 256 pacientes, 64% relataram alguma alteração nas unhas; os furinhos apareceram em 29,7% e as unhas ásperas (traquioníquia) em 18%.
 - **Fios que voltam brancos:** quando o cabelo volta a crescer, os primeiros fios podem nascer brancos e escurecer depois. Falo disso no artigo sobre [cabelos brancos](/blog/cabelos-brancos/).
 
@@ -74,28 +74,28 @@ As formas total e universal são raras. Na meta-análise de 2020, apareceram em 
 
 A alopecia areata nasce de uma combinação de predisposição genética e de um desvio do sistema de defesa, que passa a atacar a raiz do fio. Por isso ela é mais comum em famílias: numa meta-análise de 2025, com 67 estudos e 24.226 pacientes, 17,6% tinham outro caso de alopecia areata na família.
 
-Ela também aparece associada a outras doenças autoimunes e alérgicas. Numa meta-análise de 2023, com 102 estudos, quem tinha alopecia areata teve chance maior de ter:
+Ela também aparece associada a outras doenças autoimunes e à falta de vitamina D. Numa meta-análise de 2023, com 102 estudos, quem tinha alopecia areata teve chance maior de ter:
 
 - **Tireoidite de Hashimoto:** cerca de 4 vezes maior.
 - **Vitiligo:** cerca de 5 vezes maior.
 - **Lúpus:** cerca de 5,5 vezes maior.
 - **Falta de vitamina D:** cerca de 10 vezes maior.
 
-São estudos observacionais. Eles mostram associação e não provam que uma doença cause a outra. É por isso que, conforme o caso, peço exames de tireoide e de vitamina D.
+São estudos observacionais. Eles mostram associação e não provam que uma doença cause a outra. Ainda assim, conforme o caso, peço exames de tireoide e de vitamina D.
 
 ### Estresse causa alopecia areata?
 
-Muitos pacientes contam que a falha apareceu depois de um período de estresse, como um luto, uma separação ou um trabalho pesado. Esse é um relato frequente no consultório, mas os estudos não provam que o estresse cause a doença. A causa de base é autoimune; o estresse pode ser um gatilho em quem já tem predisposição. Se a queda veio depois de um susto e espalhada pela cabeça toda, sem falhas, o mais provável é outro problema, explicado no artigo sobre [queda de cabelo depois de estresse](/blog/queda-de-cabelo-depois-de-estresse/).
+Muitos pacientes contam que a falha apareceu depois de um período de estresse, como um luto, uma separação ou um trabalho pesado. Os estudos não provam que o estresse cause a doença: a causa de base é autoimune, e o estresse pode ser um gatilho em quem já tem predisposição. Se a queda veio depois de um susto e está espalhada pela cabeça toda, sem falhas, o mais provável é outro problema, explicado no artigo sobre [queda de cabelo depois de estresse](/blog/queda-de-cabelo-depois-de-estresse/).
 
 ### Alopecia areata é contagiosa?
 
-Não. Ela não passa de uma pessoa para outra, nem por pente, boné ou travesseiro. Uma falha que descama e coça, principalmente em criança, pode ser micose do couro cabeludo, e essa sim é contagiosa.
+Não. Ela não passa de uma pessoa para outra, nem por pente, boné ou travesseiro. Uma falha que descama e coça, principalmente em criança, pode ser micose do couro cabeludo, que é contagiosa.
 
 ## Como é feito o diagnóstico da alopecia areata?
 
 Na maior parte das vezes, o diagnóstico é feito na consulta. Pergunto quando a falha apareceu, se já houve outras, se há casos na família e se existe alguma doença autoimune. Depois examino o couro cabeludo, a barba, as sobrancelhas e as unhas.
 
-A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. Nenhum sinal sozinho fecha o diagnóstico; o conjunto, sim. A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Na Prime, ela é feita na consulta, como explicado na página de [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/).
+A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. O diagnóstico se apoia no conjunto desses sinais. A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Na Prime, ela é feita na consulta, como explicado na página de [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/).
 
 Quando há dúvida com uma alopecia que deixa cicatriz, a biópsia do couro cabeludo pode ser necessária.
 
@@ -109,7 +109,7 @@ Não tem cura definitiva, mas é controlável, e em muitos casos o cabelo volta 
 
 Entre os casos crônicos que não recebem remédio por via oral ou injetável, o mesmo consenso estima que 30% evoluem para a forma total e 15% para a universal.
 
-O curso é imprevisível. Mesmo quem teve uma única falha pode ter outra anos depois. Por isso, falo em controle, e não em cura.
+O curso é imprevisível: mesmo quem teve uma única falha pode ter outra anos depois.
 
 ## Como é o tratamento da alopecia areata?
 
@@ -137,7 +137,7 @@ Os inibidores de JAK são comprimidos que bloqueiam os sinais da inflamação qu
 - **Baricitinibe:** nos ensaios BRAVE-AA, com 1.200 adultos, depois de 36 semanas 38,8% e 35,9% dos pacientes com a dose de 4 mg ficaram com no máximo 20% do couro cabeludo sem cabelo, contra 6,2% e 3,3% com placebo. Com 52 semanas de tratamento contínuo, esses números subiram para 40,9% e 36,8%.
 - **Ritlecitinibe:** no ensaio ALLEGRO, com 718 pacientes a partir de 12 anos, depois de 24 semanas 23% dos pacientes com a dose de 50 mg chegaram ao mesmo resultado, contra 2% com placebo.
 
-Ou seja, o remédio funciona bem para uma parte dos pacientes, e o resultado aparece devagar, ao longo de meses.
+A resposta aparece só em parte dos pacientes, e devagar, ao longo de meses.
 
 #### O cabelo cai de novo se parar o remédio?
 
@@ -151,32 +151,32 @@ Nos ensaios do baricitinibe, também foram mais comuns acne, aumento do colester
 
 ### Outros tratamentos
 
-As diretrizes citam outras opções para casos selecionados, como a imunoterapia de contato, uma substância aplicada no couro cabeludo que provoca uma alergia leve e controlada, e o metotrexato, um comprimido que diminui a resposta do sistema de defesa. A escolha depende de cada caso.
+As diretrizes citam outras opções para casos selecionados, como a imunoterapia de contato, uma substância aplicada no couro cabeludo que provoca uma alergia leve e controlada, e o metotrexato, um comprimido que diminui a resposta do sistema de defesa.
 
-## Alopecia areata na barba
+## Falha na barba pode ser alopecia areata?
 
-A falha na barba é uma das queixas mais comuns em homens. Ela tem o mesmo aspecto da falha no couro cabeludo: redonda, lisa, de bordas nítidas, às vezes com alguns fios brancos. Pode ser a única região atingida ou aparecer junto com falhas na cabeça. Num consenso internacional de 2024 sobre a gravidade da doença, a queda na barba, nas sobrancelhas ou nos cílios foi apontada como um fator que pesa na gravidade, mesmo quando o couro cabeludo está pouco atingido.
+Nos homens, a alopecia areata também pode aparecer como falha na barba. Ela tem o mesmo aspecto da falha no couro cabeludo: redonda, lisa, de bordas nítidas, às vezes com alguns fios brancos. Pode ser a única região atingida ou aparecer junto com falhas na cabeça. Num consenso internacional de 2024 sobre a gravidade da doença, a queda na barba, nas sobrancelhas ou nos cílios foi apontada como um fator que pesa na gravidade, mesmo quando o couro cabeludo está pouco atingido.
 
 Nem toda falha na barba é alopecia areata. A micose da barba costuma vir com vermelhidão, descamação ou bolinhas de pus, e a foliculite e o pelo encravado deixam bolinhas inflamadas, explicadas no artigo sobre [foliculite](/blog/foliculite/).
 
-## Alopecia areata em crianças
+## Como é a alopecia areata em crianças?
 
 A alopecia areata é um pouco mais frequente em crianças do que em adultos. Numa revisão sistemática de 2022 sobre o tratamento em crianças, o corticoide aplicado na pele foi o tratamento de primeira escolha, por ter a melhor evidência. Nos casos graves, a diretriz alemã de 2026 permite oferecer a crianças e adolescentes corticoide, metotrexato ou inibidor de JAK, quando o remédio é autorizado para a idade. O ritlecitinibe foi estudado a partir dos 12 anos.
 
 Em criança, a falha que descama ou coça precisa ser diferenciada da micose do couro cabeludo, que é contagiosa e tem outro tratamento.
 
-## Como a alopecia areata afeta o dia a dia
+## Como a alopecia areata afeta o dia a dia?
 
-Perder o cabelo de repente mexe com a autoestima, e o medo de a falha crescer pesa tanto quanto a falha em si. Uma meta-análise de 2023, com 37 estudos, encontrou sintomas de depressão em 37% e de ansiedade em 34% das pessoas com alopecia areata. Entre 7% e 17% tinham um transtorno de ansiedade ou depressão que pedia tratamento com psiquiatra.
+Perder o cabelo de repente mexe com a autoestima, e o medo de a falha crescer também pesa. Uma meta-análise de 2023, com 37 estudos, encontrou sintomas de depressão em 37% e de ansiedade em 34% das pessoas com alopecia areata. Entre 7% e 17% tinham um transtorno de ansiedade ou depressão que pedia tratamento com psiquiatra.
 
-Por isso, quando a queda abala muito, vale conversar com um psicólogo ou psiquiatra, junto com o tratamento do cabelo. A diretriz alemã recomenda que todos os pacientes recebam informação sobre reposição capilar e recursos cosméticos, como perucas e próteses capilares.
+Quando a queda abala muito, vale conversar com um psicólogo ou psiquiatra, junto com o tratamento do cabelo. A diretriz alemã recomenda que todos os pacientes recebam informação sobre reposição capilar e recursos cosméticos, como perucas e próteses capilares.
 
 ## Nem toda falha no cabelo é alopecia areata
 
 - **Micose do couro cabeludo (tinha):** mais comum em crianças, com descamação, coceira e fios quebrados. É contagiosa.
 - **Tricotilomania:** o hábito de puxar o próprio cabelo, muitas vezes sem perceber. A falha tem bordas irregulares e fios de tamanhos diferentes.
 - **Alopecia de tração:** falhas na linha da frente e nas laterais em quem prende o cabelo muito apertado por anos.
-- **Alopecia cicatricial:** a inflamação destrói a raiz e a pele fica lisa e brilhante, sem os orifícios dos fios. Aqui o fio não volta, e o diagnóstico precoce importa ainda mais.
+- **Alopecia cicatricial:** a inflamação destrói a raiz e a pele fica lisa e brilhante, sem os orifícios dos fios. Aqui o fio não volta, e a avaliação precisa ser rápida.
 - **Eflúvio telógeno e calvície:** a queda é espalhada, sem falhas redondas. As diferenças estão no artigo sobre [queda de cabelo](/blog/queda-de-cabelo/).
 - **Sífilis:** a sífilis secundária pode abrir várias falhas pequenas, irregulares, no couro cabeludo, e é investigada com exame de sangue.
 
