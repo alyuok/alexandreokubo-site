@@ -1,7 +1,7 @@
 ---
 title: 'Alopecia cicatricial: tipos, sintomas e tratamento'
-description: 'A alopecia cicatricial destrói a raiz do fio. Tipos (alopecia frontal fibrosante, líquen plano pilar, foliculite decalvante), sinais de alerta, se tem cura e tratamento.'
-answer: 'A alopecia cicatricial é um grupo de doenças em que a inflamação destrói a raiz do fio e deixa uma cicatriz no lugar, por isso o cabelo que caiu não volta. As formas mais buscadas são a alopecia frontal fibrosante, a foliculite decalvante e o líquen plano pilar. Não tem cura definitiva, mas o tratamento precoce pode controlar a inflamação e frear a queda.'
+description: 'A alopecia cicatricial destrói a raiz do fio. Tipos (alopecia frontal fibrosante, líquen plano pilar, foliculite decalvante), sintomas, se tem cura e tratamento.'
+answer: 'A alopecia cicatricial é um grupo de doenças em que a inflamação destrói a raiz do fio e deixa uma cicatriz no lugar, por isso o cabelo que caiu não volta. As formas mais conhecidas são a alopecia frontal fibrosante, a foliculite decalvante e o líquen plano pilar. Não tem cura definitiva, mas o tratamento precoce pode controlar a inflamação e frear a queda.'
 pubDate: 2026-12-12
 reviewedDate: 2026-12-12
 category: 'Cabelos'
@@ -54,13 +54,13 @@ sources:
 status: rascunho
 ---
 
-"Doutor, minha testa está ficando maior, e a minha sobrancelha foi sumindo." Quando uma mulher depois dos 50 anos chega com essa queixa, penso logo em alopecia frontal fibrosante, uma das formas de alopecia cicatricial. Nela, cada mês de espera pode custar fios que não voltam.
+"Doutor, minha testa está ficando maior, e a minha sobrancelha foi sumindo." Quando uma mulher depois dos 50 anos chega com essa queixa, penso logo em alopecia frontal fibrosante, uma das formas de alopecia cicatricial.
 
 ## O que é alopecia cicatricial?
 
 Alopecia cicatricial é o nome de um grupo de doenças em que a inflamação ataca a raiz do fio, inclusive a região onde ficam as células que renovam o cabelo (células-tronco do folículo). A raiz é destruída e dá lugar a uma cicatriz. Por isso a queda é definitiva: o cabelo que caiu naquela área não volta a crescer.
 
-Na alopecia areata e na calvície, a raiz continua viva, e o cabelo pode voltar. Na cicatricial, o objetivo do tratamento muda: apagar a inflamação e frear a queda, para preservar o cabelo que ainda existe.
+Na alopecia areata e na calvície, a raiz continua viva, e o cabelo pode voltar.
 
 Existem ainda as alopecias cicatriciais secundárias, em que a raiz é destruída por queimadura, radioterapia, trauma ou infecção profunda. Este artigo trata das formas primárias, causadas por inflamação do próprio folículo.
 
@@ -76,11 +76,7 @@ Existem ainda as alopecias cicatriciais secundárias, em que a raiz é destruíd
 
 ### O que é alopecia frontal fibrosante?
 
-A linha do cabelo na testa e nas têmporas recua aos poucos, formando uma faixa de pele mais clara e lisa. É mais comum em mulheres depois da menopausa, mas não só. Na série italiana de 65 pacientes:
-
-- **Sobrancelhas:** 86,1% perderam as sobrancelhas, e em 6 pacientes essa foi a primeira queixa, antes da queda na testa.
-- **Antes da menopausa:** 21% começaram antes da menopausa.
-- **Rosto:** um terço tinha pequenas elevações cor da pele no rosto.
+A linha do cabelo na testa e nas têmporas recua aos poucos, formando uma faixa de pele mais clara e lisa. É mais comum em mulheres depois da menopausa. Na série italiana de 65 pacientes, 21% começaram antes da menopausa. Das pacientes, 86,1% perderam as sobrancelhas, e em 6 essa foi a primeira queixa, antes da queda na testa. Um terço tinha pequenas elevações cor da pele no rosto.
 
 O número de casos vem aumentando no mundo, e a causa ainda não é conhecida. Uma meta-análise de 2023, com 9 estudos e 1.248 pacientes, encontrou associação da doença com o uso de protetor solar no rosto (chance cerca de 3 vezes maior) e de hidratante facial (cerca de 2 vezes maior). Não encontrou associação com xampu, condicionador, tintura nem alisamento. São estudos observacionais: mostram associação e não provam que o protetor solar cause a doença. Não pare de usar protetor solar por conta própria; esse é um assunto para a consulta.
 
@@ -98,13 +94,13 @@ Também chamada de celulite dissecante do couro cabeludo, forma caroços dolorid
 
 ### O que é alopecia cicatricial central centrífuga?
 
-É a alopecia cicatricial mais comum em mulheres de ascendência africana. Começa no alto da cabeça e se espalha em círculo para as bordas. Antes, era atribuída só a penteados e alisamentos; hoje se sabe que genética, hábitos com o cabelo que fragilizam o folículo e outras doenças também participam.
+É a alopecia cicatricial mais comum em mulheres de ascendência africana. Começa no alto da cabeça e se espalha em círculo para as bordas. Genética, hábitos com o cabelo que fragilizam o folículo (como alisamentos e penteados) e outras doenças participam da causa.
 
 ### Alopecia por tração vira cicatricial?
 
-Pode virar. A alopecia por tração vem de penteados que puxam o cabelo por muito tempo: coques e rabos de cavalo apertados, tranças justas, apliques e extensões. No começo, é reversível: se a tração para, o cabelo volta. Se o hábito continua por anos, a raiz é destruída e a falha fica definitiva. Ela costuma aparecer na linha da frente e nas têmporas, em qualquer etnia. Uma revisão de 2018 estima que ela atinge um terço das mulheres de ascendência africana que usam esses penteados por muito tempo.
+Pode virar. A alopecia por tração vem de penteados que puxam o cabelo por muito tempo: coques e rabos de cavalo apertados, tranças justas, apliques e extensões. No começo, é reversível: se a tração para, o cabelo pode voltar. Se o hábito continua por anos, a raiz é destruída e a falha fica definitiva. Ela costuma aparecer na linha da frente e nas têmporas, em qualquer etnia. Uma revisão de 2018 estima que ela atinge um terço das mulheres de ascendência africana que usam esses penteados por muito tempo.
 
-### Lúpus discoide no couro cabeludo
+### O que é lúpus discoide no couro cabeludo?
 
 O lúpus discoide é uma forma de lúpus da pele que, no couro cabeludo, forma placas avermelhadas, com descamação e mudança de cor, que deixam cicatriz e falha definitiva. Nem sempre há lúpus no resto do corpo, mas ele precisa ser investigado. Como no líquen plano pilar, o tratamento costuma usar hidroxicloroquina e corticoide.
 
@@ -112,7 +108,7 @@ O lúpus discoide é uma forma de lúpus da pele que, no couro cabeludo, forma p
 
 O diagnóstico é difícil, porque as formas se parecem entre si e mudam ao longo do tempo. Na consulta, pergunto quando a queda começou, se há coceira, ardor ou dor, que produtos a pessoa usa no rosto e no cabelo e se há outras doenças. Depois examino o couro cabeludo, as sobrancelhas e a pele do rosto e do corpo.
 
-Faço a tricoscopia, a dermatoscopia do couro cabeludo, na consulta, nas duas clínicas. Ela mostra a ausência dos orifícios dos fios, a vermelhidão e as escamas em volta de cada fio e ajuda a escolher o melhor ponto para a biópsia. A página da Prime sobre [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/) explica como ele é feito.
+Na consulta, nas duas clínicas, faço a tricoscopia, exame do couro cabeludo com uma lente de aumento (dermatoscópio). Ela mostra a ausência dos orifícios dos fios, a vermelhidão e as escamas em volta de cada fio e ajuda a escolher o melhor ponto para a biópsia. A página da Prime sobre [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/) explica como ele é feito.
 
 Em geral, a biópsia de um pequeno fragmento do couro cabeludo confirma o tipo de alopecia cicatricial.
 
@@ -128,7 +124,7 @@ São estudos observacionais, que mostram associação e não causa. Mesmo assim,
 
 ## Alopecia cicatricial tem cura?
 
-Não tem cura definitiva, e o cabelo que já caiu na área da cicatriz não volta. O objetivo do tratamento é apagar a inflamação e frear a queda, para preservar o cabelo que ainda existe. É por isso que o diagnóstico cedo pesa tanto: cada mês de doença ativa pode levar mais fios.
+Não tem cura definitiva, e o cabelo que já caiu na área da cicatriz não volta. O objetivo do tratamento é apagar a inflamação e frear a queda, para preservar o cabelo que ainda existe. Quanto antes o tratamento começa, mais cabelo pode ser preservado.
 
 O tratamento pode estabilizar a doença. Na série italiana de 65 pacientes com alopecia frontal fibrosante, a progressão parou em 75% das pacientes tratadas, mas 16 pioraram mesmo com o tratamento.
 
@@ -156,7 +152,7 @@ A isotretinoína por via oral é o tratamento mais estudado. Nos casos moderados
 
 ### Tratamento da alopecia central centrífuga e da alopecia por tração
 
-Nas duas, o primeiro passo é mudar os hábitos com o cabelo: penteados mais soltos, menos tração e menos química. Na alopecia por tração, parar a tração ainda na fase inicial pode fazer o cabelo voltar. Remédios para a inflamação entram conforme o caso.
+Nas duas, o primeiro passo é mudar os hábitos com o cabelo: penteados mais soltos e menos química. Na alopecia por tração, parar a tração ainda na fase inicial pode fazer o cabelo voltar. Remédios para a inflamação entram conforme o caso.
 
 ### Transplante capilar na alopecia cicatricial
 
@@ -175,6 +171,6 @@ Numa revisão de 2023, com 14 estudos e 572 pacientes, mais de 70% tinham a qual
 
 ## Quando procurar um dermatologista
 
-Marque uma consulta se a linha do cabelo na testa está recuando, se as sobrancelhas estão sumindo sem você tirar, se há coceira, ardor ou dor no couro cabeludo junto com queda, ou se aparecem bolinhas com pus e crostas que voltam no mesmo lugar. Na alopecia cicatricial, quanto antes o tratamento começa, mais cabelo é preservado.
+Marque uma consulta se a linha do cabelo na testa está recuando, se as sobrancelhas estão sumindo sem você tirar, se há coceira, ardor ou dor no couro cabeludo junto com queda, ou se aparecem bolinhas com pus e crostas que voltam no mesmo lugar.
 
 Veja como trato a queda de cabelo e as doenças da pele na [dermatologia clínica](/dermatologia-clinica/).
