@@ -27,6 +27,10 @@ sources:
     url: 'https://doi.org/10.1007/s40257-025-00932-0'
   - label: 'King B et al. Efficacy and safety of ritlecitinib in adults and adolescents with alopecia areata (ALLEGRO phase 2b-3). Lancet, 2023'
     url: 'https://doi.org/10.1016/S0140-6736(23)00222-2'
+  - label: 'El Sayed MH et al. Superficial cryotherapy versus intralesional corticosteroids injection in alopecia areata: a trichoscopic comparative study. Int J Trichology, 2022'
+    url: 'https://doi.org/10.4103/ijt.ijt_130_20'
+  - label: 'Rajan MB et al. Identification of novel step-up regimen of intralesional triamcinolone acetonide in scalp alopecia areata based on a double-blind randomized controlled trial. Dermatol Ther, 2021'
+    url: 'https://doi.org/10.1111/dth.14555'
   - label: 'Al-Dhubaibi MS et al. Trichoscopy pattern in alopecia areata: a systematic review and meta-analysis. Skin Res Technol, 2023'
     url: 'https://doi.org/10.1111/srt.13378'
   - label: 'Ly S et al. Comorbid conditions associated with alopecia areata: a systematic review and meta-analysis. Am J Clin Dermatol, 2023'
@@ -81,7 +85,7 @@ Ela também aparece associada a outras doenças autoimunes e à falta de vitamin
 - **Lúpus:** cerca de 5,5 vezes maior.
 - **Falta de vitamina D:** cerca de 10 vezes maior.
 
-São estudos observacionais. Eles mostram associação e não provam que uma doença cause a outra. Ainda assim, conforme o caso, peço exames de tireoide e de vitamina D.
+São estudos observacionais. Eles mostram associação e não provam que uma doença cause a outra. Ainda assim, conforme o caso, peço hemograma, ferritina, vitamina D e exames de tireoide, inclusive os anticorpos da tireoide.
 
 ### Estresse causa alopecia areata?
 
@@ -95,7 +99,7 @@ Não. Ela não passa de uma pessoa para outra, nem por pente, boné ou travessei
 
 Na maior parte das vezes, o diagnóstico é feito na consulta. Pergunto quando a falha apareceu, se já houve outras, se há casos na família e se existe alguma doença autoimune. Depois examino o couro cabeludo, a barba, as sobrancelhas e as unhas.
 
-A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. O diagnóstico se apoia no conjunto desses sinais. A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Na Prime, ela é feita na consulta, como explicado na página de [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/).
+A tricoscopia, que é a dermatoscopia do couro cabeludo, ajuda a confirmar. Numa meta-análise de 2023, com 39 estudos e 3.204 pacientes, os sinais mais característicos foram pontos amarelos, pontos pretos, fios quebrados, fios novos curtos e finos e fios que afinam perto da raiz. O diagnóstico se apoia no conjunto desses sinais. A tricoscopia também mostra a resposta ao tratamento: quando aparecem fios novos curtos, o cabelo está voltando. Faço a tricoscopia na consulta, nas duas clínicas. Como é o exame está explicado na página de [tricoscopia, o exame do couro cabeludo](https://primedermatologia.com/tratamentos/tricoscopia/), da Prime.
 
 Quando há dúvida com uma alopecia que deixa cicatriz, a biópsia do couro cabeludo pode ser necessária.
 
@@ -113,26 +117,27 @@ O curso é imprevisível: mesmo quem teve uma única falha pode ter outra anos d
 
 ## Como é o tratamento da alopecia areata?
 
-O tratamento depende da extensão da queda, do tempo de doença, da idade e de quanto a falha incomoda. Como a chance de o cabelo voltar sozinho é grande, uma falha pequena e recente às vezes é só acompanhada.
+O tratamento depende da extensão da queda, do tempo de doença e da idade. Trato desde a primeira falha, mesmo quando ela é pequena e recente.
 
 Os estudos sobre os tratamentos locais são poucos e pequenos. Uma revisão Cochrane de 2023, com 63 estudos e 4.817 pacientes, considerou muito incerta a evidência para a maioria deles. A evidência forte, de alta certeza, foi para o baricitinibe, um comprimido usado nos casos extensos.
 
 ### Tratamento das falhas pequenas
 
-- **Infiltração de corticoide:** aplico o corticoide com uma agulha fina, dentro da falha. É o tratamento mais usado nas falhas pequenas. Num consenso internacional de especialistas em cabelo, de 2020, a infiltração foi o grupo de tratamentos com mais acordo entre eles.
-- **Corticoide em loção, espuma ou creme:** segundo a diretriz alemã de 2026, é o único tratamento aplicado na pele com recomendação forte.
-- **Crioterapia com nitrogênio líquido:** uso também em algumas falhas. Os estudos sobre ela são pequenos, e a evidência ainda é fraca.
-- **Minoxidil:** o consenso australiano o inclui entre os tratamentos das formas limitadas. Ele estimula o crescimento do fio, mas não age sobre o ataque autoimune, e a evidência na alopecia areata é muito incerta.
+- **Infiltração de corticoide:** aplico o corticoide com uma agulha fina, dentro da falha, a cada 4 semanas. Faço também na barba e nas sobrancelhas. É o tratamento mais usado nas falhas pequenas: num consenso internacional de especialistas em cabelo, de 2020, a infiltração foi o grupo de tratamentos com mais acordo entre eles.
+- **Corticoide em loção:** uso associado ou não ao minoxidil tópico. Segundo a diretriz alemã de 2026, o corticoide é o único tratamento aplicado na pele com recomendação forte. O minoxidil estimula o crescimento do fio, mas não age sobre o ataque autoimune, por isso entra como auxiliar.
+- **Crioterapia com nitrogênio líquido:** uso nas falhas em placas; na forma universal, não. Na crioterapia superficial, o nitrogênio líquido é borrifado sobre a falha por poucos segundos. O frio contrai os vasos e, logo depois, provoca uma dilatação reativa, que pode melhorar a circulação e a nutrição em volta da raiz do fio.
 
-Na infiltração, o cabelo costuma começar a voltar depois de algumas semanas. Os riscos mais comuns são um afundamento passageiro da pele no ponto da aplicação e dor no momento da agulhada.
+Faço a infiltração e a crioterapia nas duas clínicas. Na infiltração, uso o corticoide diluído, em concentração baixa. Num ensaio randomizado de 2021, que comparou três concentrações, o afundamento da pele e os vasinhos no ponto da aplicação foram mais frequentes com a mais alta.
 
 ### Tratamento dos casos extensos
 
 Quando a queda é extensa, avança rápido ou não responde ao tratamento local, o tratamento passa a ser por via oral. A diretriz alemã de 2026 dá recomendação forte, em adultos, a dois grupos de remédios: os corticoides por via oral e os inibidores de JAK.
 
+Nos casos mais agressivos e extensos, uso o pulso de corticoide por via oral, com doses mais altas tomadas em dias espaçados. Uso também a sulfassalazina e o metotrexato, comprimidos que diminuem a resposta do sistema de defesa e que fazem parte das opções citadas pelo consenso australiano.
+
 #### Inibidores de JAK
 
-Os inibidores de JAK são comprimidos que bloqueiam os sinais da inflamação que ataca a raiz do fio. Nos casos extensos, prescrevo esses remédios. Dois deles foram testados em ensaios de fase 3 na alopecia areata grave, com pelo menos metade do couro cabeludo sem cabelo:
+Os inibidores de JAK são comprimidos que bloqueiam os sinais da inflamação que ataca a raiz do fio. Nos casos extensos, prescrevo o baricitinibe e o ritlecitinibe. Os dois foram testados em ensaios randomizados grandes, com placebo, em pessoas com alopecia areata grave, com pelo menos metade do couro cabeludo sem cabelo:
 
 - **Baricitinibe:** nos ensaios BRAVE-AA, com 1.200 adultos, depois de 36 semanas 38,8% e 35,9% dos pacientes com a dose de 4 mg ficaram com no máximo 20% do couro cabeludo sem cabelo, contra 6,2% e 3,3% com placebo. Com 52 semanas de tratamento contínuo, esses números subiram para 40,9% e 36,8%.
 - **Ritlecitinibe:** no ensaio ALLEGRO, com 718 pacientes a partir de 12 anos, depois de 24 semanas 23% dos pacientes com a dose de 50 mg chegaram ao mesmo resultado, contra 2% com placebo.
@@ -145,13 +150,13 @@ Na maior parte das vezes, sim. No BRAVE-AA1, pacientes que tinham recuperado o c
 
 #### Cuidados antes e durante o inibidor de JAK
 
-Os inibidores de JAK diminuem a defesa do corpo, e um dos riscos conhecidos é o herpes-zóster (cobreiro). No acompanhamento de até 4 anos do baricitinibe, com 1.303 pacientes, houve cerca de 2 casos de herpes-zóster a cada 100 pacientes por ano. Por isso, antes de começar um inibidor de JAK, recomendo a vacina recombinante contra o herpes-zóster, como explico no artigo sobre a [vacina contra herpes-zóster](/blog/vacina-herpes-zoster/).
+Os inibidores de JAK diminuem a defesa do corpo, e um dos riscos conhecidos é o herpes-zóster (cobreiro). No acompanhamento de até 4 anos do baricitinibe, com 1.303 pacientes, houve cerca de 2 casos de herpes-zóster a cada 100 pacientes por ano. Antes de começar, peço exames gerais e sorologias (exames de sangue que procuram infecções) e oriento as vacinas, entre elas a vacina recombinante contra o herpes-zóster, como explico no artigo sobre a [vacina contra herpes-zóster](/blog/vacina-herpes-zoster/).
 
-Nos ensaios do baricitinibe, também foram mais comuns acne, aumento do colesterol e aumento de uma enzima do músculo (CPK) no exame de sangue. Esses efeitos são acompanhados com exames antes e durante o tratamento.
+Nos ensaios do baricitinibe, também foram mais comuns acne, aumento do colesterol e aumento de uma enzima do músculo (CPK) no exame de sangue. Esses efeitos são acompanhados com exames de sangue durante o tratamento.
 
 ### Outros tratamentos
 
-As diretrizes citam outras opções para casos selecionados, como a imunoterapia de contato, uma substância aplicada no couro cabeludo que provoca uma alergia leve e controlada, e o metotrexato, um comprimido que diminui a resposta do sistema de defesa.
+Em casos selecionados, uso também microagulhamento, MMP e intradermoterapia, técnicas que levam medicamentos ao couro cabeludo por pequenas perfurações. As diretrizes citam ainda a imunoterapia de contato, uma substância aplicada no couro cabeludo que provoca uma alergia leve e controlada.
 
 ## Falha na barba pode ser alopecia areata?
 
@@ -161,7 +166,7 @@ Nem toda falha na barba é alopecia areata. A micose da barba costuma vir com ve
 
 ## Como é a alopecia areata em crianças?
 
-A alopecia areata é um pouco mais frequente em crianças do que em adultos. Numa revisão sistemática de 2022 sobre o tratamento em crianças, o corticoide aplicado na pele foi o tratamento de primeira escolha, por ter a melhor evidência. Nos casos graves, a diretriz alemã de 2026 permite oferecer a crianças e adolescentes corticoide, metotrexato ou inibidor de JAK, quando o remédio é autorizado para a idade. O ritlecitinibe foi estudado a partir dos 12 anos.
+Atendo crianças com alopecia areata, sem restrição de idade. A doença é um pouco mais frequente em crianças do que em adultos. Numa revisão sistemática de 2022 sobre o tratamento em crianças, o corticoide aplicado na pele foi o tratamento de primeira escolha, por ter a melhor evidência. Nos casos graves, a diretriz alemã de 2026 permite oferecer a crianças e adolescentes corticoide, metotrexato ou inibidor de JAK, quando o remédio é autorizado para a idade. O ritlecitinibe foi estudado a partir dos 12 anos.
 
 Em criança, a falha que descama ou coça precisa ser diferenciada da micose do couro cabeludo, que é contagiosa e tem outro tratamento.
 
