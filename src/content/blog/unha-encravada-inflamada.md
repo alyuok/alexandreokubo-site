@@ -1,6 +1,7 @@
 ---
 title: 'Unha encravada inflamada: como tratar sem cirurgia (algodão, fita e pomada)'
-description: 'Como tratar a unha encravada inflamada sem cirurgia: algodão sob a borda da unha, microporagem (fita que afasta a pele), pomada indicada pelo dermatologista, quanto tempo leva e quando a cantoplastia passa a ser necessária.'
+seoTitle: 'Unha encravada inflamada: pomada e tratamento sem cirurgia'
+description: 'Unha encravada inflamada: como tratar sem cirurgia, com algodão, microporagem e pomada indicada pelo dermatologista, e quando operar.'
 answer: 'Na unha encravada inflamada em fase inicial, sem pus, o tratamento sem cirurgia afasta a pele da borda da unha: uma mecha de algodão sob a ponta livre da unha e a microporagem, uma fita que puxa a pele para longe do canto. O dermatologista pode associar um creme com corticoide e antibiótico. A melhora da dor costuma vir em dias, mas a unha leva semanas a meses para crescer sem encravar.'
 pubDate: 2026-12-08
 reviewedDate: 2026-12-08

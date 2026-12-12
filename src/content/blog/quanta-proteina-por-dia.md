@@ -1,6 +1,6 @@
 ---
 title: 'Quanta proteína comer por dia: cálculo por peso, idade e objetivo'
-description: 'Quanta proteína você precisa por dia: a referência por quilo de peso, quanto muda depois dos 65 anos, para quem treina, emagrece ou usa caneta emagrecedora, como dividir entre as refeições e quanto tem nos alimentos do dia a dia.'
+description: 'Quanta proteína comer por dia: a conta por quilo de peso, depois dos 65 anos, para quem treina ou usa caneta emagrecedora, e quanto tem nos alimentos.'
 answer: 'Um adulto saudável precisa de pelo menos 0,8 g de proteína por quilo de peso por dia. Depois dos 65 anos, a referência sobe para 1,0 a 1,2 g por quilo; para quem treina com regularidade, para 1,4 a 2,0 g; e, durante o emagrecimento, fica entre 1,2 e 1,6 g. Divida essa quantidade entre as refeições, com 20 a 40 g em cada refeição principal.'
 pubDate: 2026-11-21
 reviewedDate: 2026-11-21

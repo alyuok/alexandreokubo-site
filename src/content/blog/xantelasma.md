@@ -1,5 +1,6 @@
 ---
 title: 'Xantelasma: as placas amarelas nas pálpebras e o que elas dizem sobre o colesterol'
+seoTitle: 'Xantelasma: placas amarelas na pálpebra e colesterol'
 description: 'O que é o xantelasma, por que aparece, qual a relação com o colesterol e o coração, quais exames pedir, como é o tratamento e por que ele pode voltar.'
 answer: 'O xantelasma é uma placa amarelada e macia nas pálpebras, formada por gordura acumulada na pele. Ele é benigno, mas cerca de metade das pessoas com xantelasma tem colesterol alterado, e estudos associam a lesão a mais risco de infarto. Por isso, a avaliação inclui exames de sangue, e o tratamento da placa pode ser feito com cirurgia, laser, ácido tricloroacético ou outras técnicas, com chance de voltar.'
 pubDate: 2026-11-05

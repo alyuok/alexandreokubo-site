@@ -1,5 +1,6 @@
 ---
 title: 'Micose de unha (onicomicose): por que nem toda unha grossa é fungo e como tratar'
+seoTitle: 'Micose de unha (onicomicose): como confirmar e tratar'
 description: 'O que é a onicomicose, como confirmar o diagnóstico antes de tratar, quais são as opções de tratamento, quanto tempo leva e como evitar que a micose de unha volte.'
 answer: 'A onicomicose é a infecção da unha por fungos e é a doença de unha mais comum no consultório. Como outras condições deixam a unha com aparência parecida, o diagnóstico deve ser confirmado por exame antes do tratamento, que pode ser tópico, oral ou combinado, e costuma levar meses.'
 pubDate: 2026-10-23

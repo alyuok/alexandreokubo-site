@@ -1,5 +1,6 @@
 ---
 title: 'Carcinoma basocelular e espinocelular: como reconhecer, tratar e prevenir'
+seoTitle: 'Carcinoma basocelular e espinocelular: sinais e tratamento'
 description: 'Carcinoma basocelular e carcinoma espinocelular, os cânceres de pele mais comuns: como é cada um, a ferida que não cicatriza, diagnóstico com dermatoscopia e biópsia, cirurgia e prevenção.'
 answer: 'O carcinoma basocelular e o carcinoma espinocelular são os cânceres de pele mais comuns e aparecem sobretudo em áreas expostas ao sol. O basocelular costuma ser uma bolinha perolada ou uma ferida que não cicatriza e quase nunca se espalha; o espinocelular é uma lesão áspera ou uma ferida que cresce e tem mais chance de se espalhar. O tratamento principal é a retirada cirúrgica, e o prognóstico é bom quando são tratados cedo.'
 pubDate: 2026-11-30

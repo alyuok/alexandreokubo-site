@@ -1,6 +1,6 @@
 ---
 title: 'Hidradenite supurativa: o que é, causas, sintomas e tratamento'
-description: 'O que é a hidradenite supurativa, a doença que forma caroços e "furúnculos" de repetição nas axilas, virilha e embaixo das mamas. Por que aparece, se tem cura, se é contagiosa e quais tratamentos existem: antibiótico, imunobiológico, laser e cirurgia.'
+description: 'Hidradenite supurativa: caroços e "furúnculos" de repetição nas axilas, virilha e mamas. Por que aparece, se tem cura, se é contagiosa e os tratamentos.'
 answer: 'A hidradenite supurativa é uma doença inflamatória crônica da pele que forma nódulos dolorosos, abscessos e túneis que drenam pus nas axilas, virilha, nádegas e embaixo das mamas. Ela não é contagiosa nem vem de falta de higiene. Não tem cura definitiva, mas pode ser controlada com antibióticos, imunobiológicos, laser e cirurgia, conforme a gravidade.'
 pubDate: 2026-12-10
 reviewedDate: 2026-12-10

@@ -1,6 +1,7 @@
 ---
 title: 'Toxina botulínica ("botox"): quanto tempo dura, como é a aplicação e quais os riscos'
-description: 'Toxina botulínica, o chamado "botox", nas rugas de testa, entre as sobrancelhas e pés de galinha, na rosácea, nos poros, no contorno da mandíbula, no suor excessivo e no bruxismo: como age, quanto tempo dura, cuidados depois da aplicação, efeitos colaterais e quem não deve fazer.'
+seoTitle: 'Toxina botulínica ("botox"): quanto tempo dura e riscos'
+description: 'Toxina botulínica ("botox") nas rugas, no suor excessivo, no bruxismo e na rosácea: quanto dura, cuidados depois, efeitos colaterais e quem não deve fazer.'
 answer: 'A toxina botulínica relaxa músculos específicos do rosto e suaviza as rugas de expressão da testa, entre as sobrancelhas e dos pés de galinha. O efeito começa em poucos dias e dura, em geral, de 3 a 6 meses. Os efeitos colaterais mais comuns são leves, como pequenos hematomas e dor de cabeça, e a dose e os pontos são definidos depois de examinar como o rosto se movimenta.'
 pubDate: 2026-11-16
 reviewedDate: 2026-11-16

@@ -48,7 +48,8 @@ const schema = [
 ];
 ---
 <Base
-  title={d.title}
+  title={d.seoTitle ?? d.title}
+  bareTitle
   description={d.description}
   ogType="article"
   breadcrumbs={[

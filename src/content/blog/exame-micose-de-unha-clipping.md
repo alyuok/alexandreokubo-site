@@ -1,6 +1,7 @@
 ---
 title: 'Exame de micose de unha: o que é o clipping ungueal e quando é indicado'
-description: 'O clipping ungueal é o exame em que um pedaço da ponta da unha vai para o laboratório de patologia. Veja como é feito, como se preparar, quanto tempo leva o resultado e por que ele encontra o fungo quando outros exames dão negativo.'
+seoTitle: 'Clipping ungueal: o exame da micose de unha'
+description: 'Clipping ungueal: o exame da ponta da unha que confirma a micose quando outros exames dão negativo. Como é feito, preparo e prazo do resultado.'
 answer: 'O clipping ungueal é um exame de micose de unha em que o dermatologista corta um pedaço da ponta da unha afetada e o envia para análise ao microscópio em laboratório de patologia. É feito no consultório, sem anestesia e sem cicatriz. Nos estudos, foi o exame que mais encontrou fungo, inclusive em quem já tinha usado antifúngico, mas não identifica a espécie, por isso costuma ser pedido junto com a cultura.'
 pubDate: 2026-11-29
 reviewedDate: 2026-11-29

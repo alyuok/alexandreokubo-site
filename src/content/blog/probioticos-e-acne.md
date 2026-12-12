@@ -1,6 +1,6 @@
 ---
 title: 'Probióticos ajudam na acne? O que os estudos permitem dizer'
-description: 'O que a ciência sabe sobre probióticos e acne: o que mostram os ensaios clínicos e as meta-análises, por que o resultado de uma cepa não vale para qualquer produto, o que dizer dos cremes com probióticos e quando o probiótico entra no tratamento.'
+description: 'Probióticos e acne: o que mostram os ensaios clínicos, por que o resultado de uma cepa não vale para outra e quando o probiótico entra no tratamento.'
 answer: 'Os probióticos podem ajudar na acne de forma modesta, somados ao tratamento médico. Os estudos ainda são pequenos, testaram cepas específicas e mostraram efeito mais claro depois de cerca de 12 semanas. O resultado de uma cepa não vale para qualquer probiótico.'
 pubDate: 2026-10-25
 reviewedDate: 2026-10-25

@@ -21,11 +21,13 @@ interface Props {
   ogType?: string;
   // Páginas que não devem ser indexadas (404): sem canonical e com noindex.
   noindex?: boolean;
+  // Sem o sufixo com o nome do site (o Google já mostra o nome do site acima do título).
+  bareTitle?: boolean;
 }
 
-const { title, description, schema = [], breadcrumbs, ogType = 'website', noindex = false } = Astro.props;
+const { title, description, schema = [], breadcrumbs, ogType = 'website', noindex = false, bareTitle = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, SITE_URL).href;
-const fullTitle = Astro.url.pathname === '/' ? title : `${title} | ${doctor.name}`;
+const fullTitle = Astro.url.pathname === '/' || bareTitle ? title : `${title} | ${doctor.name}`;
 
 const crumbs = breadcrumbs ? [{ name: 'Início', href: '/' }, ...breadcrumbs] : null;
 

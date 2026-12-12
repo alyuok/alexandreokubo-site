@@ -1,5 +1,6 @@
 ---
 title: 'Alimentação e acne: o que os estudos mostram sobre açúcar, leite, chocolate e whey'
+seoTitle: 'Alimentação e acne: açúcar, leite, chocolate e whey'
 description: 'O que a ciência sabe sobre a relação entre dieta e acne: alimentos de alto índice glicêmico, leite e derivados, chocolate, whey protein e o que pode proteger a pele, sem dietas radicais.'
 answer: 'A alimentação não causa acne sozinha, mas pode influenciar. Os estudos mais consistentes associam a acne a uma dieta rica em açúcares e alimentos de alto índice glicêmico e ao consumo de leite, especialmente o desnatado. Ainda assim, a dieta não substitui o tratamento dermatológico, e restrições radicais não são recomendadas.'
 pubDate: 2026-10-24

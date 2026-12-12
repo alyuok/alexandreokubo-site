@@ -1,6 +1,6 @@
 ---
 title: 'Queloide: o que é, por que aparece e como tratar'
-description: 'O que é o queloide, a cicatriz que cresce além do corte, qual a diferença para a cicatriz hipertrófica, por que aparece na orelha, no peito e depois da cesárea, se tem cura, se pomada funciona e quais tratamentos existem: infiltração, crioterapia, cirurgia e radioterapia.'
+description: 'Queloide, a cicatriz que cresce além do corte: diferença da hipertrófica, se tem cura, se pomada funciona e os tratamentos, da infiltração à cirurgia.'
 answer: 'O queloide é uma cicatriz que cresce além dos limites do machucado original, fica alta, endurecida e pode coçar ou doer. Ele aparece mais na orelha, no peito, nos ombros e nas costas, em pessoas com predisposição. Não tem cura definitiva, mas pode ser controlado com infiltração de medicamento dentro da cicatriz, crioterapia, placas de silicone e, em casos selecionados, cirurgia seguida de outro tratamento para diminuir a chance de voltar.'
 pubDate: 2026-12-10
 reviewedDate: 2026-12-10

@@ -1,6 +1,7 @@
 ---
 title: 'Rosácea: o que piora a vermelhidão no rosto, como descobrir seus gatilhos e como tratar'
-description: 'O que é a rosácea, os gatilhos que mais pioram a vermelhidão (sol, calor, álcool, bebidas quentes, comidas apimentadas, cosméticos e corticoide no rosto), como montar um diário de gatilhos e as opções de tratamento.'
+seoTitle: 'Rosácea: o que piora a vermelhidão no rosto e como tratar'
+description: 'Rosácea: os gatilhos que mais pioram a vermelhidão no rosto (sol, calor, álcool, comida apimentada), o diário de gatilhos e as opções de tratamento.'
 answer: 'A rosácea é uma doença inflamatória crônica que causa vermelhidão no centro do rosto, vasinhos, ondas de calor e, às vezes, bolinhas parecidas com espinhas. Ela piora com gatilhos como sol, calor, álcool, bebidas quentes, comidas apimentadas, cosméticos irritantes e uso de corticoide no rosto. Não tem cura definitiva, mas pode ser controlada combinando a identificação dos gatilhos pessoais, cuidados com a pele, medicamentos e, para vermelhidão e vasinhos, luz intensa pulsada.'
 pubDate: 2026-10-24
 reviewedDate: 2026-10-24

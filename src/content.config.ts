@@ -5,6 +5,8 @@ const blog = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/blog' }),
   schema: z.object({
     title: z.string(),
+    // Title mais curto só para a aba e o Google (até 60 caracteres). O H1 continua o título completo.
+    seoTitle: z.string().max(63).optional(),
     description: z.string(),
     // Resposta direta de 2 a 3 frases, exibida no topo (formato AEO). Fora disso, aviso no fim do build.
     answer: z.string(),

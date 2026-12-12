@@ -1,5 +1,6 @@
 ---
 title: 'Álcool faz mal para a pele? Vermelhidão ao beber, rosácea e o que os estudos mostram'
+seoTitle: 'Álcool faz mal para a pele? Vermelhidão e rosácea'
 description: 'Por que o rosto fica vermelho quando você bebe, a relação do álcool com rosácea, psoríase, câncer de pele e queda de cabelo, o cuidado com a isotretinoína e quando procurar um dermatologista.'
 answer: 'O álcool pode piorar a pele de algumas pessoas. Ele desencadeia crises de vermelhidão na rosácea e, nos estudos, o consumo maior se associa a mais risco de desenvolver rosácea, psoríase e câncer de pele não melanoma. Ficar vermelho logo depois de beber nem sempre é rosácea: em muitas pessoas, é uma reação ligada à forma como o corpo processa o álcool.'
 pubDate: 2026-10-26

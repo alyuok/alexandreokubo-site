@@ -1,5 +1,6 @@
 ---
 title: 'Acne na mulher adulta: por que aparece depois dos 25 anos, quando é hormonal e como tratar'
+seoTitle: 'Acne na mulher adulta: causa hormonal e tratamento'
 description: 'O que é a acne adulta (acne tarda), por que aparece no queixo e na mandíbula depois dos 25 anos, quando investigar hormônios e como é o tratamento, da pele sensível à espironolactona.'
 answer: 'A acne na mulher adulta é a que aparece ou continua depois dos 25 anos, com espinhas inflamadas que se concentram no queixo, na linha da mandíbula e no pescoço. Costuma ser chamada de acne hormonal, mas só ter acne não prova excesso de hormônio: os exames entram quando há outros sinais, como menstruação irregular ou aumento de pelos. Ela tende a durar e responde a um tratamento mantido por meses, escolhido conforme a gravidade e o desejo de engravidar.'
 pubDate: 2026-11-27

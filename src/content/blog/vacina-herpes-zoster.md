@@ -1,6 +1,7 @@
 ---
 title: 'Vacina contra herpes-zóster (cobreiro): quem deve tomar e a relação com demência e Alzheimer'
-description: 'Vacina contra herpes-zóster, o cobreiro: para quem é indicada, eficácia, efeitos colaterais, por que importa para quem usa remédios que baixam a imunidade e o que os estudos dizem sobre demência e Alzheimer.'
+seoTitle: 'Vacina contra herpes-zóster (cobreiro): quem deve tomar'
+description: 'Vacina contra herpes-zóster (cobreiro): quem deve tomar, eficácia, efeitos colaterais, uso com remédios que baixam a imunidade e a associação com demência.'
 answer: 'A vacina recombinante contra herpes-zóster (cobreiro) é feita em 2 doses, com 2 meses de intervalo, e é indicada a partir dos 50 anos e para adultos com imunidade baixa. Nos ensaios clínicos, reduziu em cerca de 90% o risco de herpes-zóster e da dor que fica depois dele. Estudos recentes associam a vacina a menos diagnósticos de demência, mas a vacina não tem indicação para prevenir demência ou Alzheimer.'
 pubDate: 2026-11-29
 reviewedDate: 2026-11-29
