@@ -122,15 +122,15 @@ Uma meta-análise de 2025, com 116 estudos e 33.494 pacientes, encontrou algumas
 
 São estudos observacionais, que mostram associação e não causa. Mesmo assim, são um motivo para investigar a tireoide e outros sinais na consulta.
 
-### Quais exames de sangue são pedidos?
+### Quais exames são pedidos na alopecia cicatricial?
 
 Em todo paciente com perda de cabelo, peço hemograma, ferritina (a reserva de ferro), TSH (o exame da tireoide) e vitamina D (25-OH vitamina D). Os outros exames dependem da suspeita:
 
-- **Suspeita de lúpus ou de outra doença do colágeno:** FAN, anti-DNA e anti-Ro/La (anticorpos ligados ao lúpus), complemento e exame de urina tipo 1.
+- **Suspeita de lúpus ou de outra doença do colágeno:** FAN, anti-DNA e anti-Ro/La (anticorpos ligados ao lúpus), dosagem do complemento (proteínas do sistema de defesa) e exame de urina tipo 1.
 - **Alopecia frontal fibrosante e líquen plano pilar:** colesterol e triglicerídeos (perfil lipídico) e glicemia, antes de começar o tratamento.
 - **Pus ou secreção, como na foliculite decalvante e na dissecante:** cultura de bactérias com antibiograma, que mostra qual antibiótico funciona contra a bactéria encontrada.
 - **Descamação ou suspeita de micose:** exame micológico direto e cultura de fungos.
-- **Padrão diferente do habitual:** exame de sífilis (VDRL ou FTA-ABS), porque a sífilis também pode abrir falhas no couro cabeludo.
+- **Falhas com padrão diferente do habitual:** exame de sífilis (VDRL ou FTA-ABS), porque a sífilis também pode abrir falhas no couro cabeludo.
 - **Sinais de excesso de hormônio masculino em mulheres:** perfil hormonal, conforme a consulta.
 
 ## Alopecia cicatricial tem cura?
@@ -141,37 +141,37 @@ O tratamento pode estabilizar a doença. Na série italiana de 65 pacientes com 
 
 ## Como é o tratamento da alopecia cicatricial?
 
-Não existem ensaios randomizados grandes para a maior parte das alopecias cicatriciais, e o tratamento se apoia em séries de casos, estudos observacionais e na experiência de especialistas. Num consenso internacional sobre a alopecia frontal fibrosante, publicado em 2026, que convidou 69 especialistas, houve acordo em só 56% das perguntas. Em geral, as formas mais ativas pedem combinação de remédios, e o tratamento dura meses ou anos. Faço o tratamento nas duas clínicas.
+Não existem ensaios randomizados grandes para a maior parte das alopecias cicatriciais, e o tratamento se apoia em séries de casos, estudos observacionais e na experiência de especialistas. Num consenso internacional sobre a alopecia frontal fibrosante, publicado em 2026, que convidou 69 especialistas, houve acordo em só 56% das perguntas. Em geral, as formas mais ativas pedem combinação de remédios. O tratamento, que faço nas duas clínicas, dura meses ou anos.
 
 ### Tratamento da alopecia frontal fibrosante e do líquen plano pilar
 
-Uso, conforme o caso, todos os tratamentos abaixo, em geral combinados:
+Uso todos os tratamentos abaixo e escolho a combinação conforme o caso:
 
 - **Corticoide no local:** em loção ou creme, ou em infiltração com agulha fina. Numa revisão de 2025, a infiltração ajudou a estabilizar a doença, mas o crescimento de fios foi inconsistente.
 - **Hidroxicloroquina:** comprimido que diminui a inflamação, usado no líquen plano pilar e na alopecia frontal fibrosante.
 - **Dutasterida e finasterida:** remédios que agem sobre os hormônios masculinos no folículo. Numa meta-análise de 2024, com 7 estudos e 366 pacientes, a dutasterida estabilizou a alopecia frontal fibrosante em 62,8% dos pacientes. Os estudos não eram randomizados.
 - **Tacrolimo:** pomada que controla a inflamação e é uma alternativa ao corticoide na pele.
-- **Minoxidil:** como auxiliar, para estimular o crescimento dos fios que ainda existem.
+- **Minoxidil:** remédio que estimula o crescimento dos fios que ainda existem, usado junto com os outros.
 
-No líquen plano pilar que não responde à hidroxicloroquina, uso o metotrexato, um comprimido que diminui a resposta do sistema de defesa. As revisões citam também o micofenolato: numa meta-análise com 94 pacientes, 69,2% tiveram resposta parcial ou completa.
+No líquen plano pilar que não responde à hidroxicloroquina, uso o metotrexato, um remédio que diminui a resposta do sistema de defesa. As revisões citam também o micofenolato, outro remédio com a mesma ação: numa meta-análise com 94 pacientes, 69,2% tiveram resposta parcial ou completa.
 
 ### Tratamento da foliculite decalvante
 
-O consenso europeu de 2025 recomenda antibiótico por via oral nos casos com inflamação moderada ou intensa, corticoide por via oral por pouco tempo nos casos muito ativos e isotretinoína nos casos leves ou que não respondem. Imunobiológicos, como o adalimumabe, e outros remédios ficam para os casos resistentes. Corticoide em loção ou em infiltração entra como complemento. Como a doença volta, o consenso sugere manter o tratamento por um tempo depois que as lesões somem.
+O consenso europeu de 2025 recomenda antibiótico por via oral nos casos com inflamação moderada ou intensa, corticoide por via oral por pouco tempo nos casos muito ativos e isotretinoína (um derivado da vitamina A, por via oral, usado também na acne) nos casos leves ou que não respondem. Imunobiológicos (remédios injetáveis que bloqueiam uma peça específica da inflamação), como o adalimumabe, e outros remédios ficam para os casos resistentes. Corticoide em loção ou em infiltração entra como complemento. Como a doença volta, o consenso sugere manter o tratamento por um tempo depois que as lesões somem.
 
-Na foliculite decalvante, uso a doxiciclina, um antibiótico por via oral, a isotretinoína e a infiltração de corticoide nas lesões inflamadas.
+Na foliculite decalvante, uso a doxiciclina (um antibiótico por via oral), a isotretinoína e a infiltração de corticoide nas lesões inflamadas.
 
 ### Tratamento da foliculite dissecante
 
-A isotretinoína por via oral é o tratamento mais estudado. Nos casos moderados a graves que não respondem, uma revisão de 2025 encontrou melhora com imunobiológicos na maior parte dos pacientes, com dados ainda limitados a relatos de casos. Uso a isotretinoína e os imunobiológicos e faço a drenagem dos abscessos quando é preciso.
+A isotretinoína por via oral é o tratamento mais estudado. Nos casos moderados a graves que não respondem, uma revisão de 2025 encontrou melhora com imunobiológicos na maior parte dos pacientes, com dados ainda limitados a relatos de casos. Uso a isotretinoína e os imunobiológicos. Quando é preciso, faço a drenagem dos abscessos.
 
 ### Tratamento da alopecia central centrífuga e da alopecia por tração
 
-Atendo as duas. O primeiro passo é mudar os hábitos com o cabelo, e na consulta oriento penteados mais soltos e menos química. Na alopecia por tração, parar a tração ainda na fase inicial pode fazer o cabelo voltar. Remédios para a inflamação entram conforme o caso.
+Atendo a alopecia central centrífuga e a alopecia por tração. Nas duas, o primeiro passo é mudar os hábitos com o cabelo: na consulta, oriento penteados mais soltos e menos química. Na alopecia por tração, parar a tração ainda na fase inicial pode fazer o cabelo voltar. Remédios para a inflamação entram conforme o caso.
 
 ### Procedimentos na alopecia cicatricial
 
-Além dos remédios, uso a infiltração de corticoide e o microagulhamento, técnica que faz pequenas perfurações no couro cabeludo e pode levar medicamentos até ele. Numa revisão de 2025, com 38 estudos, os procedimentos ajudaram a controlar os sintomas e, em alguns pacientes, a recuperar parte dos fios, sempre como complemento do tratamento com remédios.
+Uso também a infiltração de corticoide e o microagulhamento, técnica que faz pequenas perfurações no couro cabeludo e pode levar medicamentos até ele. Uma revisão de 2025, com 38 estudos, mostrou que os procedimentos ajudaram a controlar os sintomas e, em alguns pacientes, a recuperar parte dos fios, sempre como complemento do tratamento com remédios.
 
 ### Transplante capilar na alopecia cicatricial
 
