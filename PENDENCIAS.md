@@ -41,7 +41,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - Nomes de profissionais que converteram e não foram negativados ("clínica marina hayashida dermatologia" e "rafael rezende rocha de oliveira", 1 clique cada): deixar como estão, salvo se ele disser que são colegas da Prime.
 
 ### Redes
-- [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 6 prontos: queda de cabelo, melasma e micose de unha (02/12); toxina botulínica, olheiras e rosácea (aprovados em 13/12, depois da revisão de linguagem), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
+- [ ] Carrosséis do Instagram (estilo tweet, aprovados em 02/12): 6 prontos: queda de cabelo, melasma e micose de unha (02/12, revisão de linguagem aprovada em 13/12); toxina botulínica, olheiras e rosácea (aprovados em 13/12, depois da revisão de linguagem), gerador em `scripts/carrossel/`. Antes de postar, conferir se o link da bio do Instagram leva a alexandreokubo.com.br, porque o último slide e as legendas mandam o leitor para lá.
 - [ ] Usar a mesma bio em todos os canais: "Dr. Alexandre Okubo · Dermatologista · CRM-SP 90.743 · RQE 30.051 · alexandreokubo.com.br".
 
 ### Cadastros
