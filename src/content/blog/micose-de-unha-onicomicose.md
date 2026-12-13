@@ -25,7 +25,7 @@ sources:
   - label: 'Nasereddin SM et al. Understanding global access to topical onychomycosis therapy: a systematic review and meta-analysis. Mycoses, 2024'
     url: 'https://doi.org/10.1111/myc.13797'
   - label: 'Zang K, Sullivan R, Shanks S. A retrospective study of non-thermal laser therapy for the treatment of toenail onychomycosis. J Clin Aesthet Dermatol, 2017'
-    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5479474/'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28670355/'
   - label: 'Han Y et al. The effects of CO2 laser and topical agent combination therapy for onychomycosis: a meta-analysis. Dermatol Ther, 2021'
     url: 'https://doi.org/10.1111/dth.15136'
   - label: 'Zhang J et al. Fractional 2940-nm Er:YAG laser and 5% amorolfine lacquer combination therapy versus amorolfine monotherapy for onychomycosis: a randomized controlled trial. Lasers Med Sci, 2021'

@@ -9,9 +9,9 @@ category: 'Cabelos'
 about: ['Eflúvio telógeno', 'Alopecia', 'Agonistas do receptor de GLP-1']
 sources:
   - label: 'Telogen Effluvium. StatPearls (NCBI Bookshelf)'
-    url: 'https://www.ncbi.nlm.nih.gov/books/NBK430848/'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/28613598/'
   - label: 'Asghar F et al. Telogen Effluvium: A Review of the Literature. Cureus, 2020'
-    url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC7320655/'
+    url: 'https://doi.org/10.7759/cureus.8320'
   - label: 'Cheng PL, Chang HC. Glucagon-like peptide-1 receptor agonists and hair loss: a systematic review and meta-analysis. Diabetes Res Clin Pract, 2026'
     url: 'https://doi.org/10.1016/j.diabres.2026.113333'
   - label: 'Gupta AK et al. GLP-1 therapies and hair loss: a systematic review of current evidence and implications for counseling. Sci Prog, 2026'
