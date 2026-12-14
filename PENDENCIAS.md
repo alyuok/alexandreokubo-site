@@ -70,12 +70,10 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
   6. Alopecia frontal fibrosante em artigo próprio (8.100), só se o Search Console de janeiro mostrar demanda.
   Opções novas de 14/12 (OpenSEO, Brasil, concorrência baixa salvo indicação):
   7. Milium (bolinhas brancas no rosto): 165.000.
-  8. Depilação a laser (laser de diodo da Prime): 90.500, intenção de contratar, concorrência alta.
-  9. Disidrose: 74.000.
-  10. Hemangioma e angioma rubi (pinta vermelha na pele): 60.500 e 12.100.
-  11. Pitiríase rósea: 49.500.
-  12. Preenchimento labial com ácido hialurônico: 40.500, intenção de contratar.
-  13. Laser de CO2 (Prime): 27.100, intenção de contratar.
+  8. Disidrose: 74.000.
+  9. Hemangioma e angioma rubi (pinta vermelha na pele): 60.500 e 12.100.
+  10. Pitiríase rósea: 49.500.
+  Procedimentos ficam no site da Prime, para não competir com ele: preenchimento labial (40.500) e laser de CO2 (27.100) já têm página lá (`/tratamentos/preenchimento-labial/` e `/tratamentos/rejuvenescimento-a-laser/`). Depilação a laser (90.500) não tem página na Prime em 14/12: se ele quiser, é pendência do clinicaprime.
   Fora: herpes labial (201.000), escabiose e impetigo (135.000 cada) e sarna (74.000), muita visita e pouca consulta; dermatite seborreica (110.000) já está no artigo de dermatite, conferir no Search Console se ele aparece para o termo antes de escrever outro; vitiligo sem volume no OpenSEO.
 - [ ] Alopecia cicatricial (`/blog/alopecia-cicatricial/`, publicada em 12/12; linkada no "Leia também" da dermatologia clínica e nos artigos de queda de cabelo, alopecia areata e foliculite). Em janeiro, conferir no Search Console "alopecia frontal fibrosante" (8.100/mês), "foliculite decalvante" (5.400), "alopecia cicatricial" (3.600), "alopecia por tração" (3.600) e "líquen plano pilar" (2.400); se a frontal fibrosante tiver muitas impressões, propor artigo próprio. Indexação pedida por ele em 12/12. Protetor solar na frontal fibrosante: ele marcou como respondido em 14/12, mas a resposta não chegou ao Claude. Opcional: alinhar a lista de exames do artigo de queda de cabelo com a da alopecia cicatricial (precisa do "pode").
 - [ ] Hiperidrose (`/blog/hiperidrose/`, publicada em 12/12; linkada no "Leia também" da dermatologia clínica e no artigo de toxina botulínica). Em janeiro, conferir no Search Console "hiperidrose" (33.100/mês), "suor excessivo" (12.100), "hiperidrose tratamento" (2.900) e "hiperidrose palmar" (1.300), e se a seção de hiperidrose do artigo de toxina perdeu ou ganhou impressões. Indexação pedida por ele em 12/12.
