@@ -2,7 +2,7 @@
 title: 'Bioestimulador de colágeno: como funciona, quanto tempo dura e quais os riscos'
 seoTitle: 'Bioestimulador de colágeno: como funciona e quanto dura'
 description: 'Bioestimulador de colágeno (ácido poli-L-láctico, hidroxiapatita de cálcio, policaprolactona) para flacidez: como age, quando aparece o resultado e riscos.'
-answer: 'Bioestimuladores de colágeno são substâncias injetadas na pele que estimulam o próprio corpo a produzir colágeno novo. Os mais usados são o ácido poli-L-láctico, a hidroxiapatita de cálcio e a policaprolactona. Podem melhorar a firmeza da pele e repor volume aos poucos, ao longo de meses. Em estudos, o efeito durou de 12 a 25 meses, conforme o produto.'
+answer: 'Bioestimuladores de colágeno são substâncias injetadas na pele que estimulam o próprio corpo a produzir colágeno novo; os mais usados são o ácido poli-L-láctico, a hidroxiapatita de cálcio e a policaprolactona. Podem melhorar a firmeza da pele e repor volume aos poucos, ao longo de meses. Em estudos, o efeito durou de 12 a 25 meses, conforme o produto.'
 pubDate: 2026-11-16
 reviewedDate: 2026-11-16
 category: 'Pele'

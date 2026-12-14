@@ -2,7 +2,7 @@
 title: 'Tratamento da acne: do creme à isotretinoína, o que funciona e quando usar cada opção'
 seoTitle: 'Tratamento da acne: do creme à isotretinoína'
 description: 'Tratamento da acne: cremes, antibióticos, tratamento hormonal e isotretinoína, quanto tempo leva para melhorar e o que é mito sobre efeitos colaterais.'
-answer: 'O tratamento da acne é escolhido pelo tipo e pela gravidade das lesões. Casos leves costumam responder a cremes e géis, como retinoides e peróxido de benzoíla. Casos moderados podem precisar de antibiótico oral por tempo limitado ou de tratamento hormonal. A isotretinoína é indicada para acne grave, com cicatrizes ou que não respondeu aos outros tratamentos, com acompanhamento médico e exames.'
+answer: 'O tratamento da acne é escolhido pelo tipo e pela gravidade das lesões: casos leves costumam responder a cremes e géis, como retinoides e peróxido de benzoíla. Casos moderados podem precisar de antibiótico oral por tempo limitado ou de tratamento hormonal. A isotretinoína é indicada para acne grave, com cicatrizes ou que não respondeu aos outros tratamentos, com acompanhamento médico e exames.'
 pubDate: 2026-10-24
 reviewedDate: 2026-10-24
 category: 'Pele'

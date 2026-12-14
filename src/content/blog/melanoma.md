@@ -1,7 +1,7 @@
 ---
 title: 'Melanoma: sinais, regra ABCDE, diagnóstico e prevenção'
 description: 'Melanoma, o câncer de pele mais grave: regra ABCDE, sinal do patinho feio, melanoma na unha e no pé, dermatoscopia, biópsia e prevenção.'
-answer: 'O melanoma é o câncer de pele que mais causa mortes, mas tem bom prognóstico quando é descoberto ainda fino. Costuma aparecer como uma pinta nova ou uma pinta que muda de tamanho, forma ou cor. A dermatoscopia, feita na consulta, ajuda a reconhecer a lesão suspeita, e a biópsia confirma o diagnóstico. Protetor solar diário, sombra e evitar o bronzeamento artificial reduzem o risco.'
+answer: 'O melanoma é o câncer de pele que mais causa mortes, mas tem bom prognóstico quando é descoberto ainda fino; costuma aparecer como uma pinta nova ou uma pinta que muda de tamanho, forma ou cor. A dermatoscopia, feita na consulta, ajuda a reconhecer a lesão suspeita, e a biópsia confirma o diagnóstico. Protetor solar diário, sombra e evitar o bronzeamento artificial reduzem o risco.'
 pubDate: 2026-11-29
 reviewedDate: 2026-11-29
 category: 'Pele'

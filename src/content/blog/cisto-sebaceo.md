@@ -1,7 +1,7 @@
 ---
 title: 'Cisto sebáceo: o que é, por que inflama, pomada e quando retirar'
 description: 'Cisto sebáceo (cisto epidérmico): o que é, por que inflama, se existe pomada, o que fazer quando inflama e como é a retirada com dermatologista.'
-answer: 'O cisto sebáceo é uma bolinha sob a pele, revestida por uma cápsula e cheia de queratina, uma massa branca e de cheiro forte. Ele é benigno e não precisa ser retirado se não incomoda. Nenhuma pomada faz o cisto sumir. Quando inflama, o dermatologista decide entre drenar, tratar a inflamação e operar depois, ou operar já; quando volta ou cresce, a retirada da cápsula inteira, com anestesia local, reduz a chance de ele voltar.'
+answer: 'O cisto sebáceo é uma bolinha sob a pele, revestida por uma cápsula e cheia de queratina, uma massa branca e de cheiro forte. Ele é benigno e não precisa ser retirado se não incomoda, e nenhuma pomada faz o cisto sumir. Quando inflama, o dermatologista decide entre drenar, tratar a inflamação e operar depois, ou operar já; quando volta ou cresce, a retirada da cápsula inteira, com anestesia local, reduz a chance de ele voltar.'
 pubDate: 2026-10-26
 reviewedDate: 2026-11-18
 category: 'Pele'

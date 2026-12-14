@@ -2,7 +2,7 @@
 title: 'Câncer de pele: como identificar os sinais e quando procurar o dermatologista'
 seoTitle: 'Câncer de pele: sinais e quando procurar o dermatologista'
 description: 'Câncer de pele: os tipos (carcinoma basocelular, espinocelular e melanoma), os sinais pela regra ABCDE, quem tem mais risco e como prevenir.'
-answer: 'O câncer de pele aparece como uma pinta que muda, uma ferida que não cicatriza ou uma lesão nova que cresce. Os tipos mais comuns são o carcinoma basocelular e o espinocelular, que crescem devagar; o melanoma é menos comum e mais grave. Descoberto cedo, na maioria das vezes pode ser tratado com uma pequena cirurgia. Na dúvida, a dermatoscopia ajuda a avaliar a lesão e a biópsia confirma o diagnóstico.'
+answer: 'O câncer de pele aparece como uma pinta que muda, uma ferida que não cicatriza ou uma lesão nova que cresce. Os tipos mais comuns são o carcinoma basocelular e o espinocelular, que crescem devagar; o melanoma é menos comum e mais grave. Na dúvida, a dermatoscopia ajuda a avaliar a lesão e a biópsia confirma o diagnóstico; descoberto cedo, na maioria das vezes pode ser tratado com uma pequena cirurgia.'
 pubDate: 2026-11-16
 reviewedDate: 2026-11-29
 category: 'Pele'

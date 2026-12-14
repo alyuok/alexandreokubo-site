@@ -1,7 +1,7 @@
 ---
 title: 'Ceratose seborreica: as "verrugas da idade" que não são verruga'
 description: 'O que é a ceratose seborreica, por que aparece com a idade, como diferenciá-la de uma pinta perigosa, quando ela precisa de exame e como é feita a retirada.'
-answer: 'A ceratose seborreica é uma lesão benigna da camada mais superficial da pele, marrom ou escura, com aspecto de "colada" na pele, que aparece com a idade. Ela não vira câncer e não precisa ser retirada. Mas pode ser parecida com um melanoma, por isso o diagnóstico é feito com dermatoscopia. Quando o paciente quer, a retirada é feita no consultório.'
+answer: 'A ceratose seborreica é uma lesão benigna da camada mais superficial da pele, marrom ou escura, com aspecto de "colada" na pele, que aparece com a idade. Ela não vira câncer e não precisa ser retirada, mas pode ser parecida com um melanoma, por isso o diagnóstico é feito com dermatoscopia. Quando o paciente quer, a retirada é feita no consultório.'
 pubDate: 2026-11-05
 reviewedDate: 2026-11-05
 category: 'Pele'
