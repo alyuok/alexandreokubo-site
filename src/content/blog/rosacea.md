@@ -177,7 +177,7 @@ Ardência, olho seco e terçol de repetição podem ser sinais de rosácea ocula
 
 A rosácea também pode atingir o couro cabeludo. A pele fica vermelha, arde ou coça, solta escamas secas e pode ter algumas bolinhas, com ou sem pus. O sol pode piorar os sintomas. Pode aparecer mesmo em quem não tem rosácea no rosto, e alguns autores usam também o nome síndrome do couro cabeludo vermelho (*red scalp*).
 
-É descrita sobretudo em homens dos 40 aos 60 anos. Uma hipótese é que a calvície exponha mais a pele ao sol, mas os estudos divergem sobre essa ligação. Não se sabe quantas pessoas têm o problema, em parte porque ele costuma ser confundido com caspa ou psoríase. Em um estudo com 60 pacientes que tinham bolinhas de rosácea no rosto, 22 também tinham sinais ou sintomas no couro cabeludo, como coceira.
+Nos estudos, é descrita sobretudo em homens dos 40 aos 60 anos. No meu consultório, vejo mais em mulheres. Uma hipótese é que a calvície exponha mais a pele ao sol, mas os estudos divergem sobre essa ligação. Não se sabe quantas pessoas têm o problema, em parte porque ele costuma ser confundido com caspa ou psoríase. Em um estudo com 60 pacientes que tinham bolinhas de rosácea no rosto, 22 também tinham sinais ou sintomas no couro cabeludo, como coceira.
 
 ### É rosácea, dermatite seborreica (caspa) ou psoríase?
 
@@ -185,7 +185,7 @@ A rosácea também pode atingir o couro cabeludo. A pele fica vermelha, arde ou 
 - **Dermatite seborreica:** escamas amareladas e oleosas, com coceira, muitas vezes também nas sobrancelhas e ao lado do nariz. Explico no artigo sobre [dermatite seborreica e outros tipos de dermatite](/blog/dermatite/)
 - **Psoríase:** placas bem delimitadas, com escamas prateadas, que podem passar da linha do cabelo
 
-Rosácea e dermatite seborreica podem existir na mesma pessoa. A tricoscopia, exame do couro cabeludo com lente de aumento, mostra o desenho dos vasos e das escamas e ajuda a diferenciar as três. Quando a dúvida continua, a biópsia pode ser necessária.
+Rosácea e dermatite seborreica podem existir na mesma pessoa. Na consulta, faço a tricoscopia, exame do couro cabeludo com lente de aumento. Ela mostra o desenho dos vasos e das escamas e ajuda a diferenciar as três. Quando a dúvida continua, a biópsia pode ser necessária.
 
 ### Rosácea no couro cabeludo causa queda de cabelo?
 
@@ -196,8 +196,10 @@ Pode haver uma queda temporária dos fios. Nos casos descritos até hoje, a ros�
 Ainda não há diretriz para essa localização. O tratamento é adaptado do que se usa no rosto, com base em relatos de casos e estudos pequenos:
 
 - **Medicamentos tópicos:** ivermectina, metronidazol ou ácido azelaico, de preferência em solução, que se espalha melhor entre os fios. Em um relato de 5 pacientes, a ivermectina em creme por 12 semanas controlou as lesões
-- **Antibióticos orais da família das tetraciclinas:** são a opção mais usada nos estudos, em geral por 4 a 8 semanas
-- **Isotretinoína em dose baixa:** para casos resistentes. Em um estudo com 21 homens com rosácea no rosto e no couro cabeludo, as lesões desapareceram em 18. O estudo não tinha grupo de comparação, e a rosácea pode voltar depois do tratamento
+- **Antibióticos orais da família das tetraciclinas:** uso a doxiciclina e a minociclina, pelo efeito anti-inflamatório. São a opção mais usada nos estudos, em geral por 4 a 8 semanas
+- **Isotretinoína em dose baixa:** uso nos casos resistentes. Em um estudo com 21 homens com rosácea no rosto e no couro cabeludo, as lesões desapareceram em 18. O estudo não tinha grupo de comparação, e a rosácea pode voltar depois do tratamento
+
+As tetraciclinas e a isotretinoína não podem ser usadas na gravidez. Avise na consulta se você está grávida ou planeja engravidar.
 
 Loções com corticoide, comuns no tratamento da caspa e da psoríase, podem piorar a rosácea. Proteja a área do sol com chapéu ou boné e, se houver calvície, com protetor solar.
 

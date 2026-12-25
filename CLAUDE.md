@@ -158,6 +158,7 @@ Glossário completo: `docs/glossario-cliches-ia.md`. O que denuncia texto de IA 
 - **Canetas emagrecedoras:** começa o bioestimulador ainda durante o emagrecimento; usa fios de PDO.
   Ácido hialurônico quando o peso estiver mais estável.
 - **Rosácea:** usa sobretudo luz intensa pulsada e Nd:YAG em alguns casos; isotretinoína em dose baixa nos refratários.
+  Couro cabeludo (confirmado em 25/12/2026): doxiciclina, minociclina e isotretinoína; faz tricoscopia; não usa luz intensa pulsada nem Nd:YAG nessa região; vê mais em mulheres. Não respondeu: biópsia nesses casos e tópicos (citar só como opções dos estudos).
   Não usa gel vasoconstritor (brimonidina). Rinofima muito exuberante: encaminha para cirurgia.
 - **Xantelasma:** trata com plasma e ácido tricloroacético. Colesterol alterado: encaminha para cardiologia ou endocrinologia.
 - **Siringomas:** trata com Plasmage (confirmado em 07/11/2026).
