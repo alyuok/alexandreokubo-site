@@ -6,7 +6,7 @@ answer: 'A rosácea é uma doença inflamatória crônica que causa vermelhidão
 pubDate: 2026-10-24
 reviewedDate: 2026-10-24
 category: 'Pele'
-about: ['Rosácea', 'Eritema facial', 'Telangiectasias', 'Fatores desencadeantes']
+about: ['Rosácea', 'Eritema facial', 'Telangiectasias', 'Fatores desencadeantes', 'Rosácea do couro cabeludo']
 sources:
   - label: 'Schaller M et al. Recommendations for rosacea diagnosis, classification and management: update from the global ROSacea COnsensus 2019 panel. Br J Dermatol, 2020'
     url: 'https://doi.org/10.1111/bjd.18420'
@@ -34,6 +34,14 @@ sources:
     url: 'https://doi.org/10.1111/bjd.13408'
   - label: 'Lohani D, Marson JW, Baldwin HE. Rosacea in patients with skin of color: diagnosis and management. Am J Clin Dermatol, 2026'
     url: 'https://doi.org/10.1007/s40257-026-01066-7'
+  - label: 'Olvera-Rodríguez V et al. Scalp rosacea: current evidence. Dermatol Ther (Heidelb), 2026'
+    url: 'https://doi.org/10.1007/s13555-026-01871-2'
+  - label: 'Trave I et al. Follicular scales, scalp and ocular involvement in patients with papulopustular rosacea. Dermatol Reports, 2024'
+    url: 'https://doi.org/10.4081/dr.2023.9798'
+  - label: 'Dall''Oglio F et al. Scalp rosacea treated with topical ivermectin. Skin Appendage Disord, 2024'
+    url: 'https://doi.org/10.1159/000537807'
+  - label: 'Lillich M et al. Low-dose isotretinoin: an option for the treatment of scalp and facial rosacea. J Clin Aesthet Dermatol, 2026'
+    url: 'https://pubmed.ncbi.nlm.nih.gov/42239842/'
 status: aprovado
 ---
 
@@ -165,6 +173,34 @@ Nas fases iniciais, a isotretinoína pode ajudar. Quando o espessamento já est�
 
 Ardência, olho seco e terçol de repetição podem ser sinais de rosácea ocular. Nesses casos, o tratamento é feito junto com o oftalmologista, com cuidados com as pálpebras e, quando indicado, medicamentos.
 
+## Rosácea no couro cabeludo: quais são os sinais?
+
+A rosácea também pode atingir o couro cabeludo. A pele fica vermelha, arde ou coça, solta escamas secas e pode ter algumas bolinhas, com ou sem pus. O sol pode piorar os sintomas. Pode aparecer mesmo em quem não tem rosácea no rosto, e alguns autores usam também o nome síndrome do couro cabeludo vermelho (*red scalp*).
+
+É descrita sobretudo em homens dos 40 aos 60 anos. Uma hipótese é que a calvície exponha mais a pele ao sol, mas os estudos divergem sobre essa ligação. Não se sabe quantas pessoas têm o problema, em parte porque ele costuma ser confundido com caspa ou psoríase. Em um estudo com 60 pacientes que tinham bolinhas de rosácea no rosto, 22 também tinham sinais ou sintomas no couro cabeludo, como coceira.
+
+### É rosácea, dermatite seborreica (caspa) ou psoríase?
+
+- **Rosácea:** ardência, vermelhidão espalhada, descamação seca e pouca ou nenhuma melhora com corticoide
+- **Dermatite seborreica:** escamas amareladas e oleosas, com coceira, muitas vezes também nas sobrancelhas e ao lado do nariz. Explico no artigo sobre [dermatite seborreica e outros tipos de dermatite](/blog/dermatite/)
+- **Psoríase:** placas bem delimitadas, com escamas prateadas, que podem passar da linha do cabelo
+
+Rosácea e dermatite seborreica podem existir na mesma pessoa. A tricoscopia, exame do couro cabeludo com lente de aumento, mostra o desenho dos vasos e das escamas e ajuda a diferenciar as três. Quando a dúvida continua, a biópsia pode ser necessária.
+
+### Rosácea no couro cabeludo causa queda de cabelo?
+
+Pode haver uma queda temporária dos fios. Nos casos descritos até hoje, a rosácea não destruiu a raiz do cabelo nem deixou falhas definitivas. Falha com pele lisa e brilhante sugere outra doença, a [alopecia cicatricial](/blog/alopecia-cicatricial/), que precisa ser tratada cedo.
+
+### Como tratar a rosácea no couro cabeludo
+
+Ainda não há diretriz para essa localização. O tratamento é adaptado do que se usa no rosto, com base em relatos de casos e estudos pequenos:
+
+- **Medicamentos tópicos:** ivermectina, metronidazol ou ácido azelaico, de preferência em solução, que se espalha melhor entre os fios. Em um relato de 5 pacientes, a ivermectina em creme por 12 semanas controlou as lesões
+- **Antibióticos orais da família das tetraciclinas:** são a opção mais usada nos estudos, em geral por 4 a 8 semanas
+- **Isotretinoína em dose baixa:** para casos resistentes. Em um estudo com 21 homens com rosácea no rosto e no couro cabeludo, as lesões desapareceram em 18. O estudo não tinha grupo de comparação, e a rosácea pode voltar depois do tratamento
+
+Loções com corticoide, comuns no tratamento da caspa e da psoríase, podem piorar a rosácea. Proteja a área do sol com chapéu ou boné e, se houver calvície, com protetor solar.
+
 ## Quanto tempo leva
 
 Os medicamentos para as bolinhas inflamadas costumam mostrar resultado entre 8 e 12 semanas. A vermelhidão e os vasinhos respondem mais aos cuidados diários e aos procedimentos. Como a rosácea é crônica, depois do controle vem a manutenção, com cuidados com a pele, atenção aos gatilhos e, quando necessário, novos ciclos de tratamento.
@@ -175,6 +211,6 @@ Outras condições também deixam o rosto vermelho, como a dermatite seborreica 
 
 ## Quando procurar um dermatologista
 
-Procure avaliação se você fica vermelho com facilidade, tem vermelhidão que não passa, vasinhos no rosto, bolinhas que não melhoram com produtos para acne, ardência com cosméticos, ou se já usou corticoide no rosto e a pele piorou. Na consulta, confirmo o diagnóstico, ajudo a identificar seus gatilhos e monto o tratamento conforme os sinais.
+Procure avaliação se você fica vermelho com facilidade, tem vermelhidão que não passa, vasinhos no rosto, bolinhas que não melhoram com produtos para acne, ardência com cosméticos, couro cabeludo vermelho que arde e não melhora com xampu anticaspa, ou se já usou corticoide no rosto e a pele piorou. Na consulta, confirmo o diagnóstico, ajudo a identificar seus gatilhos e monto o tratamento conforme os sinais.
 
 Veja como trato a rosácea e outras condições na [dermatologia clínica](/dermatologia-clinica/).
