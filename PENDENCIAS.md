@@ -14,6 +14,7 @@ O histórico do Google Ads (análises, linhas de base e o que já foi aplicado) 
 Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica, domínios, DNS, Search Console) está no `PENDENCIAS.md` do repositório `alyuok/clinicaprime`.
 
 ### Google Ads e GA4
+- [ ] **Campanhas pausadas para as férias dele** (informado em 26/12); voltam em 04/01/2027: Marcação, Cisto e Micose. Unha encravada continua pausada. Prompts do Chrome: `docs/prompt-1-aplicar-google-ads-2026-12-26.md` (o aprovado em 14/12), `docs/prompt-2-analise-google-ads-2026-12-26.md` (só leitura, inclui `pages.dev`) e `docs/prompt-3-reativar-google-ads-2027-01-04.md`.
 - [ ] Perguntar à recepção quantas consultas vieram do Google Ads (OK dele em 14/12; a pergunta fica com ele ou com a recepção). A conversão é clique em botão, e até 21/11 cada clique no "Agendar" do cabeçalho contava como conversão do Doctoralia (análise de 09/12 no histórico).
 - [ ] **Aplicar no Google Ads o que ele aprovou em 14/12** (a sessão do Claude não tem acesso à conta; fazer pelo Claude do Chrome ou por ele):
   - Marcação: negativas plano de saúde, residência, curso, vaga, emprego e salário. "hospital" não se negativa.
@@ -21,7 +22,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
   - Marcação: nome da empresa "Okubo Dermatologia" (18 caracteres) no lugar de "Dr. Alexandre Okubo", que foi reprovado.
 - **Orçamento da Marcação:** fica em R$ 30,00/dia (decisão dele em 14/12). A subida para R$ 40,00 só volta à pauta se ele pedir.
 - **Unha encravada:** continua pausada (decisão dele em 14/12). Se um dia voltar, não negativar "o que fazer", dor, pus, inflamada.
-- [ ] **Análise de 22/12**, com a base a partir de 21/11 (as conversões de antes estavam infladas). Antes, ler o Histórico de alterações para separar o que a agência fez.
+- [ ] **Análise de 22/12** (ainda não rodada em 26/12; usar o prompt 2, até o último dia antes da pausa), com a base a partir de 21/11 (as conversões de antes estavam infladas). Antes, ler o Histórico de alterações para separar o que a agência fez.
   - Custo por conversão das campanhas ativas (Marcação, Cisto, Micose). Em 25/11 a 08/12: Marcação R$ 83,25, Cisto R$ 34,00, Micose R$ 54,17.
   - Cisto: força do anúncio (era "Médio"; descrição com CRM e RQE fixada em 09/12).
   - Micose: grupo "Laser" (21 cliques e 0 conversões de 25/11 a 08/12) e força dos anúncios depois de soltar a fixação dos títulos (09/12).
