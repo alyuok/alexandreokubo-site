@@ -87,3 +87,22 @@ Resultado em 25/11 (período 08/11 a 24/11, lido pelo Chrome; prompt em `docs/pr
 - Ações "Lead WhatsApp" e "agendamento" removidas (secundárias, sem uso). As três "Clique..." continuam principais; metas padrão Contato e Lead telefônico.
 - Nome da empresa "Okubo Dermatologia" criado, em análise. O antigo, "Dr. Alexandre Okubo", foi pausado: reprovado por "Irrelevância do nome da empresa" e "Informações comerciais: destaque do nome". "Prime Dermatologia", criado pela IA do Google, está qualificado na mesma campanha. Anunciante verificado: Prime Medicina em Saúde LTDA.
 - "dr", "dra" e "doutora" são negativas da Marcação por decisão dele (18/11), junto com a pausa da palavra-chave "dr alexandre okubo".
+
+## Análise de 26/12 (21/11 a 19/12, 29 dias; prompt `docs/prompt-2-analise-google-ads-2026-12-26.md`)
+Nova linha de base. Conversão = clique em botão.
+
+| Campanha | Cliques | Custo | Conversões | Custo/conv. | 25/11 a 08/12 | 09 a 19/12 |
+|---|---|---|---|---|---|---|
+| Marcação | 428 | R$ 879,76 | 25 | R$ 35,19 | R$ 83,25 (5) | R$ 24,21 (14) |
+| Cisto | 212 | R$ 722,45 | 21 | R$ 34,40 | R$ 34,00 (10) | R$ 30,23 (9) |
+| Micose | 451 | R$ 573,18 | 7 | R$ 81,88 | R$ 54,17 (5) | R$ 221,76 (1) |
+
+- Sem conversão de `pages.dev` nem `localhost` em todo o histórico (P-01 do Reversa resolvido). Nenhuma alteração de terceiros desde 09/12.
+- Micose: grupo principal R$ 87,72 (415 cliques, 6 conversões); Laser R$ 46,88 (36 cliques, 1). Remédio, caseiro e "como tratar": 53% do gasto visível do principal, sem conversão.
+- Cliques que foram para o blog: R$ 139,10 na Micose e R$ 129,74 no Cisto, sem conversão registrada no blog (o relatório não mostra quem converteu depois em outra página).
+- Marcação: "consulta com dermatologista" 219 cliques, R$ 454,71, 8 conversões (R$ 56,84); "medico de pele" R$ 18,54 (7), índice de qualidade 1; "dermatologista consulta" 57 cliques e 1 conversão. 69% das impressões perdidas por classificação; página de destino "Abaixo da média" em todas as palavras com nota.
+- Página `/onde-atendo/prime-dermatologia/` (destino da Marcação) conferida em 26/12: 134 palavras, H1 "Prime Dermatologia e Saúde Emocional", sem falar da consulta em detalhe. É a página com mais conversões (53 em todo o histórico).
+- Cisto: "cisto sebáceo inflamado" 38 cliques, R$ 126,07, 0 conversões. Força do anúncio "Médio".
+- Recursos automáticos: 11 tipos ligados na conta; a IA criou só o nome "Prime Dermatologia" e um logotipo.
+- As três campanhas usam Maximizar cliques.
+- Propostas em `docs/prompt-4-ajustes-antes-de-reativar-2026-12-26.md`, aguardando ele.

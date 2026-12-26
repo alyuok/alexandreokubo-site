@@ -19,13 +19,9 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - [ ] Nome da empresa na Marcação: "Okubo Dermatologia" em análise desde 26/12 (o resto do aprovado em 14/12 foi aplicado; ver o histórico). Se for reprovado, decidir se fica "Prime Dermatologia", que o Google já qualificou.
 - **Orçamento da Marcação:** fica em R$ 30,00/dia (decisão dele em 14/12). A subida para R$ 40,00 só volta à pauta se ele pedir.
 - **Unha encravada:** continua pausada (decisão dele em 14/12). Se um dia voltar, não negativar "o que fazer", dor, pus, inflamada.
-- [ ] **Análise de 22/12** (ainda não rodada em 26/12; usar o prompt 2, até 19/12), com a base a partir de 21/11 (as conversões de antes estavam infladas). Antes, ler o Histórico de alterações para separar o que a agência fez.
-  - Custo por conversão das campanhas ativas (Marcação, Cisto, Micose). Em 25/11 a 08/12: Marcação R$ 83,25, Cisto R$ 34,00, Micose R$ 54,17.
-  - Cisto: força do anúncio (era "Médio"; descrição com CRM e RQE fixada em 09/12).
-  - Micose: grupo "Laser" (21 cliques e 0 conversões de 25/11 a 08/12) e força dos anúncios depois de soltar a fixação dos títulos (09/12).
-  - Marcação: decidir sobre "consulta com dermatologista" (R$ 182 por conversão de 08 a 24/11, com a conversão ainda inflada); ler o teste de 18/11 ("melhores dermatologistas sp" reativada, "melhores dermatologistas" e "dermatologista particular"); conferir se as negativas aprovadas em 14/12 entraram.
-  - Marcação: Perus, Guaianases e "são miguel" foram negativados por erro do prompt de 25/11 (são bairros da capital, longe da clínica; 4 cliques e R$ 11 sem conversão). Remover se ele preferir a regra de não negativar bairros da capital.
-- [ ] Ele: conferir no Google Ads se há conversões antigas vindas de `pages.dev` (conversões segmentadas por URL da página) e desconsiderá-las na análise (P-01 do Reversa). Ainda não feito em 14/12; precisa sair antes da análise de 22/12.
+- [ ] **Google Ads antes de 04/01:** análise feita em 26/12 (resumo no histórico). Ele: rodar ou recusar o `docs/prompt-4-ajustes-antes-de-reativar-2026-12-26.md` (Micose só com o grupo Laser e R$ 5/dia; Cisto a R$ 33/dia; sitelinks do blog; recursos automáticos).
+- [ ] **Página de destino da Marcação** (`/onde-atendo/prime-dermatologia/`): o Google a marca "Abaixo da média". Escrever uma versão mais completa sobre a consulta com dermatologista na Vila Clementino; depende dos dados das unidades (item em "Site"). Prévia e aprovado antes de publicar.
+- [ ] Por volta de 18/01/2027: medir as duas semanas depois da volta contra a linha de base de 21/11 a 19/12. Ver "dermatologista consulta" e o grupo Laser da Micose. Perus, Guaianases e "são miguel" seguem negativados; remover só se ele preferir.
 - [ ] Google Ads (opcional): frase de destaque "Teleconsulta e segunda opinião".
 - [ ] GA4 (opcional): testar o aviso de cookies e o botão "Aceitar" numa janela anônima (no teste de 23/11 o consentimento já estava salvo).
 
