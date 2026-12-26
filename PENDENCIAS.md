@@ -1,6 +1,6 @@
 # Pendências
 
-Atualizado em 2026-12-25. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
+Atualizado em 2026-12-26. Ao concluir um item, apague-o. Ao surgir um novo, acrescente-o aqui.
 O histórico do Google Ads (análises, linhas de base e o que já foi aplicado) está em `docs/google-ads-historico.md`, não aqui.
 
 **Dono de cada assunto:** este arquivo é o único dono do Google Ads (todas as campanhas, conta "Prime Dermato", ID em `analytics.adsAccount` de `src/data/site.ts`) e do GA4 `G-PYB8EG1D9J`. O `PENDENCIAS.md` do clinicaprime só aponta para cá.
@@ -56,8 +56,9 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - Ao terminar qualquer artigo ou página, rodar um agente separado para revisar a linguagem com `docs/glossario-cliches-ia.md` (não aparentar IA) antes de mandar a prévia. Pedido dele em 09/11; também no `CLAUDE.md`.
 
 ### Aguardando decisão dele
-- [ ] Rosácea no couro cabeludo: seção publicada em 25/12 no artigo `/blog/rosacea/`; falta ele pedir a reindexação. No fim de janeiro, conferir no Search Console "rosácea no couro cabeludo" (110 buscas/mês), "couro cabeludo vermelho" (720) e "ardência no couro cabeludo" (590).
-- [ ] Cisto sebáceo revisado em 18/11 (seção de pomada e cisto inflamado, subtítulos em pergunta; reindexação pedida). No fim de dezembro, conferir no Search Console a posição de `/blog/cisto-sebaceo/` e `/retirada-de-cisto-sebaceo/` (eram 46 e 34) e a busca "pomada para cisto sebáceo inflamado".
+- [ ] Rosácea no couro cabeludo: seção publicada em 25/12 no artigo `/blog/rosacea/`; em 26/12 a tela do Search Console já mostrava "Indexação solicitada", mas o último rastreamento era anterior a 25/12; conferir se o Google releu. No fim de janeiro, conferir no Search Console "rosácea no couro cabeludo" (110 buscas/mês), "couro cabeludo vermelho" (720) e "ardência no couro cabeludo" (590).
+- [ ] **Quatro artigos sem impressões no Google** (medição de 26/12 em `docs/gsc-2026-12-26.md`): psoríase, olheiras, carcinoma basocelular e espinocelular, queda de cabelo. Ele: pedir a reindexação das quatro URLs no Search Console. Claude: links novos no meio dos textos, só com o "pode" dele (psoríase a partir de psoríase nas unhas; carcinoma a partir de câncer de pele, ceratose actínica e melanoma; olheiras a partir de um artigo com contexto). Conferir em janeiro se voltaram.
+- [ ] Cisto sebáceo: medido em 26/12, sem ganho de posição (artigo 51,9; página de retirada 34,5, com 5 cliques). Medir de novo em janeiro antes de mexer.
 - [ ] Câncer de pele (`/blog/cancer-de-pele/`, Dezembro Laranja): falta ele linkar o artigo no post do Instagram do início de dezembro (ainda não feito em 14/12; perde o sentido depois de 31/12).
 - [ ] Ceratose actínica (`/blog/ceratose-actinica/`, publicada em 27/11). Termo principal "ceratose actínica" (22.200 buscas por mês no Brasil, contra 8.100 de "queratose actínica"): conferir no Search Console em janeiro. Semanas de uso do imiquimode e intervalo de reavaliação depois do primeiro mês: ele marcou como respondido em 14/12, mas a resposta não chegou ao Claude (o texto não traz número).
 - [ ] Acne na mulher adulta (`/blog/acne-na-mulher-adulta/`, publicada em 27/11). O OpenSEO não devolveu volume de busca para os termos (só dificuldade, de 13 a 54); conferir no Search Console em janeiro. Quais exames hormonais específicos pede e se pede contracepção durante a isotretinoína: ele marcou como respondido em 14/12, mas a resposta não chegou ao Claude (o texto não cita).
@@ -82,7 +83,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - [ ] Repetir a medição de `docs/medicao-2026-10-30.md` em janeiro de 2027, com os mesmos termos e pontos.
 
 ### Manutenção
-- O "Leia também" da dermatologia clínica voltou a crescer: 18 links em 12/12 (foliculite, hidradenite, alopecia areata, hiperidrose e alopecia cicatricial entraram sem sair nenhum). A cirurgia dermatológica ganhou queloide e unha encravada inflamada. Rever as duas listas com dados do Search Console no fim de dezembro e cortar o que não traz visita.
+- O "Leia também" da dermatologia clínica voltou a crescer: 18 links em 12/12 (foliculite, hidradenite, alopecia areata, hiperidrose e alopecia cicatricial entraram sem sair nenhum). A cirurgia dermatológica ganhou queloide e unha encravada inflamada. Em 26/12 os dados não bastaram para cortar (12 cliques em 45 artigos): rever com a medição de janeiro.
   A escolha deve seguir os dados do Search Console, que ele vai enviar.
 - Artigo novo entra no tema certo do `/blog/`: se for de Pele e não for "doença", acrescentar o slug em `POR_SLUG` de `src/pages/blog/index.astro`.
 - [ ] Atualizar `LAST_REVIEWED` em `site.ts` sempre que ele revisar o conteúdo institucional.
