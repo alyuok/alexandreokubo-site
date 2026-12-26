@@ -77,7 +77,7 @@ Na revisão de 2021, a associação com rugas foi significativa em quem ainda fu
 
 ## Psoríase
 
-A psoríase é uma doença inflamatória crônica, sem cura definitiva, mas controlável. Explico como ela aparece nas unhas no artigo sobre [psoríase nas unhas](/blog/psoriase-nas-unhas/).
+A [psoríase](/blog/psoriase/) é uma doença inflamatória crônica, sem cura definitiva, mas controlável. Explico como ela aparece nas unhas no artigo sobre [psoríase nas unhas](/blog/psoriase-nas-unhas/).
 
 Uma metanálise de 2026 reuniu 30 estudos observacionais, com mais de 25 milhões de pessoas. Fumar se associou a um risco cerca de 67% maior de ter psoríase, e o risco subia com a quantidade de cigarros. Ex-fumantes ainda tinham risco cerca de 38% maior que quem nunca fumou.
 

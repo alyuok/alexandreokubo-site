@@ -70,7 +70,7 @@ Na pele morena ou negra, o risco mais comum é a hiperpigmentação pós-inflama
 - **Xantelasma:** placa amarelada e macia, em geral no canto interno do olho, formada por gordura. Pede exame de colesterol. Veja [o que é o xantelasma e a relação com o colesterol](/blog/xantelasma/).
 - **Hiperplasia sebácea:** bolinha amarelada com um pequeno buraco no centro, mais comum na testa e nas bochechas.
 - **Ceratose seborreica:** lesão marrom, de superfície áspera, que parece "colada" na pele. Veja [o que é a ceratose seborreica](/blog/ceratose-seborreica/).
-- **Carcinoma basocelular:** lesão perolada, com vasinhos na superfície, que cresce ou sangra. Precisa de avaliação logo.
+- **Carcinoma basocelular:** lesão perolada, com vasinhos na superfície, que cresce ou sangra. Precisa de avaliação logo. Descrevo [os sinais do carcinoma basocelular](/blog/carcinoma-basocelular-e-espinocelular/) em outro artigo.
 
 Na consulta, examino as lesões com o dermatoscópio. Se houver dúvida no diagnóstico, faço uma biópsia.
 

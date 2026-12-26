@@ -77,7 +77,7 @@ Explico como é o exame na página de [avaliação de pintas com dermatoscopia](
 
 ## Câncer de pele tem cura?
 
-Na maioria dos casos descobertos cedo, a retirada da lesão é suficiente e o prognóstico é bom. O tratamento principal dos carcinomas basocelular e espinocelular é a retirada cirúrgica completa, segundo a diretriz europeia de 2023. Faço essa cirurgia nas duas clínicas, com anestesia local, e envio a peça para exame, para confirmar que a lesão saiu inteira.
+Na maioria dos casos descobertos cedo, a retirada da lesão é suficiente e o prognóstico é bom. O tratamento principal dos carcinomas basocelular e espinocelular é a retirada cirúrgica completa, segundo a diretriz europeia de 2023. Faço essa cirurgia nas duas clínicas, com anestesia local, e envio a peça para exame, para confirmar que a lesão saiu inteira. Falo da cirurgia e dos outros tratamentos no artigo sobre [carcinoma basocelular e espinocelular](/blog/carcinoma-basocelular-e-espinocelular/).
 
 No melanoma, faço a biópsia e, quando o diagnóstico é confirmado, encaminho para o tratamento especializado. O que mais pesa no prognóstico é a espessura do melanoma: os finos, com menos de 0,8 mm, em geral não precisam de outro tratamento depois da retirada com margem.
 

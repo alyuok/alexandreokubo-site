@@ -102,7 +102,7 @@ A cada 3 meses, olhe a pele toda com boa luz, com ajuda de um espelho para as co
 - **Pinta comum (nevo):** simétrica, de uma cor só, que não muda com o tempo.
 - **Ceratose seborreica:** lesão marrom, áspera, que parece colada na pele e aparece com a idade. Veja [o que é a ceratose seborreica](/blog/ceratose-seborreica/).
 - **Hematoma sob a unha:** mancha escura que cresce com a unha depois de uma pancada.
-- **Carcinoma basocelular pigmentado:** também é câncer de pele, mas cresce devagar e quase nunca se espalha. Veja [como identificar os sinais de câncer de pele](/blog/cancer-de-pele/).
+- **Carcinoma basocelular pigmentado:** também é câncer de pele, mas cresce devagar e quase nunca se espalha. Veja [como reconhecer e tratar o carcinoma basocelular](/blog/carcinoma-basocelular-e-espinocelular/).
 
 ## Quando procurar um dermatologista
 

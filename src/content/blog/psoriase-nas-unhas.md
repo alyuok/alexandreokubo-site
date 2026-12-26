@@ -38,7 +38,7 @@ A psoríase nas unhas também se associa à artrite psoriásica. Por isso, na co
 
 ## O que é a psoríase nas unhas?
 
-A psoríase é uma doença inflamatória crônica, ligada a um desequilíbrio do sistema de defesa do corpo. É mais conhecida pelas placas vermelhas e descamativas na pele, mas também atinge o couro cabeludo, as articulações e as unhas.
+A psoríase é uma doença inflamatória crônica, ligada a um desequilíbrio do sistema de defesa do corpo. É mais conhecida pelas placas vermelhas e descamativas na pele, mas também atinge o couro cabeludo, as articulações e as unhas. Explico a doença no resto do corpo no artigo sobre [psoríase: sintomas, causas e tratamento](/blog/psoriase/).
 
 Na unha, a inflamação pode estar em dois lugares:
 

@@ -90,6 +90,8 @@ A melhora costuma aparecer a partir de 8 a 12 semanas de tratamento, e o claream
 
 Outras manchas podem parecer melasma, como as manchas de sol (melanoses solares), as manchas que ficam depois de inflamações, alterações causadas por medicamentos e, mais raramente, lesões que precisam de investigação. Na consulta, examino a pele com dermatoscopia e defino o tipo de mancha antes de indicar o tratamento, porque cada uma responde a abordagens diferentes.
 
+Quando o escurecimento fica só embaixo dos olhos, pode ser olheira, que vem de pigmento, de vasinhos aparentes ou da sombra de um sulco. Veja [os tipos de olheira e o tratamento de cada um](/blog/olheiras/).
+
 ## Quando procurar um dermatologista
 
 Procure avaliação se as manchas incomodam, se apareceram ou pioraram na gravidez ou com o uso de hormônios, se você já tratou e elas voltaram, ou se não tem certeza de que se trata de melasma. Evite usar clareadores fortes por conta própria: eles podem irritar a pele e escurecer as manchas.

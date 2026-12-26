@@ -117,7 +117,7 @@ O tratamento mais importante é afastar a causa. Por isso, descobrir a substânc
 
 ## Nem toda descamação é dermatite
 
-- **Psoríase:** placas grossas, bem delimitadas, com escamas prateadas, nos cotovelos, nos joelhos e no couro cabeludo. Pode atingir as unhas: veja [psoríase nas unhas](/blog/psoriase-nas-unhas/).
+- **Psoríase:** placas grossas, bem delimitadas, com escamas prateadas, nos cotovelos, nos joelhos e no couro cabeludo. Explico os sintomas e as opções no artigo sobre [o que é a psoríase e como tratar](/blog/psoriase/). Ela também pode atingir as unhas, e a [psoríase nas unhas](/blog/psoriase-nas-unhas/) se confunde com micose.
 - **Micose de pele:** pode coçar e descamar, e piora com corticoide. Nas unhas, veja [micose de unha (onicomicose)](/blog/micose-de-unha-onicomicose/).
 - **Rosácea:** vermelhidão no centro do rosto, com ardor e vasinhos. Às vezes vem junto com a dermatite seborreica. Veja [rosácea: o que piora e como tratar](/blog/rosacea/).
 - **Escabiose (sarna):** coceira que piora à noite e atinge outras pessoas da casa.

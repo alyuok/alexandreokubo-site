@@ -108,7 +108,7 @@ Para quem tem pele clara e muitas pintas, recomendo o exame da pele uma vez por 
 - **Ceratose seborreica:** marrom ou escura, com aspecto de "colada" na pele, benigna. Veja o artigo sobre [ceratose seborreica](/blog/ceratose-seborreica/).
 - **Lentigo solar:** a "mancha de sol", plana e lisa, sem a superfície áspera.
 - **Carcinoma espinocelular:** costuma ser mais espesso, endurecido, e pode sangrar ou ulcerar.
-- **Carcinoma basocelular:** lesão brilhante, às vezes com pequenos vasos, ou ferida que não cicatriza.
+- **Carcinoma basocelular:** lesão brilhante, às vezes com pequenos vasos, ou ferida que não cicatriza. Veja [como reconhecer o carcinoma basocelular e o espinocelular](/blog/carcinoma-basocelular-e-espinocelular/).
 
 ## Quando procurar um dermatologista
 
