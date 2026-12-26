@@ -7,10 +7,10 @@ Esta tarefa é só de leitura. NÃO mude nada na conta e não ative nenhuma camp
 Conversão aqui é clique em botão (WhatsApp, Doctoralia, telefone), não consulta marcada.
 
 PERÍODOS
-- No Histórico de alterações, veja o dia em que as campanhas foram pausadas para as férias (Unha encravada foi pausada antes, em 09/12).
-- Período novo: de 09/12/2026 até o último dia completo antes da pausa. Anote quantos dias são.
+- As campanhas foram pausadas em 20/12/2026, às 12h14 (no Cisto, só o grupo de anúncios; a campanha consta como ativa, mas não veicula). Unha encravada foi pausada em 09/12.
+- Período novo: 09/12 a 19/12/2026 (11 dias).
 - Período anterior: 25/11 a 08/12/2026 (14 dias).
-- Período longo: de 21/11/2026 até o último dia completo antes da pausa. É o que sustenta decisão, porque as conversões anteriores a 21/11 estavam infladas.
+- Período longo: 21/11 a 19/12/2026 (29 dias). É o que sustenta decisão, porque as conversões anteriores a 21/11 estavam infladas.
 - Compare médias por dia e taxas. Dezembro perto do Natal costuma ter menos procura: leve isso em conta.
 
 Resultado de 25/11 a 08/12:
@@ -51,8 +51,9 @@ Nas palavras-chave das três campanhas, mostre as colunas Índice de qualidade, 
 
 PASSO 8. NEGATIVAS E POLÍTICA
 8.1 Termos do período longo com mais de R$ 10 de custo e nenhuma conversão que ainda não sejam negativos. Não sugira "clínica marina hayashida dermatologia" nem "rafael rezende rocha de oliveira".
-8.2 Anúncios ou recursos reprovados ou limitados: copie a mensagem exata.
-8.3 Algum texto com marca de medicamento, superlativo, preço, promessa de resultado ou "antes e depois"? Exceções aceitas: Lunula e Plasmage.
+8.2 Recursos criados automaticamente pelo Google (origem "Criado automaticamente" ou "IA do Google"): liste todos os das três campanhas e da conta, com o texto exato e o status. Um deles é o nome da empresa "Prime Dermatologia". Diga se a criação automática de recursos está ligada na conta ou em alguma campanha. Não mude nada.
+8.3 Anúncios ou recursos reprovados ou limitados: copie a mensagem exata.
+8.4 Algum texto com marca de medicamento, superlativo, preço, promessa de resultado ou "antes e depois"? Exceções aceitas: Lunula e Plasmage.
 
 RELATÓRIO FINAL
 1. Veredito em até 6 linhas, começando pelo pior problema.

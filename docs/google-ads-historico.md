@@ -78,3 +78,12 @@ Resultado em 25/11 (período 08/11 a 24/11, lido pelo Chrome; prompt em `docs/pr
 - Decisões de 09/12 aplicadas pelo Chrome (Partes A a F de `docs/prompt-aplicar-google-ads-2026-12-09.md`): Unha encravada pausada; negativas; snippet trocado; sitelinks com os textos de 25/11; Download e Outro desmarcados; fixação dos títulos solta nos anúncios de Micose e Unha (força passou de "Ruim" para "Médio" no editor). Micose como está; Marcação a R$ 40: esperar. Reavaliar em 22/12, com a base a partir de 21/11.
 - CRM nos anúncios (conferido pelo Chrome em 09/12): Micose e Unha têm a descrição com CRM-SP 90.743 e RQE 30.051 fixada na posição 1 (força "Bom" nos dois); Marcação, a mesma descrição fixada nos dois anúncios.
 - Cisto: descrição com CRM-SP 90.743 e RQE 30.051 fixada na posição 1 em 09/12 (título "Retirada de Cisto Sebáceo" segue fixado na posição 1); sem reprovação. Os quatro anúncios ativos e o da Unha (pausada) agora mostram sempre o CRM e o RQE. Na análise de 22/12, conferir a força do anúncio do Cisto (era "Médio") e se o custo por conversão mudou.
+
+## 26/12: aprovado em 14/12 aplicado pelo Chrome (prompt `docs/prompt-1-aplicar-google-ads-2026-12-26.md`)
+- **Pausa das férias em 20/12, por alyuok@gmail.com:** Marcação 12:14:30 e Micose 12:14:13 (campanhas); Cisto 12:14:48 (só o grupo "Retirada de cisto": a campanha consta como ativa, mas não veicula). Unha encravada pausada desde 09/12, 07:20. Último dia completo de veiculação: 19/12. Volta em 04/01/2027.
+- Orçamentos por dia: Marcação R$ 30,00; Cisto R$ 25,00; Micose R$ 20,00; Unha R$ 20,00 (pausada).
+- Sem regra automatizada; aplicação automática de recomendações zerada. Outras 14 campanhas: 8 pausadas e 6 removidas.
+- Marcação: 9 negativas novas (plano de saúde, residência, curso, vaga, emprego, salário e as grafias sem acento), de 112 para 121.
+- Ações "Lead WhatsApp" e "agendamento" removidas (secundárias, sem uso). As três "Clique..." continuam principais; metas padrão Contato e Lead telefônico.
+- Nome da empresa "Okubo Dermatologia" criado, em análise. O antigo, "Dr. Alexandre Okubo", foi pausado: reprovado por "Irrelevância do nome da empresa" e "Informações comerciais: destaque do nome". "Prime Dermatologia", criado pela IA do Google, está qualificado na mesma campanha. Anunciante verificado: Prime Medicina em Saúde LTDA.
+- "dr", "dra" e "doutora" são negativas da Marcação por decisão dele (18/11), junto com a pausa da palavra-chave "dr alexandre okubo".
