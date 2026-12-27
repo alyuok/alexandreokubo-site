@@ -98,6 +98,11 @@ export const locations = [
     whatsapp: true,
     payment: 'Atendimento particular',
     note: 'Dermatologia clínica, cirúrgica e estética.',
+    // Mesma grafia do site da Prime (clinicaprime, src/data/site.ts), confirmada por ele em 09/11/2026. Se mudar lá, mudar aqui.
+    hoursLabel: 'Segunda a sexta, das 9h às 18h',
+    metro: 'Estação Hospital São Paulo (Linha 5-Lilás)',
+    parking: 'Estacionamento com manobrista, pago à parte',
+    accessibility: 'Acesso para pessoas com mobilidade reduzida',
   },
   {
     slug: 'clinica-portugal',

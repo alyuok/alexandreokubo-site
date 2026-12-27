@@ -20,7 +20,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 - **Orçamento da Marcação:** fica em R$ 30,00/dia (decisão dele em 14/12). A subida para R$ 40,00 só volta à pauta se ele pedir.
 - **Unha encravada:** continua pausada (decisão dele em 14/12). Se um dia voltar, não negativar "o que fazer", dor, pus, inflamada.
 - [ ] **Google Ads antes de 04/01:** análise feita em 26/12 (resumo no histórico). Ele: rodar ou recusar o `docs/prompt-4-ajustes-antes-de-reativar-2026-12-26.md` (Micose só com o grupo Laser e R$ 5/dia; Cisto a R$ 33/dia; sitelinks do blog; recursos automáticos).
-- [ ] **Página de destino da Marcação** (`/onde-atendo/prime-dermatologia/`): o Google a marca "Abaixo da média". Escrever uma versão mais completa sobre a consulta com dermatologista na Vila Clementino; depende dos dados das unidades (item em "Site"). Prévia e aprovado antes de publicar.
+- [ ] **Página de destino da Marcação** (`/onde-atendo/prime-dermatologia/`): versão mais completa na prévia desde 27/12, esperando o "aprovado" dele e as respostas (maquiagem e esmalte, duração, retorno, crianças, cancelamento). Publicar de preferência antes de 04/01, para a campanha voltar já com ela. Depois, ver em 18/01 se a nota "Experiência na página de destino" mudou.
 - [ ] Por volta de 18/01/2027: medir as duas semanas depois da volta contra a linha de base de 21/11 a 19/12. Ver "dermatologista consulta" e o grupo Laser da Micose. Perus, Guaianases e "são miguel" seguem negativados; remover só se ele preferir.
 - [ ] Google Ads (opcional): frase de destaque "Teleconsulta e segunda opinião".
 - [ ] GA4 (opcional): testar o aviso de cookies e o botão "Aceitar" numa janela anônima (no teste de 23/11 o consentimento já estava salvo).
@@ -41,7 +41,7 @@ Tudo o que é da Prime (site primedermatologia.com, perfil do Google da clínica
 
 ### Site (auditoria de 29/10)
 - [ ] Foto da equipe: a do grupo enviada em 29/10 não pode ser usada (Carla Okubo aparece, com a mão no ombro dele). Se quiser foto da equipe no site, tirar outra só com ele e as funcionárias.
-- [ ] Para completar as páginas das unidades: horários, metrô e estacionamento, acessibilidade, convênios da Clínica Portugal e regras de cancelamento. Ele marcou como feito em 14/12, mas os dados não chegaram ao Claude: pedir o texto.
+- [ ] Para completar as páginas das unidades: regras de cancelamento (as duas) e, da Clínica Portugal, horários, transporte, estacionamento, acessibilidade e convênios. Os dados da Prime já estavam confirmados no clinicaprime (09/11) e entraram na prévia de 27/12.
 
 ## Do lado do Claude (próximas sessões)
 

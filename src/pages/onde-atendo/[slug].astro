@@ -9,8 +9,9 @@ import equipeRecepcao from '../../assets/recepcao-atendimento-prime-dermatologia
 import salaEspera from '../../assets/sala-de-espera-prime-dermatologia-vila-clementino.webp';
 import salaLunula from '../../assets/sala-laser-lunula-prime-dermatologia-vila-clementino.webp';
 import Cta from '../../components/Cta.astro';
+import Faq from '../../components/Faq.astro';
 import { locations, booking, doctor, SITE_URL, telIntl, waLink, mapLink } from '../../data/site';
-import { clinicId, PERSON_ID } from '../../data/schema';
+import { clinicId, faqSchema, PERSON_ID } from '../../data/schema';
 
 export function getStaticPaths() {
   return locations.map((l) => ({ params: { slug: l.slug }, props: { loc: l } }));
@@ -18,7 +19,7 @@ export function getStaticPaths() {
 
 const { loc } = Astro.props;
 // Fotos reais de cada unidade. Pessoas da equipe só com autorização de uso de imagem (confirmada em 29/10/2026).
-// A primeira foto de cada unidade ocupa a largura toda (horizontal); as demais vão em grade.
+// A primeira foto fica no topo da página; as demais vão em grade.
 const photosBySlug: Record<string, { src: ImageMetadata; alt: string }[]> = {
   'prime-dermatologia': [
     { src: logoPrime, alt: 'Dr. Alexandre Okubo, dermatologista, em frente ao logotipo da Prime Dermatologia em São Paulo' },
@@ -30,7 +31,39 @@ const photosBySlug: Record<string, { src: ImageMetadata; alt: string }[]> = {
     { src: salaLunula, alt: 'Sala do laser Lunula para tratamento de micose de unha na Prime Dermatologia, Vila Clementino' },
   ],
 };
-const [widePhoto, ...photos] = photosBySlug[loc.slug] ?? [];
+const [mainPhoto, ...photos] = photosBySlug[loc.slug] ?? [];
+// A página da Prime é o destino da campanha "Marcação de consultas": explica a consulta, além do endereço.
+const isPrime = loc.slug === 'prime-dermatologia';
+const visit = [
+  ...('hoursLabel' in loc && loc.hoursLabel ? [{ t: 'Horário da clínica', d: loc.hoursLabel }] : []),
+  ...('metro' in loc && loc.metro ? [{ t: 'Metrô', d: loc.metro }] : []),
+  ...('parking' in loc && loc.parking ? [{ t: 'Estacionamento', d: loc.parking }] : []),
+  ...('accessibility' in loc && loc.accessibility ? [{ t: 'Acessibilidade', d: loc.accessibility }] : []),
+];
+const steps = [
+  { t: 'Conversa', d: 'Você conta o que incomoda, há quanto tempo e o que já usou. Pergunto também sobre doenças, remédios e casos na família.' },
+  { t: 'Exame', d: 'Examino a pele, o couro cabeludo ou as unhas, conforme a queixa. Nas pintas uso o dermatoscópio e, na queda de cabelo, faço a tricoscopia.' },
+  { t: 'Diagnóstico', d: 'Explico o que encontrei. Se ainda houver dúvida, peço exame de sangue ou exame para fungo, ou faço uma biópsia no consultório.' },
+  { t: 'Tratamento', d: 'Mostro as opções para o seu caso, com os riscos, o que cada uma pode melhorar e quando avaliar o resultado.' },
+];
+const reasons = [
+  { t: 'Espinhas e acne', d: 'Na adolescência e na vida adulta.', href: '/blog/tratamento-da-acne/', a: 'Como é o tratamento da acne' },
+  { t: 'Manchas e melasma', d: 'Primeiro identifico o tipo de mancha, porque o tratamento muda.', href: '/blog/melasma/', a: 'Melasma: causas e tratamento' },
+  { t: 'Queda de cabelo', d: 'Examino o couro cabeludo com a tricoscopia e peço exames de sangue para investigar a causa.', href: '/blog/queda-de-cabelo/', a: 'Causas da queda de cabelo' },
+  { t: 'Pintas e câncer de pele', d: 'Avalio com dermatoscopia e retiro as que levantam suspeita.', href: '/avaliacao-de-pintas/', a: 'Como é a avaliação de pintas' },
+  { t: 'Unhas', d: 'Micose, unha encravada e mudanças de cor ou de formato.', href: '/micose-de-unha/', a: 'Tratamento da micose de unha' },
+  { t: 'Alergias, coceira e descamação', d: 'Dermatite, urticária e psoríase, entre outras causas.', href: '/dermatologia-clinica/', a: 'Doenças que trato na dermatologia clínica' },
+  { t: 'Cistos, lipomas e verrugas', d: 'Cistos e lipomas pequenos saem com cirurgia e anestesia local. Nas verrugas, uso crioterapia, eletrocoagulação ou plasma.', href: '/cirurgia-dermatologica/', a: 'Cirurgia dermatológica' },
+  { t: 'Rugas, flacidez e cicatrizes', d: 'Toxina botulínica, preenchimento, bioestimuladores e lasers.', href: '/dermatologia-estetica/', a: 'Dermatologia estética' },
+];
+const faq = [
+  { q: 'Preciso de encaminhamento para consultar um dermatologista?', a: 'Não. O atendimento na Prime é particular, e você marca a consulta direto pelo WhatsApp, por telefone ou pela Doctoralia.' },
+  { q: 'A Prime Dermatologia atende convênio?', a: 'Não. Na Prime, o atendimento é só particular. Alguns convênios são aceitos na Clínica Portugal, em Santo André, onde também atendo. Consulte a clínica antes de marcar.' },
+  { q: 'O que levar na primeira consulta com o dermatologista?', a: 'Leve a lista dos remédios que você toma, os resultados de exames recentes e o nome ou a foto dos produtos que usa na pele e no cabelo. Se a lesão aparece e some, como na urticária, fotografe quando ela estiver visível.' },
+  { q: 'Como me preparar para a consulta?', a: 'Se a queixa é no rosto, venha sem maquiagem. Se é na unha, tire o esmalte antes. Não pare um remédio por conta própria para vir à consulta: pergunte antes a quem o receitou.' },
+  { q: 'Onde fica a Prime Dermatologia?', a: 'Na Rua Borges Lagoa, 1065, conj. 144, na Vila Clementino, bairro do distrito da Vila Mariana, na zona sul de São Paulo. A estação de metrô é a Hospital São Paulo, da Linha 5-Lilás. Há estacionamento com manobrista, pago à parte.' },
+  { q: 'Dá para fazer a consulta por vídeo?', a: 'Em parte dos casos. A teleconsulta serve para problemas que aparecem bem em foto ou vídeo, segunda opinião, retornos e resultados de exames. Pintas, lesões que preciso tocar e procedimentos pedem a consulta presencial.' },
+];
 const place = `${loc.district ? loc.district + ', ' : ''}${loc.city}`;
 const titlePlace = loc.district && loc.district !== 'Centro' ? `na ${loc.district}, ${loc.city}` : `em ${loc.city}`;
 const title = `Dermatologista ${titlePlace} | ${loc.shortName}`;
@@ -42,15 +75,86 @@ const url = `${SITE_URL}/onde-atendo/${loc.slug}/`;
   bareTitle
   description={description}
   breadcrumbs={[{ name: 'Onde atendo', href: '/onde-atendo/' }, { name: loc.shortName, href: `/onde-atendo/${loc.slug}/` }]}
-  schema={[{ '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'pt-BR', about: { '@id': clinicId(loc.slug) }, mentions: { '@id': PERSON_ID } }]}
+  schema={[{ '@type': 'WebPage', '@id': `${url}#webpage`, url, name: title, description, inLanguage: 'pt-BR', about: { '@id': clinicId(loc.slug) }, mentions: { '@id': PERSON_ID } }, ...(isPrime ? [faqSchema(faq)] : [])]}
 >
-  <div class="wrap page-head">
-    <p class="eyebrow">{loc.city}</p>
-    <h1>{loc.name}</h1>
-    <p class="lead">{loc.note}</p>
-  </div>
+  {isPrime ? (
+    <div class="wrap page-head hero-grid">
+      <div>
+        <p class="eyebrow">{loc.name}</p>
+        <h1>Dermatologista na Vila Clementino, São&nbsp;Paulo</h1>
+        <p class="lead">
+          Sou dermatologista, o médico de pele, cabelos e unhas, e atendo na Prime Dermatologia, na {loc.street}, na
+          região da Vila Mariana. A consulta é particular e pode ser marcada pelo WhatsApp ou pela Doctoralia.
+        </p>
+        <p class="book-actions">
+          <a class="btn" href={waLink(loc.phone)} rel="noopener" target="_blank" data-event="whatsapp_prime">Agendar pelo WhatsApp</a>
+          <a class="btn btn--ghost" href={booking.primaryUrl} rel="noopener" target="_blank" data-event="doctoralia_prime">Agendar pela Doctoralia</a>
+        </p>
+        <p class="signature">{doctor.name} · {doctor.specialty} · {doctor.crm} · {doctor.rqe}</p>
+      </div>
+      {mainPhoto && (
+        <figure class="framed-photo">
+          <Image src={mainPhoto.src} alt={mainPhoto.alt} widths={[400, 640, 960]} sizes="(min-width: 860px) 40vw, 100vw" loading="eager" fetchpriority="high" />
+        </figure>
+      )}
+    </div>
+  ) : (
+    <div class="wrap page-head">
+      <p class="eyebrow">{loc.city}</p>
+      <h1>{loc.name}</h1>
+      <p class="lead">{loc.note}</p>
+    </div>
+  )}
 
-  <section class="section section--white">
+  {isPrime && (
+    <>
+      <section class="section section--white">
+        <div class="wrap">
+          <h2 class="mt0">Como é a consulta com dermatologista</h2>
+          <ol class="grid grid--2 steps">
+            {steps.map((s, i) => (
+              <li class="card">
+                <span class="num">{i + 1}</span>
+                <h3>{s.t}</h3>
+                <p>{s.d}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <h2 class="mt0">Quando procurar um dermatologista</h2>
+          <p class="intro">
+            Procure um médico de pele se uma ferida não cicatriza, se uma pinta mudou ou se um problema de pele sempre
+            volta. Alguns motivos de consulta na Prime:
+          </p>
+          <div class="grid grid--2 reasons">
+            {reasons.map((r) => (
+              <div class="card">
+                <h3>{r.t}</h3>
+                <p>{r.d}</p>
+                <p class="more"><a href={r.href}>{r.a} →</a></p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section class="section section--white">
+        <div class="wrap prose">
+          <h2 class="mt0">Quem atende</h2>
+          <p>
+            Sou o Dr. Alexandre Okubo, médico dermatologista ({doctor.crm}, {doctor.rqe}) e diretor técnico da Prime. Formei-me na Faculdade de Medicina da
+            USP, fiz a residência em dermatologia no Hospital das Clínicas da FMUSP e sou membro titular da Sociedade
+            Brasileira de Dermatologia. Veja <a href="/sobre/">minha formação e trajetória</a>.
+          </p>
+        </div>
+      </section>
+    </>
+  )}
+
+  <section class:list={['section', !isPrime && 'section--white']}>
+    {isPrime && <div class="wrap"><h2 class="mt0">Endereço, horário e como chegar</h2></div>}
     <div class="wrap grid grid--2">
       <dl class="facts">
         <dt>Endereço</dt>
@@ -58,6 +162,7 @@ const url = `${SITE_URL}/onde-atendo/${loc.slug}/`;
         {loc.phone && (<><dt>{loc.whatsapp ? 'Telefone e WhatsApp' : 'Telefone'}</dt><dd><a href={`tel:${telIntl(loc.phone)}`}>{loc.phone}</a></dd></>)}
         <dt>Forma de atendimento</dt>
         <dd>{loc.payment}</dd>
+        {visit.map((v) => (<><dt>{v.t}</dt><dd>{v.d}</dd></>))}
         <dt>Site da clínica</dt>
         <dd><a href={loc.url} rel="noopener" target="_blank">{loc.url.replace(/^https?:\/\/(www\.)?/, '')}</a></dd>
       </dl>
@@ -74,13 +179,10 @@ const url = `${SITE_URL}/onde-atendo/${loc.slug}/`;
     </div>
   </section>
 
-  {widePhoto && (
-    <section class="section">
+  {photos.length > 0 && (
+    <section class="section section--white">
       <div class="wrap">
         <p class="eyebrow">A unidade</p>
-        <figure class="framed-photo photo-wide">
-          <Image src={widePhoto.src} alt={widePhoto.alt} widths={[640, 960, 1280]} sizes="(min-width: 1120px) 1040px, 100vw" />
-        </figure>
         <div class="photo-grid">
           {photos.map((p) => (
             <figure class="framed-photo">
@@ -92,18 +194,33 @@ const url = `${SITE_URL}/onde-atendo/${loc.slug}/`;
     </section>
   )}
 
+  {isPrime && (
+    <section class="section">
+      <div class="wrap">
+        <Faq items={faq} title="Perguntas sobre a consulta" />
+      </div>
+    </section>
+  )}
+
   <Cta />
 </Base>
 
 <style>
+  .hero-grid { display: grid; gap: 40px; align-items: center; }
+  @media (min-width: 860px) { .hero-grid { grid-template-columns: 1.3fr 1fr; gap: 64px; } }
+  .mt0 { margin-top: 0; }
+  .intro { max-width: 62ch; }
+  .steps { list-style: none; padding: 0; margin: 0; }
+  @media (min-width: 1000px) { .steps, .reasons { grid-template-columns: repeat(4, 1fr); } }
+  .num { font-family: var(--serif); font-size: 2rem; color: var(--gold-text); line-height: 1; }
+  .steps h3, .reasons h3 { margin-top: 0.4em; }
+  .more { margin-bottom: 0; }
   .facts { margin: 0; }
   .facts dt { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold-text); margin-top: 16px; }
   .facts dd { margin: 4px 0 0; font-size: 1.1rem; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
   .book-title { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--gold-text); margin: 16px 0 12px; }
   .book-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-  .photo-wide { aspect-ratio: 4 / 3; }
-  .photo-wide :global(img) { object-position: 50% 50%; }
-  .photo-grid { display: grid; gap: clamp(12px, 3vw, 32px); grid-template-columns: repeat(2, 1fr); margin-top: clamp(12px, 3vw, 32px); }
+  .photo-grid { display: grid; gap: clamp(12px, 3vw, 32px); grid-template-columns: repeat(2, 1fr); }
   @media (min-width: 860px) { .photo-grid { grid-template-columns: repeat(3, 1fr); } }
   .photo-grid .framed-photo::after { inset: 8px; }
 </style>
