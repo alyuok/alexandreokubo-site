@@ -106,3 +106,7 @@ Nova linha de base. Conversão = clique em botão.
 - Recursos automáticos: 11 tipos ligados na conta; a IA criou só o nome "Prime Dermatologia" e um logotipo.
 - As três campanhas usam Maximizar cliques.
 - Propostas em `docs/prompt-4-ajustes-antes-de-reativar-2026-12-26.md`, aguardando ele.
+
+## 27/12: página nova da Marcação e prompt 4
+- `/onde-atendo/prime-dermatologia/` publicada em 27/12 com cerca de 800 palavras, título principal "Dermatologista na Vila Clementino, São Paulo" e perguntas frequentes. Indexação pedida por ele. Comparar os resultados da Marcação antes e depois desta data.
+- Prompt 4 rodado por ele. Relatório ainda não recebido: as mudanças não estão confirmadas aqui.
