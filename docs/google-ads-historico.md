@@ -109,4 +109,10 @@ Nova linha de base. Conversão = clique em botão.
 
 ## 27/12: página nova da Marcação e prompt 4
 - `/onde-atendo/prime-dermatologia/` publicada em 27/12 com cerca de 800 palavras, título principal "Dermatologista na Vila Clementino, São Paulo" e perguntas frequentes. Indexação pedida por ele. Comparar os resultados da Marcação antes e depois desta data.
-- Prompt 4 rodado por ele. Relatório ainda não recebido: as mudanças não estão confirmadas aqui.
+- Prompt 4 aplicado pelo Chrome, relatório recebido em 27/12. Nenhuma campanha ou grupo ativado. Sem orçamento compartilhado na conta.
+  - **Micose:** grupo principal "Micose de unha" pausado; "Laser" ativo na campanha pausada; orçamento de R$ 20,00 para R$ 5,00; sitelink "Entenda a micose de unha" desvinculado (ficaram 2).
+  - **Cisto:** "cisto sebáceo inflamado" (frase) pausada; negativa "benzetacil" (47 para 48); sitelink "Entenda o Cisto Sebáceo" desvinculado (ficaram 3). Orçamento foi a R$ 33,00 e voltou a **R$ 25,00** no mesmo dia: o Google estimou 7 cliques a mais por semana por R$ 52,80 (R$ 7,54 cada, contra a média de R$ 3,41).
+  - **Marcação:** "melhores dermatologistas sp" e "melhores dermatologistas" pausadas; orçamento em R$ 30,00.
+  - **Conta:** 9 dos 11 recursos automáticos desligados; seguem ligados nomes e logotipos de empresas. Em "Locais automatizados" (desligado) continua marcada a licença para o Google usar fotos do Perfil da Empresa.
+  - **Nome da empresa na Marcação:** "Okubo Dermatologia" pausado ainda em análise; "Prime Dermatologia" (criado pela IA do Google, qualificado) é o único ativo. Teve 0 impressões de 21/11 a 19/12. Se "Nomes dinâmicos de empresas" for desligado, pode sair.
+- Orçamento por dia a partir de 04/01: R$ 60,00 (Marcação 30, Cisto 25, Micose 5).
